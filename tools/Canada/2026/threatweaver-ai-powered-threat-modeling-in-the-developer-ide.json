@@ -1,0 +1,13 @@
+{
+  "Tool Name": "ThreatWeaver - AI-Powered Threat Modeling in the Developer IDE",
+  "Description": "ThreatWeaver is a VS Code extension that makes threat modeling continuous and automatic. It integrates GitHub Copilot with existing Confluence design documents and source code to perform STRIDE-based security analysis at two levels: architectural threats from design specifications and implementation threats from code and pull requests. Findings are tracked, changes trigger re-analysis, and critical threats automatically create Jira tickets, fitting threat modeling into the developer workflow.",
+  "Github URL": "",
+  "Tracks": [
+    "Web AppSec"
+  ],
+  "Speakers": [
+    "Samiksha Singhal"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Cyber Deception Playground: A hands-on lab through four levels",
+  "Description": "Cyber Deception Playground is an open-source Docker Compose lab for hands-on learning of cyber deception. It deploys a fictitious financial company with vulnerable services, honeypots, honeytokens, decoy APIs, synthetic user activity, and a pre-wired Elastic Stack, with four selectable deception levels. A built-in attacker container runs an eight-phase kill chain mapped to MITRE ATT&CK, letting users compare how each deception level affects the attacker and defender telemetry.",
+  "Github URL": "https://github.com/Base4Security/cyberdeception-playground",
+  "Tracks": [
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Diego Staino",
+    "Federico Pacheco"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

@@ -1,0 +1,13 @@
+{
+  "Tool Name": "LogJack: Turning Cloud Logs Into Remote Code Execution Against LLM Debugging Agents",
+  "Description": "LogJack is an open-source benchmark and test harness for indirect prompt injection through cloud logs against LLM debugging agents. It ships 42 attacker payloads across five categories of real cloud log formats, a harness that drives any foundation model or agent framework through a realistic debugging task, and a scorer that classifies outcomes as ignored, flagged, executed, or sanitize-and-execute. A plug-in interface for custom tools and models lets teams red-team log-reading agents before production.",
+  "Github URL": "https://github.com/HarshShah1997/logjack",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Harsh Shah"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

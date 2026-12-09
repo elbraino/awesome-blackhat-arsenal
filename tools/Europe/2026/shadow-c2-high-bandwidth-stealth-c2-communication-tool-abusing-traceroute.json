@@ -1,0 +1,16 @@
+{
+  "Tool Name": "Shadow-C2:High-Bandwidth Stealth C2 Communication Tool Abusing Traceroute Mimicry and ICMP Time Exceeded Packets",
+  "Description": "Shadow-C2 is a Python-based C2 framework that hides command-and-control traffic inside traceroute exchanges. The implant sends ICMP Echo Requests with incrementing TTL values, and the server embeds downstream payloads in the original-datagram field of the ICMP Time Exceeded replies, with spoofed source addresses simulating a real hop-by-hop path. Upstream data travels in the ICMP Sequence Number and IP Identification fields. It is built with Python 3 and Scapy and does not depend on libpcap.",
+  "Github URL": "https://github.com/daiki-ito-olc/Shadow-C2",
+  "Tracks": [
+    "Malware Defense",
+    "Network Defense"
+  ],
+  "Speakers": [
+    "Daiki Ito",
+    "Ayato Shitomi",
+    "Masahiko Takenaka"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

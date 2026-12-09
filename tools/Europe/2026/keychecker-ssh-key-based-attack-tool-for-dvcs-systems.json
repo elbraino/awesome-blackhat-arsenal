@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Keychecker : SSH Key based attack tool for DVCS Systems",
+  "Description": "KeyChecker is a CLI tool that fingerprints SSH private keys and identifies which Git hosting accounts they unlock. It analyses keys locally for type, size, passphrase protection, and fingerprints, then validates them against GitHub, GitLab, Bitbucket, Codeberg, Gitea, and Hugging Face using SSH handshakes and read-only git ls-remote probes. Optional wordlist-based repository discovery produces a blast radius report for incident responders and red teams, and the tool avoids write operations.",
+  "Github URL": "https://github.com/cyfinoid/keychecker",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Anant Shrivastava"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

@@ -1,0 +1,13 @@
+{
+  "Tool Name": "StackTrace: Walking the Windows Call Stack Without DbgHelp, Symbols, or a Debugger",
+  "Description": "StackTrace is a Windows x64 stack inspection engine, published as a Python library, that captures call frames from a running process without loading DbgHelp.dll, symbols, or a debugger. Version 2.0 implements an x64 unwind walker that reads the PE .pdata section and UNWIND_INFO remotely through ReadProcessMemory to recover each caller, and resolves symbols from the PE export directory. Its different API call profile avoids DbgHelp-aware anti-analysis hooks used by malware and anti-cheat engines.",
+  "Github URL": "",
+  "Tracks": [
+    "Reverse Engineering"
+  ],
+  "Speakers": [
+    "Raul Mansurov"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

@@ -1,0 +1,13 @@
+{
+  "Tool Name": ".NET ROX!",
+  "Description": "ROX (Roslyn Obfuscator eXperiment) is a source-to-source transformation tool for C# code that produces buildable, obfuscated source. Its configurable protections include symbol renaming, string and constant encoding, control-flow transformations, delegate proxies, P/Invoke indirection, and source-level virtual-machine obfuscation. Reflection- and serialization-aware safety analysis helps preserve runtime behaviour, and attributes let protections target selected classes or methods for those studying software-protection tradeoffs.",
+  "Github URL": "https://github.com/jackullrich/RoX",
+  "Tracks": [
+    "Reverse Engineering"
+  ],
+  "Speakers": [
+    "Jack Ullrich"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

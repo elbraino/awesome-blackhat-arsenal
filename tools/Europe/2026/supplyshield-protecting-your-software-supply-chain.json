@@ -1,0 +1,13 @@
+{
+  "Tool Name": "SupplyShield: Protecting your software supply chain",
+  "Description": "SupplyShield is an open-source software supply chain security framework that integrates into the software development lifecycle. It generates SBOMs and performs software composition analysis in CI/CD environments, and it is designed to scale to thousands of builds per day across many microservices. This allows rapid detection of newly disclosed vulnerabilities such as log4j, and a dashboard presents metrics and actionable insights to developers and security engineers.",
+  "Github URL": "https://github.com/supplyshield/supplyshield",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Yadhu Krishna M"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

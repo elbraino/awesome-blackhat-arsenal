@@ -1,0 +1,15 @@
+{
+  "Tool Name": "CHAMELEON-REN: Advancing the OWASP Web Application Honeypot Project with Adaptive, Dynamic Education-Sector Persona's",
+  "Description": "CHAMELEON-REN is a Dockerised, stimulus-driven honeypot framework that extends the OWASP Web Application Honeypot Project. It dynamically adapts its identity, exposed paths, and technology stack in response to probing behaviour, rotating education-sector personas such as virtual learning environments, student records, finance/ERP, and research portals. The aim is to sustain engagement from automated scanners and adversaries that abandon static honeypots, with telemetry capture and structured logging for defenders.",
+  "Github URL": "https://github.com/OWASP/Honeypot-Project",
+  "Tracks": [
+    "Web AppSec",
+    "Network Defense"
+  ],
+  "Speakers": [
+    "Adrian Winckles",
+    "Gautam Mahesh Juvarajiya"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

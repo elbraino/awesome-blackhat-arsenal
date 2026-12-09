@@ -1,0 +1,16 @@
+{
+  "Tool Name": "AegisNet: Weaponizing Agentic AI for Autonomous, Self-Healing Network Defense",
+  "Description": "AegisNet is an autonomous network defense architecture that combines ML-based attack classification, a council of multiple LLM providers, and a reinforcement learning agent in one closed-loop pipeline. The council reviews each threat from security analyst, ML engineer, and threat intelligence perspectives, votes on a consensus, and feeds misclassifications back into the detector and a synthetic attack generator. The RL agent then chooses to block, rate limit, inspect, or monitor, with justifications that SOC analysts can audit.",
+  "Github URL": "",
+  "Tracks": [
+    "Network Defense"
+  ],
+  "Speakers": [
+    "Dr Sapna V M",
+    "Sumeet Tummaramatti",
+    "Sohamdeep Mandal",
+    "Prasad Honnavalli"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

@@ -1,0 +1,13 @@
+{
+  "Tool Name": "RBAC Atlas: Mapping Real-World Kubernetes Permissions and Exposing Risky Projects",
+  "Description": "RBAC Atlas is a curated database of identities and their associated Role Based Access Control policies across popular Kubernetes open-source projects. Each entry carries security annotations that highlight granted permissions, potential risks, and possible abuse scenarios. It is built on rbac-scope, a tool for analyzing the RBAC policies used by Kubernetes Operators, and helps practitioners spot overly permissive policies that could enable lateral movement or cluster takeover.",
+  "Github URL": "https://github.com/Alevsk/rbac-atlas",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Lenin Huerta"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

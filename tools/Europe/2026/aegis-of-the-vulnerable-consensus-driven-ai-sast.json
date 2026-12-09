@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Aegis of the Vulnerable: Consensus-Driven AI SAST",
+  "Description": "Aegis is an open-source framework for AI-based static application security testing that runs a panel of models over the same code behind one provider-agnostic interface. It supports HuggingFace classifiers such as CodeBERT and VulBERTa, cloud LLMs, local models through Ollama, classical ML detectors, and agentic providers such as Claude Code. A consensus engine merges the independent findings using union, majority, weighted, judge, or cascade strategies.",
+  "Github URL": "https://github.com/canoztas/aegis",
+  "Tracks": [
+    "Code Assessment",
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Can Oztas"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

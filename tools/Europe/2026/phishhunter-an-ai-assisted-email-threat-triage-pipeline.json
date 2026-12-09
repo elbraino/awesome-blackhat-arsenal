@@ -1,0 +1,14 @@
+{
+  "Tool Name": "PhishHunter: An AI-Assisted Email Threat Triage Pipeline",
+  "Description": "PhishHunter is an open-source email triage pipeline that turns a raw .eml or .msg file into a malicious, suspicious, or clean verdict with one command. It chains parsing, header analysis, body scoring, IOC extraction, multi-source threat intelligence, WHOIS enrichment, and a weighted, explainable verdict engine in which every point traces to a named signal. An optional LLM layer reasons over the evidence and recommends actions, and results export as a PDF report.",
+  "Github URL": "https://github.com/oguzpamuk/phishHunter",
+  "Tracks": [
+    "Data Forensics/Incident Response",
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Oguzcan Pamuk"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

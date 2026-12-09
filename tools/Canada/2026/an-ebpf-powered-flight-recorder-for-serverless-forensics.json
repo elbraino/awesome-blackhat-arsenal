@@ -1,0 +1,16 @@
+{
+  "Tool Name": "An eBPF-Powered Flight Recorder for Serverless Forensics",
+  "Description": "EphemeraProbe is an open-source framework for forensics in serverless environments such as AWS Lambda and Kubernetes functions, where containers vanish before disk images or memory dumps can be taken. It uses eBPF in the kernel to capture sub-second execution data, including file access, shell execution, and C2 callbacks, without modifying application code. A Panic-Flush mechanism intercepts container termination signals to drain and encrypt the evidence buffer before the environment is destroyed.",
+  "Github URL": "",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Sapna VM",
+    "Annapurna Kushal",
+    "Adarsh Nema",
+    "Prasad Honnavalli"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

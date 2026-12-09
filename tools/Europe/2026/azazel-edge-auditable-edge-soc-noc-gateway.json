@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Azazel-Edge: Auditable Edge SOC/NOC Gateway",
+  "Description": "Azazel-Edge is a local-first edge SOC/NOC gateway built around a deterministic decision loop. Telemetry is normalized into evidence, scored by separate NOC and SOC evaluators, and resolved by an Action Arbiter that selects one of five bounded responses: observe, notify, throttle, redirect, or isolate. Each decision produces a structured explanation appended to a hash-chained, tamper-evident audit log, while local AI assistance remains advisory only. It runs on Raspberry Pi-class hardware.",
+  "Github URL": "https://github.com/01rabbit/Azazel-Edge",
+  "Tracks": [
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Makoto SUGITA"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

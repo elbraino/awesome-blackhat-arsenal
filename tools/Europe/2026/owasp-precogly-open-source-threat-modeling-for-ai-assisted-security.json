@@ -1,0 +1,14 @@
+{
+  "Tool Name": "OWASP Precogly: Open Source Threat Modeling for AI-Assisted Security",
+  "Description": "OWASP Precogly is an open-source threat modeling platform designed for AI-assisted threat modeling at enterprise scale. It provides community-driven threat libraries, a data flow diagram editor with reusable templates, a unified threat analysis workspace, and integrations with taxonomies such as LINDDUN, CAPEC, MITRE ATLAS, and ATT&CK. A skills framework with bring-your-own-model support, a risk analysis module, role-specific reporting views, and CycloneDX TM-BOM integration serve security, risk, and compliance teams.",
+  "Github URL": "https://github.com/precogly/precogly",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Web AppSec"
+  ],
+  "Speakers": [
+    "Vikramaditya Narayan"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

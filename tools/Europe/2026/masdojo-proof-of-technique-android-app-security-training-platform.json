@@ -1,0 +1,14 @@
+{
+  "Tool Name": "MASDojo: Proof-of-Technique Android App-Security Training Platform",
+  "Description": "MASDojo is an open-source, self-hostable Android app-security training platform that verifies a learner performed a technique rather than checking a flag string. It boots a real Android emulator, runs the app with and without the submitted Frida script, and returns a pass or fail result with a signed evidence bundle. Its 25 per-learner seeded tasks map to OWASP MASVS and MASTG, and an optional bring-your-own-key AI mentor proposes solutions that the grader judges.",
+  "Github URL": "https://github.com/rayhanhanaputra/MASDojo",
+  "Tracks": [
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "Rayhan Ramdhany Hanaputra",
+    "Herlambang Rafli Wicaksono"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

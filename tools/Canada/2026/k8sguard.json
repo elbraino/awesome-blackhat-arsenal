@@ -1,0 +1,13 @@
+{
+  "Tool Name": "k8sGuard",
+  "Description": "K8sGuard is an open-source reinforcement learning platform that trains LLMs to find and remediate Kubernetes security vulnerabilities on live clusters. It combines an OpenEnv training gym that injects real misconfigurations, a SecurityJudge that scores agent actions with heuristics and an LLM fallback, and a GRPO pipeline that fine-tunes the model. Trained agents run kubectl, interpret output, and apply fixes across RBAC, secrets, network isolation, container runtime, and supply chain domains.",
+  "Github URL": "https://github.com/krishpyishere/k8sguard",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Krishna Priya"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

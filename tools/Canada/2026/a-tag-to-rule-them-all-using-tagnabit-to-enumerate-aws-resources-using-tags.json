@@ -1,0 +1,13 @@
+{
+  "Tool Name": "A Tag to Rule Them All: Using TagNabIt to Enumerate AWS Resources Using Tags",
+  "Description": "TagNabIt is an open-source Python tool that enumerates AWS cloud resources through tags. It can enumerate an account using API requests that need no input, brute-force IAM and other resources through service-specific tag API calls, and check whether any identity has already run tag enumeration or brute-forcing against the account. It runs locally or in Docker and helps cloud security testers find which identities can discover resources via tags.",
+  "Github URL": "https://github.com/gl4ssesbo1/TagNabIt",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Bleon Proko"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

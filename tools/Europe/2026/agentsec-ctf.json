@@ -1,0 +1,14 @@
+{
+  "Tool Name": "AgentSec-CTF",
+  "Description": "AgentSec-CTF is an open-source, containerized attack range that turns OWASP ASI04 (Agentic Supply Chain Vulnerabilities) into 13 scored, runnable challenges. Its three modules cover core supply chain attacks such as typosquatting, malicious MCP servers and RAG poisoning, an MCP ecosystem scenario built around a simulated email agent, and a Skill Lab targeting agent-to-agent skill trust. Every challenge has a toggleable guardrail showing both exploit and mitigation.",
+  "Github URL": "",
+  "Tracks": [
+    "Arsenal Lab",
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "Aamiruddin Syed"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

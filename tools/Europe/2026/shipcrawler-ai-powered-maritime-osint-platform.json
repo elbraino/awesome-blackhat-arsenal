@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Shipcrawler: AI-Powered Maritime OSINT Platform",
+  "Description": "Shipcrawler is an AI-powered OSINT investigation platform built for maritime security. It deploys AI agents to scan a vessel's digital attack surface, covering Equasis registry lookups, AIS tracking, Shodan-based internet exposure discovery, and vulnerability assessment. Each investigation phase is streamed live to the browser over SSE, and the platform produces structured outputs including an analyst report, a red-team playbook, and detection rules. It builds on the OSINT Maritime Framework.",
+  "Github URL": "https://github.com/ahmdngi/shipCrawler",
+  "Tracks": [
+    "Arsenal Lab",
+    "Internet Of Things"
+  ],
+  "Speakers": [
+    "Ahmed Nagi Nasr"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

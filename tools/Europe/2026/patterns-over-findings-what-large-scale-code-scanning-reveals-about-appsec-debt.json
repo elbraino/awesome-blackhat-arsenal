@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Patterns Over Findings: What Large-Scale Code Scanning Reveals About AppSec Debt",
+  "Description": "DrogonSec is an open-source application security scanner written in Go that combines SAST, SCA, secret detection, and IaC analysis for more than 20 languages in a single binary, with the engines running concurrently. An integrated AI remediation engine generates fix suggestions specific to the language, framework, and finding type. Findings carry CWE mapping and CVSS 3.1 scores and can be exported as text, JSON, SARIF 2.1, or HTML for developers and CI pipelines.",
+  "Github URL": "https://github.com/filipi86/drogonsec",
+  "Tracks": [
+    "Web AppSec",
+    "Code Assessment"
+  ],
+  "Speakers": [
+    "Filipi Pires"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

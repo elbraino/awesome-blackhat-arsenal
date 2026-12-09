@@ -1,0 +1,17 @@
+{
+  "Tool Name": "SkillsGoat: Learn It Yourself. Benchmark Your Scanner.",
+  "Description": "SkillsGoat is an open-source corpus of deliberately malicious AI agent skills, modeled on WebGoat, in which each example is labeled with the correct answer. Users work through the examples to learn patterns such as instructions hidden in a referenced file, exfiltration disguised as a backup, excessive permissions, and split payloads. The same labels serve as ground truth for benchmarking, so any skill scanner can be run against the corpus and graded.",
+  "Github URL": "https://github.com/nandangupta-security/SkillsGoat",
+  "Tracks": [
+    "Arsenal Lab",
+    "Code Assessment"
+  ],
+  "Speakers": [
+    "Nandan Gupta",
+    "Prashant Venkatesh",
+    "Kannan Prabu Ramamoorthy",
+    "Swarup Natukula"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

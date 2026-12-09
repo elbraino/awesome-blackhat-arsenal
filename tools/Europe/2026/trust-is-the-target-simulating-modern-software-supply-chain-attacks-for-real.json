@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Trust Is the Target: Simulating Modern Software Supply Chain Attacks for Real-World Defense",
+  "Description": "Supply Chain Attack Test Bench is a reproducible, defensive lab environment that models modern software supply chain attack classes, including typosquatting, dependency and version confusion, build and CI compromise, signing and metadata issues, lockfile abuse, and SBOM and pipeline trust failures. It runs in isolation with explicit safety gating such as testbench-only execution paths, and helps AppSec, platform, and blue teams practice detection, triage, and mitigation and validate their controls.",
+  "Github URL": "https://github.com/RAJANAGORI/supply-chain-attack-simulator",
+  "Tracks": [
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "Raja Nagori"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

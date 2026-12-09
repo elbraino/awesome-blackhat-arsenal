@@ -1,0 +1,14 @@
+{
+  "Tool Name": "IDEViewer - Securing Developer Workstations from IDE Supply Chain Threats",
+  "Description": "IDEViewer is an open-source, cross-platform security tool that monitors developer workstations for supply chain threats from IDE extensions, software dependencies, plaintext secrets, and AI development tools. Written in Go, it runs as a lightweight daemon that scans extensions across more than seven IDEs, scores their permissions against a risk model, inventories packages, and detects AI tool configurations. Results go to a self-hosted Flask portal with dashboards, alerting, OSV.dev CVE lookups, and SARIF and CSV output.",
+  "Github URL": "https://github.com/securient/ideviewer-oss",
+  "Tracks": [
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Vinod Tiwari",
+    "Anirudh Duggal"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

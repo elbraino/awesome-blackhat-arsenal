@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Eren: Reachability Triage for Fuzz Harnesses vs. Production Routes",
+  "Description": "Eren is a reachability triage tool that compares a fuzz harness entry point with one or more declared production input boundaries. It builds a Clang-based call model, traces each side to selected operations, and shows where the paths meet, reporting UNKNOWN and naming the stopping point when an indirect call or incomplete body blocks the trace. An LLM can optionally draft the input specification, and the tool runs in a terminal or a local web UI.",
+  "Github URL": "https://github.com/cemonatk/eren-reach",
+  "Tracks": [
+    "Code Assessment",
+    "Reverse Engineering"
+  ],
+  "Speakers": [
+    "Cem Onat Karagun"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

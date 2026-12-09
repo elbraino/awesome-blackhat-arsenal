@@ -1,0 +1,15 @@
+{
+  "Tool Name": "Nika: Cross-File Taint Analysis for Java Microservices with AI-Assisted Exploitability Analysis",
+  "Description": "Nika is an open-source static application security testing framework for Java that performs deterministic, cross-file interprocedural taint analysis using a Code Property Graph. It traces untrusted input across controllers, services, and repositories to sensitive sinks, detecting issues such as SQL injection, command injection, SSRF, XXE, and insecure deserialization. Teams can add custom sources, sinks, sanitizers, and OpenGrep rules, use diff-aware scanning in code review, and enable optional AI-assisted exploitability prioritisation.",
+  "Github URL": "",
+  "Tracks": [
+    "Code Assessment",
+    "Web AppSec"
+  ],
+  "Speakers": [
+    "Vaibhav Rajput",
+    "Praveen Kanniah"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

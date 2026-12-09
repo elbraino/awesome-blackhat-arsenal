@@ -1,0 +1,13 @@
+{
+  "Tool Name": "vwhois: A Client and Parser for Chaotic WHOIS Formats",
+  "Description": "vwhois is an open-source WHOIS client and parser, usable from Python or the command line, built for the heterogeneous response formats used across registries and TLDs. It identifies the appropriate WHOIS server, follows referrals and related records, applies registry-specific parsing logic, and converts raw responses into a single normalized structure. The raw responses are preserved verbatim alongside the parsed fields, supporting verification in threat intelligence, incident response, and forensic work.",
+  "Github URL": "https://github.com/hada2/vwhois",
+  "Tracks": [
+    "OSINT - Open Source Intelligence"
+  ],
+  "Speakers": [
+    "Hiroki Hada"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

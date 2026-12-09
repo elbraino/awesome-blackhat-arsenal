@@ -1,0 +1,15 @@
+{
+  "Tool Name": "LLMGoat: Offensive LLM Security Environment",
+  "Description": "LLMGoat is a locally hosted, interactive security environment for practising attacks against LLM-powered applications. It covers all ten vulnerabilities from the OWASP LLM Top 10, including prompt injection, system prompt leakage, data poisoning, and unbounded consumption, each built as its own live scenario with a chatbot to exploit. It helps people building with large language models understand how these attacks work and what impact they have.",
+  "Github URL": "https://github.com/ine-labs/LLMGoat",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Litesh Ghute",
+    "G Khartheesvar",
+    "Ashish Bhangale"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

@@ -1,0 +1,16 @@
+{
+  "Tool Name": "NOCgentic: Hands-On Threat Hunting with Live Black Hat Data",
+  "Description": "NOCgentic is an open-source multi-agent threat hunting tool built by the Black Hat NOC team to help secure the conference network. It takes an analyst's questions and ideas and dispatches agents to search network telemetry for threats and network conditions. It is connected to the same data that threat analysts use in the Black Hat NOC.",
+  "Github URL": "https://github.com/bhnoc/NOCgentic",
+  "Tracks": [
+    "Arsenal Lab",
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Mike Spicer",
+    "James Pope",
+    "Shaun Price"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

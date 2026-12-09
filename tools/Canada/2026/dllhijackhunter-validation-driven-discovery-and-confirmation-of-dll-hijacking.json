@@ -1,0 +1,13 @@
+{
+  "Tool Name": "DLLHijackHunter: Validation-Driven Discovery and Confirmation of DLL Hijacking Paths on Windows",
+  "Description": "DLLHijackHunter is an open-source Windows tool that discovers and confirms DLL hijacking opportunities. It scans services, scheduled tasks, startup items, COM objects, AutoElevate surfaces, and PE imports, reduces noise through hard and soft filtering, and can validate live paths with a benign canary DLL that records execution metadata instead of running a payload. Available as GUI and CLI, it gives red teams, researchers, and defenders evidence-backed triage and remediation guidance.",
+  "Github URL": "https://github.com/projectmerai/DLLHijackHunter",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Jayendra Yogi"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

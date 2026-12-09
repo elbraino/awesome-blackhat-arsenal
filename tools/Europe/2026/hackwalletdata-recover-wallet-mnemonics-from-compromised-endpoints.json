@@ -1,0 +1,14 @@
+{
+  "Tool Name": "HackWalletData: Recover Wallet Mnemonics from Compromised Endpoints",
+  "Description": "HackWalletData is a cross-platform post-exploitation framework for recovering plaintext mnemonic phrases from browser extension wallets on compromised endpoints. It packages wallet-specific recovery material into a portable .hwd file that can be moved between Windows, macOS, and Linux and used for offline recovery when the correct password is supplied. It covers MetaMask, OKX Wallet, Phantom, Binance Wallet, Trust Wallet, and Coinbase Wallet, helping red teams, wallet developers, and defenders evaluate the impact of endpoint compromise.",
+  "Github URL": "https://github.com/slimwang/HackWalletData",
+  "Tracks": [
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "Liyong Wang",
+    "He Li"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

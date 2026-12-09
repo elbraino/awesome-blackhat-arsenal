@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Detecting RAG Poisoning: HubScan and the Hidden Threat of Adversarial Hubness",
+  "Description": "Adversarial Hubness Detector (HubScan) is an open-source security scanner that checks vector databases and RAG systems for adversarial hubs, crafted embeddings that hijack similarity search and surface in top results for unrelated queries. It uses robust statistical detection, cluster spread analysis, and domain-aware scanning to flag hostile hubs as extreme outliers while limiting false positives. It supports FAISS, Pinecone, Qdrant, and Weaviate, helping security teams protect RAG pipelines from poisoning.",
+  "Github URL": "https://github.com/cisco-ai-defense/adversarial-hubness-detector",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Idan Habler",
+    "Vineeth Sai Narajala"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

@@ -1,0 +1,14 @@
+{
+  "Tool Name": "ClawSec: Hardening the Agent Skill Supply Chain Across Four Runtimes",
+  "Description": "ClawSec is an open-source (AGPL-3.0) security skill suite that installs directly into AI agents on OpenClaw, NanoClaw, Hermes, and Picoclaw. It provides file-integrity protection that detects and auto-restores tampered identity and instruction files, a cryptographically signed security advisory feed, a vulnerability scanner combining dependency analysis, SAST, and agent-aware DAST, install verification using signed SHA-256 checksums, and runtime traffic-monitoring baselines for exfiltration and injection detection.",
+  "Github URL": "https://github.com/prompt-security/clawsec",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "David Abutbul"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

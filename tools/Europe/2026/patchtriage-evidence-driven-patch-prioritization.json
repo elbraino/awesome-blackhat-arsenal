@@ -1,0 +1,13 @@
+{
+  "Tool Name": "PatchTriage: Evidence-Driven Patch Prioritization",
+  "Description": "PatchTriage is an open-source, local-first vulnerability decision engine that implements the CERT/CC SSVC Deployer model. It ingests Trivy, Grype, and osv-scanner output or CycloneDX and SPDX SBOMs, deduplicates findings, and adds EPSS, CISA KEV, NVD, and vendor evidence. A deterministic engine returns Defer, Scheduled, Out-of-Cycle, or Immediate with the decision path and evidence provenance, while optional AI only improves rationale and remediation wording and cannot change the outcome.",
+  "Github URL": "https://github.com/d01ki/PatchTriage",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "DAIKI SAKAMOTO"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

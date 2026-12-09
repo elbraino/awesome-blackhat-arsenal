@@ -1,0 +1,16 @@
+{
+  "Tool Name": "Cloudrift: Cloud Security Exposure &amp; Trust Mapping Engine",
+  "Description": "Cloudrift is a cloud security analysis tool that shows what assets exist, who owns them, what is externally exposed, and where security and cost risks lie across multi-account AWS environments. It combines asset discovery across DNS, S3, CloudFront, API Gateway, ACM, and IAM roles with exposure detection, ownership mapping across AWS Organizations, trust relationship analysis, cost estimation, and risk-based prioritization. Findings are delivered as structured output, a terminal report, and a web dashboard.",
+  "Github URL": "https://github.com/Cl0udrift/cloudrift",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Mohammad Arif",
+    "Prashant Venkatesh",
+    "Rohit Hadge",
+    "Adlin Seedon D'Souza"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

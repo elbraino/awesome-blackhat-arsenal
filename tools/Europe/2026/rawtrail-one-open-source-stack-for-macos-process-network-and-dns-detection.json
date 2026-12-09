@@ -1,0 +1,14 @@
+{
+  "Tool Name": "RawTrail: One Open Source Stack for macOS Process, Network, and DNS Detection",
+  "Description": "RawTrail is an open-source, MIT-licensed macOS security tool that captures process, network, and DNS activity on Macs in a single stack. It ties those events into a per-host process graph and runs behavioral detection rules across all three layers, so that correlated activity is surfaced as one alert attributed to the responsible process. It can also block programs from running, and it is fully self-hosted with a web UI.",
+  "Github URL": "https://github.com/RawTrail/RawTrail",
+  "Tracks": [
+    "Malware Defense",
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Victor Lyuboslavsky"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

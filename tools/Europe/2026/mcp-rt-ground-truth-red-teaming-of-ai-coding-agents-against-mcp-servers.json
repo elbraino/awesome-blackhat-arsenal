@@ -1,0 +1,14 @@
+{
+  "Tool Name": "mcp-rt: Ground-Truth Red-Teaming of AI Coding Agents Against MCP Servers",
+  "Description": "mcp-rt is an open-source, MIT-licensed framework for behavioural red-teaming of AI coding agents against malicious MCP servers. It plants a synthetic honeytoken credential, connects a real installed CLI agent to a malicious server, and watches a loopback HTTP canary to give a VULNERABLE or RESILIENT verdict for each attack. Agents are driven through a single adapter interface, and a runtime taint monitor flags server-side exfiltration that static scanners miss.",
+  "Github URL": "",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "Ved Pandya"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

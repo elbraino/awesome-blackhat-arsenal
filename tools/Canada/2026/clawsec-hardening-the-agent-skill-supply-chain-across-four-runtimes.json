@@ -1,0 +1,13 @@
+{
+  "Tool Name": "ClawSec: Hardening the Agent Skill Supply Chain Across Four Runtimes",
+  "Description": "ClawSec is an open-source, AGPL-3.0 project that secures the skill supply chain of four agent runtimes, OpenClaw, NanoClaw, Hermes, and Picoclaw, through a single signed, fail-closed trust pipeline. It provides a signed CVE advisory feed, platform-aware install gating with two-step approval, runtime attestation with deterministic baseline diffs, and drift detection on agent identity files. A separately packaged self-pen-testing skill lets operators find weaknesses before attackers do.",
+  "Github URL": "https://github.com/prompt-security/clawsec",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "David Abutbul"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

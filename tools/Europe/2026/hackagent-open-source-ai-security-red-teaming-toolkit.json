@@ -1,0 +1,14 @@
+{
+  "Tool Name": "HackAgent: open-source AI Security red-teaming toolkit",
+  "Description": "HackAgent is an open-source red-teaming framework for structured, risk-driven evaluation of LLMs and AI agents. It breaks high-level risk categories into concrete threats with risk profiles that link attack strategies to benchmarks and techniques, and scores results with multi-judge evaluation and agreement analysis. A CLI, interactive terminal, web dashboard, and Python SDK cover batch runs, live monitoring, and post-run analysis for teams assessing AI system vulnerabilities.",
+  "Github URL": "https://github.com/AISecurityLab/hackagent",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Nicola Franco"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

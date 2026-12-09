@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Honey-AI: Deceiving AI Agents, Prompt Thieves, and LLM Attack Tooling",
+  "Description": "Honey-AI is an AI-native honeypot and deception framework for studying attacks against LLM infrastructure. It mimics OpenAI-compatible, Anthropic, Gemini, Cohere, and Azure OpenAI APIs, MCP servers, vector database surfaces, and SSH lures without forwarding traffic to real providers. It records fake API key testing, model enumeration, MCP discovery, prompt theft attempts, injection callbacks, and canary credential reuse, and visualizes timelines so defenders can distinguish generic scanning from agentic behaviour.",
+  "Github URL": "",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Adam Toscher"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

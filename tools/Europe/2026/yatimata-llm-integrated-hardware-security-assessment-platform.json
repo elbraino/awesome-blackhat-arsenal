@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Yatimata: LLM-Integrated Hardware Security Assessment Platform",
+  "Description": "Yatimata is an open-source hardware security assessment platform built on the Raspberry Pi 5. It exposes hardware operations as typed capabilities with an explicit schema and declared side effects. Wi-Fi analysis, SDR capture, and firmware inspection all run through a single validated interface, which an LLM can plan against and drive without needing to issue arbitrary commands.",
+  "Github URL": "https://github.com/shiosa1t/yatimata",
+  "Tracks": [
+    "Hardware/Embedded",
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Shio Kudo"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

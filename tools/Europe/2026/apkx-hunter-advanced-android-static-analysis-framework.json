@@ -1,0 +1,14 @@
+{
+  "Tool Name": "APKX-Hunter: Advanced Android Static Analysis Framework",
+  "Description": "APKX-Hunter is an open-source Android static analysis framework written in C that automates extraction and analysis of APK, APKS, APKM, XAPK, and ZIP packages. It combines JADX and APKTool decompilation with manifest and permission analysis, exported component detection, endpoint and hardcoded secret discovery, cloud configuration discovery, and native library analysis. An OWASP MASVS scanning engine covers 15 categories, and an offline machine-learning classifier assigns confidence scores to detected secrets for triage.",
+  "Github URL": "",
+  "Tracks": [
+    "Reverse Engineering",
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Devesh Kachhawaha"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

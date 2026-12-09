@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Chat Template Backdoor Scanner",
+  "Description": "GGUF Chat Template Scanner is an open-source tool built to detect poisoned Jinja2 chat templates embedded in GGUF model files, which can be backdoored to inject attacker-controlled instructions at inference time without changing model weights. It extracts embedded templates, runs configurable heuristic analysis for suspicious patterns, and scans local files, remote URLs, and entire Hugging Face repositories at scale. It helps teams vet open-weight LLMs before use, including in CI/CD pipelines.",
+  "Github URL": "https://github.com/pillar-labs/chat_template_scanner",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Ariel Fogel"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

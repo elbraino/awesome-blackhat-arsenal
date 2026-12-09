@@ -1,0 +1,13 @@
+{
+  "Tool Name": "UEFI Disk Cloner: Pre-OS Forensic Imaging",
+  "Description": "UEFI Disk Cloner is a pre-OS forensic imaging tool that runs in the UEFI environment before the operating system loads, letting investigators create full disk images without passwords or biometric authentication. It performs crash-resumable block-level cloning using NVRAM persistence, so multi-hour imaging operations survive power failures. It also preserves the GPT partition table and uses firmware-safe I/O scheduling to prevent timeouts on problematic drives.",
+  "Github URL": "",
+  "Tracks": [
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Kartik Joshi"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

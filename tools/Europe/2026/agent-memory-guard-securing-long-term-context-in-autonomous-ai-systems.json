@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Agent Memory Guard: Securing Long-Term Context in Autonomous AI Systems",
+  "Description": "Agent Memory Guard is an open-source runtime defense layer, maintained as an OWASP project, that screens every read and write to an AI agent's memory. It blocks prompt injection, secret leakage, and integrity tampering before they can corrupt agent behaviour across sessions, addressing memory and context poisoning (OWASP ASI06). It is designed as a drop-in for frameworks including LangChain, OpenAI Agents, AutoGen, CrewAI, and mem0.",
+  "Github URL": "https://github.com/OWASP/www-project-agent-memory-guard",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Vaishnavi Gudur"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

@@ -1,0 +1,14 @@
+{
+  "Tool Name": "DefenseClaw: Security Governance for Agentic AI",
+  "Description": "DefenseClaw is an open-source security governance layer for agentic AI systems built on OpenClaw. It scans skills, MCP servers, plugins, and generated code before execution, produces structured findings, and enforces block or allow decisions based on risk. Working alongside tools such as NVIDIA OpenShell, it adds access checks, runtime monitoring of agent activity, record keeping, and rule enforcement to reduce supply chain risk, prompt injection, unsafe execution, and data theft.",
+  "Github URL": "https://github.com/cisco-ai-defense/defenseclaw",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Idan Habler",
+    "Vineeth Sai Narajala"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

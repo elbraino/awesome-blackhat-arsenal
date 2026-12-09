@@ -1,0 +1,13 @@
+{
+  "Tool Name": "SimpleRisk: Governance, Risk Management &amp; Compliance",
+  "Description": "SimpleRisk is an open-source, web-based governance, risk management, and compliance tool released under the Mozilla Public License 2.0. It lets organizations manage control frameworks, policies, and exceptions, conduct risk assessments and prioritization, track mitigation activities and audit workflows, and customize formulas, fields, and reports. It is aimed at teams that lack the budget for enterprise GRC platforms and would otherwise rely on spreadsheets and manual processes.",
+  "Github URL": "https://github.com/simplerisk/code",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Josh Sokol"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

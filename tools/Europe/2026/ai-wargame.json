@@ -1,0 +1,15 @@
+{
+  "Tool Name": "AI Wargame",
+  "Description": "AI Wargame is an attack and defence game in which each player receives an AI chatbot holding a secret. Players harden their own chatbot by editing and pushing changes to its source code repository while attacking other players' chatbots to extract their secrets. It follows a king-of-the-hill format where the chatbot that survives longest wins, and it is open to all skill levels.",
+  "Github URL": "",
+  "Tracks": [
+    "Arsenal Lab"
+  ],
+  "Speakers": [
+    "Pedram Hayati",
+    "Davide Cioccia",
+    "Harley Wilson"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

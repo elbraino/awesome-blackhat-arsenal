@@ -1,0 +1,15 @@
+{
+  "Tool Name": "Droid ASC: R8 Compiler Optimization as a DeCompiler Primitive",
+  "Description": "Droid ASC is an Android decompiler that queries the compiled APK directly as a read-only database instead of building global indexes first. It probes the Deflate bitstream to extract metadata without full inflation, uses the physical layouts left by R8 compiler optimizations to run fast cross-DEX searches, and rebuilds a minimal DEX in memory to decompile only the targeted classes. It helps reverse engineers analyse very large APKs quickly with low memory use.",
+  "Github URL": "https://github.com/MG1937/ASC",
+  "Tracks": [
+    "Reverse Engineering",
+    "Code Assessment"
+  ],
+  "Speakers": [
+    "WeiMin Cheng",
+    "Zhihan Lin"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

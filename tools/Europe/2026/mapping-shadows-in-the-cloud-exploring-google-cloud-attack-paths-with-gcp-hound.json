@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Mapping Shadows in the Cloud: Exploring Google Cloud Attack Paths with GCP-Hound and OpenGraph",
+  "Description": "GCP-Hound is an open-source tool that automates the discovery of attack paths in Google Cloud Platform. Using BloodHound's OpenGraph, it turns privilege chains, secret access, and service account impersonation scenarios into BloodHound-style graphs. Mapping these relationships helps security teams expose hidden identity risks and visualise cloud security in their GCP environments.",
+  "Github URL": "https://github.com/F41zK4r1m/GCP-Hound",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Faiz Karim"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

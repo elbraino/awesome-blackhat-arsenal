@@ -1,0 +1,13 @@
+{
+  "Tool Name": "LIMA: Lightweight Integrity Monitoring Architecture for OT/ICS Environments",
+  "Description": "LIMA is a low-cost physical integrity monitoring system for operational technology environments where commercial tamper detection is too expensive or impractical. Each node is built on the nRF52840 microcontroller running Zephyr RTOS and uses ECDSA-P256 signing and AES-256-GCM encryption to produce attested tamper event records sent over BLE. The gateway verifies outer signatures as a blind relay, and decryption happens only on operator-controlled hardware through a dedicated Rust client.",
+  "Github URL": "",
+  "Tracks": [
+    "Internet Of Things"
+  ],
+  "Speakers": [
+    "Justin Knox"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

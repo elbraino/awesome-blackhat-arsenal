@@ -1,0 +1,16 @@
+{
+  "Tool Name": "The Agent Asked. We Allowed. Now What?",
+  "Description": "This open-source runtime discovery tool identifies LLM-powered applications and AI agents running on a system without modifying their code. It correlates local processes with LLM provider traffic and monitors file access, command execution, subprocess creation, and network activity. It is aimed at organizations that lack visibility into which agents are active in terminals, IDEs, browsers, and internal workflows, and what those agents are doing.",
+  "Github URL": "",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Liran Lavi",
+    "Sarit Yerushalmi",
+    "Daniel Johnston"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

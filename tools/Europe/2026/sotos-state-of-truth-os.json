@@ -1,0 +1,14 @@
+{
+  "Tool Name": "sotOs: State Of Truth OS",
+  "Description": "sotOs is a deception operating system built on the seL4 microkernel that runs real, unmodified Linux software inside capability-confined sandboxes called sotBoxes, with syscalls serviced out of process by a user-space ABI layer. Its network face reproduces the TLS 1.3 and SSH-2.0 fingerprints of a real nginx:alpine host. Operators can switch a sandbox between pass-through, silent write rollback, and canary content tiers without the guest noticing, while observing every syscall.",
+  "Github URL": "",
+  "Tracks": [
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Lucas Sotomayor",
+    "Diego Staino"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

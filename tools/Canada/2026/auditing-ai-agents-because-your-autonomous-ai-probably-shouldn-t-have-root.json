@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Auditing AI Agents: Because Your Autonomous AI Probably Shouldn't Have Root",
+  "Description": "AgentSec is an open-source tool that automates security analysis of AI agent workflows built on several agentic frameworks. Using AST-based static analysis, it extracts agent workflows, tool assignments, and system prompts, generates visual graphs, and maps components to vulnerabilities such as unrestricted web search enabling SSRF, unsandboxed code interpreters, and agents that leak instructions under adversarial input. It gives teams deploying AI agents visibility into excessive permissions and missing input validation.",
+  "Github URL": "https://github.com/yohanguez/AgentSec",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Yohan Guez"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

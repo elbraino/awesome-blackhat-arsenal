@@ -1,0 +1,16 @@
+{
+  "Tool Name": "Cove: Building Blocks for Verifiable Confidential Computing Workflows",
+  "Description": "Cove is an open-source framework for orchestrating confidential computing workflows in which mutually distrusting parties run a joint computation over private artifacts and obtain verifiable evidence that it was performed as agreed. It provides reusable primitives that abstract the security-sensitive operations of running audits in a trusted execution environment. Parties can compose custom workflows over varying participants, artifact types, and stage dependencies, for use cases such as private fine-tuning.",
+  "Github URL": "",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Stephanie Ding",
+    "Robin Cheng",
+    "Erika Lee",
+    "Daniel Kang"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

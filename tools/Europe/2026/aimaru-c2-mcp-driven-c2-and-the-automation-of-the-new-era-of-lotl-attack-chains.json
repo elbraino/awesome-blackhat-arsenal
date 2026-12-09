@@ -1,0 +1,14 @@
+{
+  "Tool Name": "AIMARU C2: MCP-Driven C2 and the Automation of the new era of LotL Attack Chains",
+  "Description": "AIMARU C2 is an autonomous red team command-and-control framework built on the Model Context Protocol, in which an MCP client turns PowerShell implants into an LLM-driven remote access tool. Operators issue high-level intent in natural language while the LLM uses real-time system context to generate and execute tailored code. A multi-step auto-iteration engine uses session-scoped memory to learn from failures and escalate through a five-level complexity ladder up to LOLBins.",
+  "Github URL": "https://github.com/mloborom/aimaru-c2",
+  "Tracks": [
+    "Exploitation and Ethical Hacking",
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Mario Lobo"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

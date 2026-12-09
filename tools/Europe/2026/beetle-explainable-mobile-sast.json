@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Beetle: Explainable Mobile SAST",
+  "Description": "Beetle is an open-source, offline-first static analysis platform for Android and iOS applications, with support for Flutter and React Native. Each finding is tied to an exact source file and line, backed by evidence, classified as application-owned or library-owned, and assigned a confidence tier. It correlates findings into attack chains only when an inter-procedural taint flow links entry component to sink, maps coverage to OWASP MASVS, and exports PDF, SARIF, and CycloneDX SBOM.",
+  "Github URL": "https://github.com/f3rb123/beetle",
+  "Tracks": [
+    "Code Assessment",
+    "Reverse Engineering"
+  ],
+  "Speakers": [
+    "Althaf Noushad"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

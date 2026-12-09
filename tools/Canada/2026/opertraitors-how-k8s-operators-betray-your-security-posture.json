@@ -1,0 +1,13 @@
+{
+  "Tool Name": "OperTraitors: How K8s Operators Betray Your Security Posture",
+  "Description": "OperTraitor is an AI-based Kubernetes vulnerability assessment tool that exposes over-permissioned operators and their service accounts. It collects the YAML manifests of installed or cataloged operators, extracts their RBAC configurations, and feeds them to an LLM-powered analysis engine that compares each operator's stated purpose with its granted privileges to produce a normalized risk score. A local web GUI lets defenders map excessive permissions and assess the blast radius of third-party deployments.",
+  "Github URL": "https://github.com/PaloAltoNetworks/opertraitor",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Lior Yakim"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

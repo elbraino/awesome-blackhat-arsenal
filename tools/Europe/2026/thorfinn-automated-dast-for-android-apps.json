@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Thorfinn: Automated DAST for Android Apps",
+  "Description": "Thorfinn is an open-source tool that finds and validates client-side vulnerabilities in Android applications, such as WebView hijacking and intent redirection. It extracts the APK from a connected device or emulator and combines Android-aware taint analysis, manifest auditing, pattern checks, and hardcoded secret detection. Findings are triaged by an LLM, and for likely true positives it generates proof-of-concept payloads, executes them on the device, and collects runtime evidence in an HTML report.",
+  "Github URL": "https://github.com/PhonePe/thorfinn",
+  "Tracks": [
+    "Code Assessment"
+  ],
+  "Speakers": [
+    "Vishal Saini",
+    "Praveen Kanniah"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

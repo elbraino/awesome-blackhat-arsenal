@@ -1,0 +1,13 @@
+{
+  "Tool Name": "InQL - Burp Extension for Advanced GraphQL Testing",
+  "Description": "InQL is an open-source Burp Suite extension for security testing of GraphQL endpoints. It helps researchers explore schemas, identify misconfigurations, and test for vulnerabilities such as resource exhaustion, and it can reconstruct schemas from historical HTTP request logs and JavaScript bundles when introspection is disabled. It also finds circular references automatically and sorts schema operations by their potential security risk.",
+  "Github URL": "https://github.com/doyensec/inql",
+  "Tracks": [
+    "Web AppSec"
+  ],
+  "Speakers": [
+    "Bartłomiej Górkiewicz"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

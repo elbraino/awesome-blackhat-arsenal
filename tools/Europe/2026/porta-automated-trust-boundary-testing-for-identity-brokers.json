@@ -1,0 +1,17 @@
+{
+  "Tool Name": "PORTA: Automated Trust Boundary Testing for Identity Brokers",
+  "Description": "PORTA is a testing tool for identity brokers, the components that translate an identity provider authentication session into a session for a downstream application. It uses LLMs to instantiate five generic invariants for the broker under test and to generate request sequences that try to violate them. The sequences run against a live instance, and a deterministic engine decides the outcome from the broker's actual responses, helping researchers find trust translation vulnerabilities.",
+  "Github URL": "https://github.com/dlgroupuoft/PORTA",
+  "Tracks": [
+    "Cloud Security",
+    "Web AppSec"
+  ],
+  "Speakers": [
+    "Zixu Zhou",
+    "David Lie",
+    "Xiangyu Guo",
+    "Ilya Grishchenko"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

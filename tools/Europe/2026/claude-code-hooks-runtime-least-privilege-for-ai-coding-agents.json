@@ -1,0 +1,14 @@
+{
+  "Tool Name": "claude-code-hooks: Runtime Least Privilege for AI Coding Agents",
+  "Description": "claude-code-hooks is an open-source, MIT-licensed toolkit that enforces least privilege on AI coding agents at runtime. It intercepts tool calls through PreToolUse and PostToolUse hooks and allows, denies, or modifies them in a separate process outside the model, so prompt injection cannot bypass it. It blocks actions such as destructive shell commands, force pushes to main, and .env exfiltration, and provides severity thresholds and a JSONL audit log.",
+  "Github URL": "https://github.com/karanb192/claude-code-hooks",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Code Assessment"
+  ],
+  "Speakers": [
+    "Karan Bansal"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

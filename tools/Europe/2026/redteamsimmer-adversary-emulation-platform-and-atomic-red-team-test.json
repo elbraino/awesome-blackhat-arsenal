@@ -1,0 +1,14 @@
+{
+  "Tool Name": "RedTeamSimmer: Adversary Emulation Platform and Atomic Red Team Test Orchestration",
+  "Description": "RedTeamSimmer is an open-source, web-based adversary emulation platform for orchestrating Atomic Red Team tests across enterprise Windows environments. A Flask server, lightweight Golang agents, and a real-time web interface let operators run MITRE ATT&CK mapped techniques on multiple endpoints with automatic prerequisite handling and live output. It ships emulation plans modeled on threat actors such as APT28 and FIN7, plus detection rule mappings for Sigma, Splunk, and Elastic Security.",
+  "Github URL": "https://github.com/BreachSimRange/RedTeamSimmer",
+  "Tracks": [
+    "Exploitation and Ethical Hacking",
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Abhijith B R"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

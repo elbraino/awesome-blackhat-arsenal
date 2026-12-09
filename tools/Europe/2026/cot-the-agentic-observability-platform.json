@@ -1,0 +1,13 @@
+{
+  "Tool Name": "cot. - The Agentic Observability Platform",
+  "Description": "cot. is a self-hosted observability platform for autonomous AI coding agents. It records the chain of prompts, actions, and outcomes behind agent sessions, including shell commands, file changes, and delegated work, so the reasoning remains reviewable after a session ends. Traces stay on infrastructure the operator controls, giving security and engineering teams evidence of how agents think and act.",
+  "Github URL": "https://github.com/cot-intelligence/cot",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Kumar Ashwin"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

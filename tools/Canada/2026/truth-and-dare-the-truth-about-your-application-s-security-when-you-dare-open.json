@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Truth and Dare: The TRUTH About Your Application's Security When You DARE Open It to Citizen Developers",
+  "Description": "Truth and Dare is research into the security of low-code/no-code applications built by citizen developers in Microsoft Power Platform, Copilot Studio, and UiPath. Based on scans of hundreds of thousands of such applications, it documents misconfigurations and attacks including SQL injection against public AI agents, dependency confusion in UiPath workflows, and phishing from corporate domains. The abstract mentions countermeasures and an open-source visibility tool but does not name it.",
+  "Github URL": "",
+  "Tracks": [
+    "Web AppSec"
+  ],
+  "Speakers": [
+    "Alon Dankner"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

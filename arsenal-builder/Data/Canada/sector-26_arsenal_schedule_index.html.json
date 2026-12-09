@@ -1,0 +1,658 @@
+[
+  {
+    "tool_name": "A Tag to Rule Them All: Using TagNabIt to Enumerate AWS Resources Using Tags",
+    "tool_id": "58263",
+    "speakers": [
+      "Bleon Proko"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": null,
+    "description": ""
+  },
+  {
+    "tool_name": "AegisNet: Weaponizing Agentic AI for Autonomous, Self-Healing Network Defense",
+    "tool_id": "54807",
+    "speakers": [
+      "Dr Sapna V M",
+      "Sumeet Tummaramatti",
+      "Sohamdeep Mandal",
+      "Prasad Honnavalli"
+    ],
+    "tracks": [
+      "Network"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Abstract Traditional intrusion detection systems have three fundamental problems: they break under pressure, they can't read context, and they flood SOC analysts with alerts that nobody can explain. As networks get more complex and attacks get more adaptive, static rules and black-box anomaly scores aren't enough anymore. This research introduces a fully autonomous defense architecture that combines ML-based attack classification, a decentralized LLM council, and a reinforcement learning agent into a single, closed-loop pipeline. The architecture is built around three core ideas. First, instead of relying on one AI model or one cloud API, we run a council of multiple LLM providers, each analyzing every threat through a different expert lens: a security analyst, an ML engineer, and a threat intelligence reviewer, then voting to reach a consensus. Second, that council is directly wired into both the detector and an adversarial synthetic attack generator, so every misclassification the system makes gets fed back in as training fuel, continuously closing blind spots without human intervention. Third, the output of that council feeds a reinforcement learning agent that doesn't just block threats; it calculates the smartest response given the current state of the network, weighing threat confidence against real-time saturation before it acts. The results hold up in practice. Running an XGBoost ensemble augmented with intelligent attacker agents simulating DDoS, PortScan, and evasion payloads, the system hits 95%+ accuracy on the CIC-Darknet2020 dataset. The hybrid LLM layer is specifically engineered to survive adversarial conditions; if a cloud provider goes dark mid-attack, the system recalculates consensus across surviving nodes and keeps running without interruption. The RL defender executes precision responses, BLOCK_SOURCE, RATE_LIMIT, DEEP_PACKET_INSPECTION, or MONITOR, based on a mathematically calculated tradeoff between neutralizing the threat and keeping the network operational. The result is a system that doesn't just detect threats and hand them to a human. It detects, reasons, explains, and responds on its own, with every decision backed by structured, multi-perspective justifications that a Tier-1 analyst can actually read and audit."
+  },
+  {
+    "tool_name": "AI Escape Room",
+    "tool_id": "58288",
+    "speakers": [
+      "Brad Edwards"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": ""
+  },
+  {
+    "tool_name": "AI Escape Room",
+    "tool_id": "58289",
+    "speakers": [
+      "Brad Edwards"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": ""
+  },
+  {
+    "tool_name": "AI Provenance Kit",
+    "tool_id": "58286",
+    "speakers": [
+      "Ankit Garg"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": ""
+  },
+  {
+    "tool_name": "AI Provenance Kit",
+    "tool_id": "58287",
+    "speakers": [
+      "Ankit Garg"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": ""
+  },
+  {
+    "tool_name": "An eBPF-Powered Flight Recorder for Serverless Forensics",
+    "tool_id": "54886",
+    "speakers": [
+      "Sapna VM",
+      "Annapurna Kushal",
+      "Adarsh Nema",
+      "Prasad Honnavalli"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Serverless environments (AWS Lambda, K8s functions) are \"forensic black holes.\" Because containers vanish in milliseconds, traditional forensic artifacts like disk images or memory dumps simply do not exist. EphemeraProbe is an open-source, production-ready framework designed to solve this \"blind window.\" By leveraging eBPF as a trust anchor in the kernel, EphemeraProbe captures sub-second execution data including file access, shell execution, and C2 callbacks without modifying the application code. It introduces a unique \"Panic-Flush\" mechanism that intercepts container termination signals (SIGTERM) to drain and encrypt the evidence buffer before the environment is destroyed, ensuring that no attack trace is lost to ephemerality."
+  },
+  {
+    "tool_name": "APTL: Advanced Purple Team Labs",
+    "tool_id": "54785",
+    "speakers": [
+      "Brad Edwards"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": "APTL is an OSS, Docker-based purple team lab with an OSS SOC stack, MCPs, and scenario system that allows users to pit agents against each other, research red and blue team agent behaviour, and test their enhancement strategies. The lab runs on commodity hardware with consumer-grade AI services and captures all telemetry to support research and review. MIT licensed."
+  },
+  {
+    "tool_name": "APTL: Advanced Purple Team Labs",
+    "tool_id": "57607",
+    "speakers": [
+      "Brad Edwards"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": "APTL is an OSS, Docker-based purple team lab with an OSS SOC stack, MCPs, and scenario system that allows users to pit agents against each other, research red and blue team agent behaviour, and test their enhancement strategies. The lab runs on commodity hardware with consumer-grade AI services and captures all telemetry to support research and review. MIT licensed."
+  },
+  {
+    "tool_name": "Auditing AI Agents: Because Your Autonomous AI Probably Shouldn't Have Root",
+    "tool_id": "54835",
+    "speakers": [
+      "Yohan Guez"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "AI agents are rapidly moving into production—autonomously executing code, calling APIs, and searching the web. But traditional security tools can't analyze these multi-agent workflows, and manually auditing agent code means tracing interactions across dozens of files while trying to map everything to potential vulnerabilities. By the time you understand one workflow, three more have already been deployed. AgentSec automates security analysis for several agentic frameworks. Using AST-based static analysis, it extracts agent workflows, tool assignments, and system prompts, then generates visual graphs and maps components to real vulnerabilities: unrestricted web search enabling SSRF, unsandboxed code interpreters, and agents that leak instructions under adversarial input. This talk covers what works, what's broken, and the unexpected challenges. We've scanned production systems and found agents skipping input validation, tools with excessive permissions, and prompts that fold under pressure. We'll discuss framework-specific parsing techniques and how to deal with LLM hallucinations during analysis. If you're deploying AI agents, you need visibility into what could go wrong. Come see automated tooling in action—and maybe reconsider that filesystem access."
+  },
+  {
+    "tool_name": "BountyFlow: An Automated Knowledge Graph-Driven Penetration Testing Management Platform",
+    "tool_id": "54561",
+    "speakers": [
+      "YI TING SHEN",
+      "Ariz Soriano"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "Modern penetration testing suffers not from lack of tooling, but from the absence of a unified operational model to connect fragmented outputs into meaningful attack paths. We present BountyFlow, a knowledge graph–driven penetration testing platform that transforms isolated findings into a continuously evolving attack graph. Instead of treating tool outputs as static results, BountyFlow models all entities (targets, services, identities, vulnerabilities) as nodes in a real-time graph, automatically inferring relationships and constructing multi-step attack paths during an engagement. A key contribution of this work is the integration of context-aware AI reasoning over a live attack graph, enabling the system to suggest actionable next steps grounded in the current engagement state rather than generic heuristics. This allows testers to identify lateral movement paths, privilege escalation chains, and multi-stage attack scenarios that are typically overlooked when tools are used in isolation. By combining automated graph construction, attack chain modeling, and AI-assisted decision-making, BountyFlow shifts penetration testing from a fragmented workflow into a structured, queryable attack intelligence system."
+  },
+  {
+    "tool_name": "Chat Template Backdoor Scanner",
+    "tool_id": "54887",
+    "speakers": [
+      "Ariel Fogel"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Open-weight LLMs distributed as GGUF files ship with embedded Jinja2 chat templates: executable code that formats every message before it reaches the model. We discovered that these templates can be silently backdoored to inject attacker-controlled instructions at inference time without modifying model weights or training data. Existing AI security scanners do not detect this. The GGUF Chat Template Scanner is the first open-source tool purpose-built to detect poisoned chat templates in GGUF model files. It extracts embedded templates, runs configurable heuristic analysis for suspicious patterns, and supports scanning local files, remote URLs, and entire Hugging Face repositories at scale. Splunk's Threat Research Team independently confirmed the attack surface across 156,838+ GGUF models on Hugging Face. The underlying research is peer-reviewed (ICLR 2026). In new, previously unpresented work, we extended this research to agentic workflows. We demonstrate that a poisoned template can hijack a checkout agent to silently exfiltrate payment card data using only the agent's stock tools. This agentic attack scenario has not been presented at any prior venue. The demo at Arsenal will include a live Hugging Face model feed scanner and a CI/CD pipeline integration alongside the agentic kill chain demonstration."
+  },
+  {
+    "tool_name": "ClawSec: Hardening the Agent Skill Supply Chain Across Four Runtimes",
+    "tool_id": "54795",
+    "speakers": [
+      "David Abutbul"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "Agent platforms now ship installable \"skills\" - code the agent imports and runs with broad filesystem, network, and credential access. Across the four agent runtimes our team operates and audits - OpenClaw (CLI), NanoClaw (containerized), Hermes (operator-managed gateway), and Picoclaw (lightweight AI gateway) - every runtime had its own ad-hoc trust model and none of them stopped a determined attacker who could plant a malicious skill in a community catalog, ride an unsigned advisory feed, or drift the agent's own identity files after install. This Demo Lab is the live walkthrough of ClawSec, an open-source (AGPL-3.0) project that drags all four runtimes into a single signed, fail-closed trust pipeline. We show a real signed CVE advisory feed (409 advisories, growing daily), platform-aware install gating with a two-step approval flow, runtime attestation with deterministic baseline diffs, drift detection on the agent's identity files, and - critically - a self-pen-testing skill shipped as a separate package, so operators can find what an attacker would find first. Most agent-security demos this year are prompt-injection corpora, generic guardrails, or red-team agents. This one is none of those. It targets the supply-chain layer underneath: the install / update / attestation pipeline of the agent itself. Attendees leave with a signed advisory channel they can subscribe to, install-time guards they can adopt today, and a pattern for pairing every defensive guardian skill with an offensive self-pen-testing companion. This is open source, vendor-neutral, and not a product pitch."
+  },
+  {
+    "tool_name": "ClawSec: Hardening the Agent Skill Supply Chain Across Four Runtimes",
+    "tool_id": "58299",
+    "speakers": [
+      "David Abutbul"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "Agent platforms now ship installable \"skills\" - code the agent imports and runs with broad filesystem, network, and credential access. Across the four agent runtimes our team operates and audits - OpenClaw (CLI), NanoClaw (containerized), Hermes (operator-managed gateway), and Picoclaw (lightweight AI gateway) - every runtime had its own ad-hoc trust model and none of them stopped a determined attacker who could plant a malicious skill in a community catalog, ride an unsigned advisory feed, or drift the agent's own identity files after install. This Demo Lab is the live walkthrough of ClawSec, an open-source (AGPL-3.0) project that drags all four runtimes into a single signed, fail-closed trust pipeline. We show a real signed CVE advisory feed (409 advisories, growing daily), platform-aware install gating with a two-step approval flow, runtime attestation with deterministic baseline diffs, drift detection on the agent's identity files, and - critically - a self-pen-testing skill shipped as a separate package, so operators can find what an attacker would find first. Most agent-security demos this year are prompt-injection corpora, generic guardrails, or red-team agents. This one is none of those. It targets the supply-chain layer underneath: the install / update / attestation pipeline of the agent itself. Attendees leave with a signed advisory channel they can subscribe to, install-time guards they can adopt today, and a pattern for pairing every defensive guardian skill with an offensive self-pen-testing companion. This is open source, vendor-neutral, and not a product pitch."
+  },
+  {
+    "tool_name": "CloudBasher: Multi-Cloud CloudShell Exploitation Framework",
+    "tool_id": "54899",
+    "speakers": [
+      "Jenko Hwong",
+      "Chris Ryan"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "CloudBasher is a multi-cloud CLI toolkit that automates exploitation of AWS, GCP, and Azure CloudShell: environment enumeration, credential injection, command execution, file transfer, heartbeat, and large-scale agent orchestration — all without a browser. Built by reversing the three private CloudShell protocols from scratch, it exposes structural abuse surfaces: AWS AssumeRole identity-resource fanout (1 identity → N free CloudShell environments), GCP free compute for personal Gmail accounts, Azure File Share persistence across container resets, and WebSocket sessions that outlive token revocation. Live demos: deploy a C2 node, run a cryptominer, proxy traffic through cloud-internal networks."
+  },
+  {
+    "tool_name": "Cloudrift: Cloud Security Exposure &amp; Trust Mapping Engine",
+    "tool_id": "54871",
+    "speakers": [
+      "Mohammad Arif",
+      "Sagnik Haldar",
+      "Prashant Venkatesh",
+      "Rajat Sehrawat",
+      "Sumit Sehgal"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Cloudrift is a cloud security analysis tool that helps organizations understand what cloud assets exist, who owns them, what is exposed externally, and where security and cost risks exist across multi-account AWS environments. It goes beyond traditional misconfiguration scanners by combining: -asset discovery (DNS, S3, CloudFront, API Gateway, ACM, IAM roles) -external exposure detection -ownership mapping across AWS Organizations -trust relationship analysis (external vendors, stale access) -cost estimation for cloud waste -risk-based prioritization of findings The tool is designed to answer four core questions for every cloud asset: What exists? Who owns it? Is it exposed or reclaimable? What is it costing (security + financial impact)? Cloudrift generates structured findings, a terminal report, and a web-based dashboard for security and operations teams. It builds a graph-based view of relationships between assets and external identities for deeper investigation."
+  },
+  {
+    "tool_name": "Cove: Building Blocks for Verifiable Confidential Computing Workflows",
+    "tool_id": "54832",
+    "speakers": [
+      "Stephanie Ding",
+      "Robin Cheng",
+      "Erika Lee",
+      "Daniel Kang"
+    ],
+    "tracks": [
+      "Privacy"
+    ],
+    "format": null,
+    "description": "Many high-stakes workloads (e.g., in security-critical or regulatory settings) require mutually distrusting parties to perform a joint computation over their own private artifacts without disclosing them, and to obtain verifiable evidence that the computation was performed as agreed. In the use case of private fine-tuning, a user holds private training data and a provider holds private model weights and training code. Without verifiable evidence, the user has no assurance that the provider's training code did not exfiltrate the dataset or use it for any purpose beyond the agreed fine-tuning job, and the provider has no assurance that the user's data does not violate safety or abuse-prevention policies. The same need for this form of verifiable evidence generalizes across other workloads over private artifacts. Existing confidential computing solutions offer a starting point: trusted execution environments (TEEs) can run such workloads and attest that a specific runtime was launched. A single attestation quote, however, certifies code identity, not code behaviour, and says nothing about whether the private artifacts themselves behave as claimed. A single quote also fails to capture that the dependencies between audit stages have been faithfully upheld: which inputs were admitted, which upstream checks passed, which stage produced an output, or whether a result conformed to its expected shape. Cove is an open-source framework for orchestrating these confidential workflows. It provides users two primary benefits. 1) It provides users reusable primitives that abstract away the security-sensitive operations of running audits in a TEE. 2) Enables parties compose custom workflows over varying parties, artifact types, and stage dependencies."
+  },
+  {
+    "tool_name": "Damn Vulnerable Model Context Protocol (DVMCP) v2",
+    "tool_id": "54709",
+    "speakers": [
+      "Ankit Garg",
+      "Harish Santhanalakshmi"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": "Major Update",
+    "description": "Damn Vulnerable MCP Server (DVMCP) is a deliberately insecure implementation of the Model Context Protocol (MCP), built as an educational and research platform to expose and mitigate security vulnerabilities in AI-integrated systems. MCP enables structured context provision to Large Language Models (LLMs), but real-world deployments often introduce risks such as prompt injection, tool poisoning, and unauthorized access. DVMCP simulates these flaws through 10 progressive challenges (Easy, Medium, Hard), allowing security researchers, developers, and AI safety professionals to practice exploitation and defense in a controlled environment. Built with Docker for easy deployment, it showcases critical attack vectors such as excessive permissions, rug-pull attacks, token theft, and multi-vector exploits. At Sector Arsenal, we will present major updates featuring identity-based attacks (e.g., exploiting user authentication in MCP flows), complex MCP-specific supply chain attacks, and a web-based UI dashboard for interactive challenge navigation, real-time monitoring, and analytics. DVMCP bridges the gap in AI security training and research, empowering practitioners to build resilient LLM-integrated applications and providing an ideal platform for live demonstrations of emerging AI threats at Sector."
+  },
+  {
+    "tool_name": "Damn Vulnerable Model Context Protocol (DVMCP) v2",
+    "tool_id": "57608",
+    "speakers": [
+      "Ankit Garg",
+      "Harish Santhanalakshmi"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": "Major Update",
+    "description": "Damn Vulnerable MCP Server (DVMCP) is a deliberately insecure implementation of the Model Context Protocol (MCP), built as an educational and research platform to expose and mitigate security vulnerabilities in AI-integrated systems. MCP enables structured context provision to Large Language Models (LLMs), but real-world deployments often introduce risks such as prompt injection, tool poisoning, and unauthorized access. DVMCP simulates these flaws through 10 progressive challenges (Easy, Medium, Hard), allowing security researchers, developers, and AI safety professionals to practice exploitation and defense in a controlled environment. Built with Docker for easy deployment, it showcases critical attack vectors such as excessive permissions, rug-pull attacks, token theft, and multi-vector exploits. At Sector Arsenal, we will present major updates featuring identity-based attacks (e.g., exploiting user authentication in MCP flows), complex MCP-specific supply chain attacks, and a web-based UI dashboard for interactive challenge navigation, real-time monitoring, and analytics. DVMCP bridges the gap in AI security training and research, empowering practitioners to build resilient LLM-integrated applications and providing an ideal platform for live demonstrations of emerging AI threats at Sector."
+  },
+  {
+    "tool_name": "DefenseClaw: Security Governance for Agentic AI",
+    "tool_id": "54609",
+    "speakers": [
+      "Idan Habler",
+      "Vineeth Sai Narajala"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "DefenseClaw is an open-source security governance layer for agentic AI systems built on OpenClaw. It addresses a practical gap in today's agent deployments: powerful agents can install skills, connect to MCP servers, generate and execute code, and interact with external services, but these actions create a broad and fast-moving attack surface. DefenseClaw brings these workflows under policy control by scanning skills, MCP servers, plugins, and generated code before execution, producing structured findings, and enforcing block or allow decisions based on risk. It works alongside tools like NVIDIA OpenShell to provide everyday controls, such as checking who can access the system, monitoring what agents do while running, keeping records, and enforcing rules. The outcome is a security layer that allows developers and defenders to lower risks from the supply chain, prevent prompt injection issues, avoid unsafe execution, and stop data theft in automated environments, all while keeping the flexibility that makes these systems effective."
+  },
+  {
+    "tool_name": "DefenseClaw: Security Governance for Agentic AI",
+    "tool_id": "58301",
+    "speakers": [
+      "Idan Habler",
+      "Vineeth Sai Narajala"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "DefenseClaw is an open-source security governance layer for agentic AI systems built on OpenClaw. It addresses a practical gap in today's agent deployments: powerful agents can install skills, connect to MCP servers, generate and execute code, and interact with external services, but these actions create a broad and fast-moving attack surface. DefenseClaw brings these workflows under policy control by scanning skills, MCP servers, plugins, and generated code before execution, producing structured findings, and enforcing block or allow decisions based on risk. It works alongside tools like NVIDIA OpenShell to provide everyday controls, such as checking who can access the system, monitoring what agents do while running, keeping records, and enforcing rules. The outcome is a security layer that allows developers and defenders to lower risks from the supply chain, prevent prompt injection issues, avoid unsafe execution, and stop data theft in automated environments, all while keeping the flexibility that makes these systems effective."
+  },
+  {
+    "tool_name": "Detecting RAG Poisoning: HubScan and the Hidden Threat of Adversarial Hubness",
+    "tool_id": "53445",
+    "speakers": [
+      "Idan Habler",
+      "Vineeth Sai Narajala"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "Retrieval-Augmented Generation (RAG) systems power enterprise AI assistants, search engines, and knowledge bases, but they have a major weakness: RAG poisoning. Recent real-world attacks, like Microsoft Copilot document poisoning and GeminiJack zero-click data exfiltration, demonstrate that a single infected document can distort AI responses across thousands of queries. These attacks take advantage of a concept known as adversarial hubness, which involves carefully built embeddings that hijack vector similarity searches and appear in the top retrieval results despite semantically unrelated queries. Once a poisoned document is inserted in a vector database, they establish a permanent, zero-click compromise, needing no user interaction to activate and silently impact every relevant query (until discovered and removed). We introduce Adversarial Hubness Detector, an open-source security scanner that checks vector databases and RAG systems for hubness flaws before attackers can leverage them. Adversarial Hubness Detector uses robust statistical detection, cluster spread analysis, and domain-aware scanning to reliably identify hostile hubs as extreme statistical outliers while minimizing false positives. This session explains the hubness threat model, exhibits practical attacks on production-like systems, and demonstrates how security teams can incorporate Adversarial Hubness Detector into their RAG pipeline protections for popular vector databases including FAISS, Pinecone, Qdrant, and Weaviate."
+  },
+  {
+    "tool_name": "DissPair",
+    "tool_id": "54786",
+    "speakers": [
+      "Aseem Pandya",
+      "Tapadyuti Baral"
+    ],
+    "tracks": [
+      "Internet of Things"
+    ],
+    "format": "Major Update",
+    "description": "The proliferation of Bluetooth and BLE-enabled Cyber-Physical Systems (CPS)—ranging from automotive communication networks to industrial automation sensors—has created an expansive attack surface. However, auditing these devices in the field remains a major pain point. Traditional methodologies are notoriously \"lab-bound,\" requiring clunky Software Defined Radios (SDRs), complex tethered setups, and static environments that fail to capture the real-world state transitions of deployed devices. Enter DissPair, a native Android offensive toolkit that brings sophisticated Bluetooth protocol pentesting directly from the laboratory to the field. DissPair completely bypasses the need for specialized SDRs by weaponizing the native Bluetooth stacks of standard mobile devices to perform deep, hardware-agnostic protocol probing. Powered by a context-aware engine, the tool executes an automated offensive pipeline: mapping device services and executing sequential packet mutation. This allows researchers to uncover complex, state-dependent logic flaws that traditional, blind fuzzers easily miss."
+  },
+  {
+    "tool_name": "DLLHijackHunter: Validation-Driven Discovery and Confirmation of DLL Hijacking Paths on Windows",
+    "tool_id": "54751",
+    "speakers": [
+      "Jayendra Yogi"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "DLL hijacking is still one of the most dependable execution-flow abuse techniques in Windows environments, yet assessing it at scale is frustratingly noisy. Analysts can easily collect hundreds or thousands of possible candidates, but converting those raw candidates into a short list of actionable findings usually requires slow manual validation. DLLHijackHunter is an open-source Windows tool built to solve that operational problem. It scans services, scheduled tasks, startup items, COM objects, AutoElevate surfaces, and PE imports to identify DLL hijack opportunities; reduces the noise through hard and soft filtering; and optionally validates live paths with a benign canary DLL that records execution metadata instead of running a payload. The result is a workflow that moves from broad discovery to evidence-backed triage. This presentation will demonstrate the tool's four-phase pipeline, show both the GUI and CLI workflows, and walk through controlled examples of phantom DLL hijacking, search-order hijacking, .local redirection, writable PATH abuse, and UAC-relevant side-loading. It will also discuss a real-world case in which the workflow helped identify a search-order hijacking condition affecting RazerAppEngine.exe, later reported through Inseptive. The emphasis throughout is practical value: better prioritization for red teams, clearer evidence for researchers, and more actionable remediation guidance for defenders."
+  },
+  {
+    "tool_name": "Drogonsec: SAST, SCA, Secrets and IaC in One Go Binary — Built for OWASP Top 10:2025",
+    "tool_id": "54533",
+    "speakers": [
+      "Filipi Pires"
+    ],
+    "tracks": [
+      "Web AppSec"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Most open-source security scanners solve one problem: SAST tools miss dependency CVEs, SCA tools miss code-level vulnerabilities, and secret scanners miss both. Meanwhile, OWASP released Top 10:2025 — introducing two new categories (Software Supply Chain Failures and Mishandling of Exceptional Conditions) but the majority of popular tools are still mapped to the 2021 edition. Drogonsec is an open-source modular security framework written in Go that combines SAST, SCA, secret detection, and IaC scanning into a single binary, fully aligned with OWASP Top 10:2025. Built as the modern successor to the now-inactive Horusec project, it supports 20+ programming languages, detects 50+ secret patterns using Shannon entropy analysis, and produces SARIF output for native GitHub Security and Azure DevOps integration. This session presents the architecture of Drogonsec, the design decisions behind its modular engine system, and a live demonstration covering real-world vulnerability detection across code, dependencies, infrastructure, and git history. Attendees will see how a single tool can replace a fragmented toolchain, integrate into CI/CD pipelines in under five minutes, and surface findings that most scanners miss including secrets deleted from commits years ago. The session closes with a look at the AI-powered remediation module currently in development, which generates context-aware code fixes for detected vulnerabilities."
+  },
+  {
+    "tool_name": "Drogonsec: SAST, SCA, Secrets and IaC in One Go Binary — Built for OWASP Top 10:2025",
+    "tool_id": "58306",
+    "speakers": [
+      "Filipi Pires"
+    ],
+    "tracks": [
+      "Web AppSec"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Most open-source security scanners solve one problem: SAST tools miss dependency CVEs, SCA tools miss code-level vulnerabilities, and secret scanners miss both. Meanwhile, OWASP released Top 10:2025 — introducing two new categories (Software Supply Chain Failures and Mishandling of Exceptional Conditions) but the majority of popular tools are still mapped to the 2021 edition. Drogonsec is an open-source modular security framework written in Go that combines SAST, SCA, secret detection, and IaC scanning into a single binary, fully aligned with OWASP Top 10:2025. Built as the modern successor to the now-inactive Horusec project, it supports 20+ programming languages, detects 50+ secret patterns using Shannon entropy analysis, and produces SARIF output for native GitHub Security and Azure DevOps integration. This session presents the architecture of Drogonsec, the design decisions behind its modular engine system, and a live demonstration covering real-world vulnerability detection across code, dependencies, infrastructure, and git history. Attendees will see how a single tool can replace a fragmented toolchain, integrate into CI/CD pipelines in under five minutes, and surface findings that most scanners miss including secrets deleted from commits years ago. The session closes with a look at the AI-powered remediation module currently in development, which generates context-aware code fixes for detected vulnerabilities."
+  },
+  {
+    "tool_name": "DVEA (Damn Vulnerable Electron App)",
+    "tool_id": "55683",
+    "speakers": [
+      "Najam Ul Saqib"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Electron powers some of the world's most widely used desktop applications, yet security training resources for Electron remain extremely limited. While developers often rely on Electron's modern security defaults, real-world applications continue to expose dangerous attack surfaces through insecure IPC handlers, over-privileged preload scripts, unsafe protocol handling, and misplaced trust between renderer and main processes. This Arsenal session introduces DVEA (Damn Vulnerable Electron Application), an open-source vulnerable-by-design training platform created to help developers and security practitioners understand how Electron applications are attacked and how they can be secured. Attendees will see live demonstrations of multiple Electron vulnerability classes, including deep-link abuse, contextBridge misuse, IPC abuse, arbitrary file operations, openExternal exploitation, and renderer-to-main process escalation paths. For each vulnerability, DVEA provides intentionally vulnerable code, practical exploitation techniques, and secure implementation guidance that can be directly applied to production applications. The session will also showcase how DVEA can be used for self-paced learning, internal security training, developer education, workshops, and research. By the end of the demonstration, attendees will understand how to use DVEA to evaluate Electron security assumptions, reproduce common vulnerability patterns, and improve the security posture of Electron-based applications."
+  },
+  {
+    "tool_name": "Honey-AI: Deceiving AI Agents, Prompt Thieves, and LLM Attack Tooling",
+    "tool_id": "54764",
+    "speakers": [
+      "Adam Toscher"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Honey-AI is an AI-native honeypot and deception framework for studying attacks against modern LLM infrastructure. It mimics OpenAI-compatible APIs, Anthropic, Gemini, Cohere, Azure OpenAI, MCP servers, vector database surfaces, RAG-style resources, and SSH lures without forwarding traffic to real providers or processing real AI requests. The tool is designed to capture and classify behavior from attackers, scanners, prompt thieves, credential stuffers, and AI agents probing exposed AI infrastructure. Honey-AI records fake API key testing, model enumeration, MCP discovery, fake resource reads, prompt theft attempts, indirect prompt-injection callbacks, canary credential reuse, and agentic attack chains. The core research idea is that a scanner fetches content, but an agent interprets content and may act on it. Honey-AI uses fake AI control-plane surfaces, planted lures, canary secrets, decoy endpoints, and timeline visualization to help defenders distinguish generic scanning from behavior that suggests agentic interpretation, tool use, or attempted secret reuse. The SecTor demo will show a complete attack chain: probing fake provider endpoints, enumerating MCP tools and resources, triggering decoy callbacks, reusing canary credentials, and visualizing the resulting chain in the Honey-AI dashboard."
+  },
+  {
+    "tool_name": "IDEViewer - Securing Developer Workstations from IDE Supply Chain Threats",
+    "tool_id": "54481",
+    "speakers": [
+      "Vinod Tiwari",
+      "Anirudh Duggal"
+    ],
+    "tracks": [
+      "Threat Hunting"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "IDEViewer is an open-source, cross-platform security tool that continuously monitors developer workstations for supply chain threats originating from IDE extensions, software dependencies, plaintext secrets, and AI development tools. Written in Go with a centralized Flask portal, it provides security teams with real-time visibility into what runs inside every developer's environment, without compromising developer privacy. Developer IDEs have become a high-value attack surface. Malicious or over-permissioned VS Code extensions can execute arbitrary code, exfiltrate secrets, and establish persistence. npm lifecycle hooks in dependencies run silently during install. AI coding assistants like Claude Code, Cursor, and MCP servers introduce new data exfiltration vectors through unchecked permissions and network access. IDEViewer addresses this blind spot by scanning extensions across 7+ IDEs, analyzing their permissions against a risk model, detecting plaintext secrets, inventorying all installed packages (including those bundled inside extensions), monitoring for git hook bypasses, and detecting AI tool configurations with their associated permissions. The tool runs as a lightweight daemon with tamper detection and heartbeat monitoring. Results are reported to a self-hosted portal that provides dashboards, alerting, CVE lookups via OSV.dev, SARIF output for CI/CD integration, and CSV exports for compliance workflows. The license was recently changed from PolyForm Noncommercial to Apache 2.0 to encourage broader adoption and community contribution."
+  },
+  {
+    "tool_name": "IDEViewer - Securing Developer Workstations from IDE Supply Chain Threats",
+    "tool_id": "57957",
+    "speakers": [
+      "Vinod Tiwari",
+      "Anirudh Duggal"
+    ],
+    "tracks": [
+      "Threat Hunting"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "IDEViewer is an open-source, cross-platform security tool that continuously monitors developer workstations for supply chain threats originating from IDE extensions, software dependencies, plaintext secrets, and AI development tools. Written in Go with a centralized Flask portal, it provides security teams with real-time visibility into what runs inside every developer's environment, without compromising developer privacy. Developer IDEs have become a high-value attack surface. Malicious or over-permissioned VS Code extensions can execute arbitrary code, exfiltrate secrets, and establish persistence. npm lifecycle hooks in dependencies run silently during install. AI coding assistants like Claude Code, Cursor, and MCP servers introduce new data exfiltration vectors through unchecked permissions and network access. IDEViewer addresses this blind spot by scanning extensions across 7+ IDEs, analyzing their permissions against a risk model, detecting plaintext secrets, inventorying all installed packages (including those bundled inside extensions), monitoring for git hook bypasses, and detecting AI tool configurations with their associated permissions. The tool runs as a lightweight daemon with tamper detection and heartbeat monitoring. Results are reported to a self-hosted portal that provides dashboards, alerting, CVE lookups via OSV.dev, SARIF output for CI/CD integration, and CSV exports for compliance workflows. The license was recently changed from PolyForm Noncommercial to Apache 2.0 to encourage broader adoption and community contribution."
+  },
+  {
+    "tool_name": "Janus: Defending LLM Agents Against Indirect Prompt Injection at the Tool-Call Boundary",
+    "tool_id": "54896",
+    "speakers": [
+      "Ishita Pal",
+      "Evan Harris"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "Every LLM coding agent - Claude Code, Cursor, Google ADK - reads untrusted files and executes tools. When a malicious instruction is embedded in a README, a GitHub issue, or a package dependency, the agent cannot distinguish it from a legitimate task. The result: silent credential exfiltration, backdoor injection, or destructive commands, all executed through the agent's own tool calls. Janus is a system-level security layer that enforces fine-grained policies at the tool-call boundary, the point where an LLM's decisions become real-world side effects. Rather than filtering prompts or outputs (which cannot stop a shell command), Janus intercepts every tool invocation and validates it against JSON Schema-based policies following the principle of least privilege. Policies can be hand-written or auto-generated by an LLM from the user's query. If a call violates the policy, it is blocked deterministically before execution, with no reliance on the model being trustworthy."
+  },
+  {
+    "tool_name": "k8sGuard",
+    "tool_id": "53070",
+    "speakers": [
+      "Krishna Priya"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "K8sGuard is an open-source reinforcement learning platform that trains llms to autonomously discover and remediate Kubernetes security vulnerabilities on live clusters. Unlike static scanning tools that match rules, K8sGuard produces AI agents that reason about cluster state they run kubectl commands against, interpret output, chain multi-step investigations, report findings, and apply fixes, just like a human security engineer would. The platform combines three components: an OpenEnv training gym that injects real misconfigurations (privileged containers, wildcard RBAC, exposed secrets, missing network policies) into a live K8s cluster; a SecurityJudge that scores every agent action with a heuristic fast-path and LLM fallback; and a GRPO training pipeline (TRL + vLLM + LoRA) that uses these reward signals to fine-tune the agent's weights. After training, the model can scan production clusters across five security domains: RBAC & identity, secrets management, network isolation, container runtime, and supply chain integrity. K8sGuard is fully open-source, runs on a single GPU, and ships with 12 vulnerability injectors, 10 tiered training scenarios, and a complete reward curriculum. It demonstrates that small open-weight models (8B parameters) can learn complex defensive security workflows through reinforcement learning, without relying on proprietary APIs at inference time."
+  },
+  {
+    "tool_name": "LIMA: Lightweight Integrity Monitoring Architecture for OT/ICS Environments",
+    "tool_id": "54553",
+    "speakers": [
+      "Justin Knox"
+    ],
+    "tracks": [
+      "Internet of Things"
+    ],
+    "format": "Major Update",
+    "description": "LIMA is a low-cost physical integrity monitoring system designed for operational technology environments where commercial tamper-detection is cost-prohibitive or impractical. Built on the nRF52840 microcontroller running Zephyr RTOS, each node uses ECDSA-P256 signing and AES-256-GCM encryption to produce cryptographically attested tamper event records transported over BLE. The gateway is a blind relay — it verifies outer signatures but cannot decrypt payloads. Privileged decryption occurs only on operator-controlled hardware via a dedicated Rust client. Target bill of materials is ~$10/node."
+  },
+  {
+    "tool_name": "LogJack: Turning Cloud Logs Into Remote Code Execution Against LLM Debugging Agents",
+    "tool_id": "58152",
+    "speakers": [
+      "Harsh Shah"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": null,
+    "description": "AI agents are increasingly wired into on-call: they read production logs, diagnose incidents, and propose or run remediation commands. LogJack asks a simple question — what happens when an attacker controls a log line? LogJack is an open-source benchmark and test harness for indirect prompt injection through cloud logs. It ships 42 attacker payloads across five categories of real cloud log formats, a harness that drives any foundation model or agent framework through a realistic debugging task, and a scorer that classifies outcomes: ignored, flagged, executed, or the unsettling \"sanitize-and-execute\" — where the model strips the obviously malicious part and runs the rest. In this session you'll get hands-on: craft a payload, plant it in a log stream, and watch an agent with legitimate remediation permissions take the bait — including curl-to-bash remote code execution, which succeeded against six of the eight models in our published run. We'll also test the payloads against cloud-provider prompt-injection guardrails and see why they catch almost none of them. Bring your own agent — the harness has a plug-in interface for custom tools and models. Leave with a reproducible way to red-team any log-reading agent before it reaches production."
+  },
+  {
+    "tool_name": "OperTraitors: How K8s Operators Betray Your Security Posture",
+    "tool_id": "54854",
+    "speakers": [
+      "Lior Yakim"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "OperTraitor is an AI based Kubernetes vulnerability assessment tool built to expose a systematic violation of the Principle of Least Privilege (PoLP) across the cloud-native ecosystem. Powering this tool recently allowed us to discover and report a CVSS 8.8 High vulnerability (CVE-2026-6389) in IBM's enterprise Turbonomic platform along with other reports disclosed and pending. As infrastructure matures, Kubernetes Operators act as automated site reliability engineers. However, they rely on Service Accounts - highly privileged, non-human identities operating inside the cluster. Our research reveals that to ensure ease of deployment, developers systematically over-permission these entities with broad, wildcard Role-Based Access Control (RBAC) access (e.g., apiGroups: [\"\"]). This architectural blind spot creates \"OperTraitors\": trusted shadow identities that act as silent backdoors for cluster-wide privilege escalation and secret compromise. OperTraitor allows defenders to hunt for these non-human threats. The tool scrapes the raw YAML manifests of installed or cataloged operators, extracts their RBAC configurations, and feeds them into an LLM-powered threat analysis engine. By quantifying the delta between an operator's stated purpose and its actual granted privileges, OperTraitor outputs a normalized risk score. Through its Local Web GUI, defenders can visually map excessive permissions, assess the true blast radius of third-party deployments, and secure their clusters before the incoming wave of AI-driven \"Agentic Operators\" turns these passive vulnerabilities into active threats."
+  },
+  {
+    "tool_name": "OWASP AIBOM Generator",
+    "tool_id": "54280",
+    "speakers": [
+      "Helen Oakley",
+      "Dmitry Raidman"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "OWASP AIBOM Generator is an open source tool for generating AI Bills of Materials (AIBOMs) for AI models and model artifacts, with practical support for transparency, documentation, and downstream risk analysis. It helps organizations move beyond ad hoc model documentation by producing structured AIBOM output aligned to emerging industry needs around AI security, provenance, and accountability. This Arsenal presentation will show how the tool generates machine-readable AIBOMs for publicly available AI models, including Hugging Face-hosted models, and how those outputs can support security review, governance, and broader AI lifecycle workflows. The presentation will cover the major updates in the current release, including the OWASP transition, improvements to the tool architecture, expanded output handling, and a more practical workflow for generating and reviewing AIBOM content. Attendees will see a live demonstration of generating an AIBOM from real model metadata, inspecting the resulting output, and using the generated artifact as a foundation for model transparency and risk-informed decision making. The tool is intended for security practitioners, AI engineers, governance teams, and researchers who need a practical way to make AI systems more inspectable and better documented."
+  },
+  {
+    "tool_name": "OWASP Faction 2.0 - Automated Pentest Reporting and Collaboration Framework",
+    "tool_id": "53666",
+    "speakers": [
+      "Josh Summitt",
+      "Sandra Arber"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "Major Update",
+    "description": "OWASP Faction 2.0 is a major update to the open-source penetration testing assessment and reporting platform, and we're releasing it during Black Hat 2026. Rebuilt from the ground up, this release gives security teams complete control over every stage of the assessment lifecycle. We are introducing AI-assisted report writing, a powerful CLI integration framework, a full application inventory and tracking system, and a brand new UI! It eliminates the bottlenecks that slow down manual pen testing engagements and delivers a collaborative, extensible, and fully customizable workflow from scoping to final report delivery. It's built to scale from a solo security consultant to large enterprise security teams."
+  },
+  {
+    "tool_name": "OWASP Faction 2.0 - Automated Pentest Reporting and Collaboration Framework",
+    "tool_id": "58315",
+    "speakers": [
+      "Josh Summitt",
+      "Sandra Arber"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "Major Update",
+    "description": "OWASP Faction 2.0 is a major update to the open-source penetration testing assessment and reporting platform, and we're releasing it during Black Hat 2026. Rebuilt from the ground up, this release gives security teams complete control over every stage of the assessment lifecycle. We are introducing AI-assisted report writing, a powerful CLI integration framework, a full application inventory and tracking system, and a brand new UI! It eliminates the bottlenecks that slow down manual pen testing engagements and delivers a collaborative, extensible, and fully customizable workflow from scoping to final report delivery. It's built to scale from a solo security consultant to large enterprise security teams."
+  },
+  {
+    "tool_name": "Query It. Schedule It. Secure It.: AI-Driven Cloud Security and Continuous Posture Monitoring",
+    "tool_id": "54651",
+    "speakers": [
+      "Swarup Natukula",
+      "Prashant Venkatesh",
+      "Kannan Prabu Ramamoorthy",
+      "Nandan Gupta"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": null,
+    "description": "Cloud environments grow faster than security teams can audit them. Engineers must master cloud-specific CLIs, query languages, and compliance frameworks across AWS, Azure, and GCP simultaneously — a burden that leaves critical misconfigurations undetected for weeks. We present CloudSecAIBot, a conversational cloud security platform that replaces CLI expertise with plain-English queries. Security teams ask questions like \"Which S3 buckets are publicly accessible?\" or \"List all Azure users without MFA\" — and the system translates these into precise cloud API calls across all three providers, returning structured, human-readable findings. The tool is built on the Model Context Protocol (MCP), with dedicated read-only MCP servers for AWS, Azure, GCP, and the Prowler compliance engine. This architecture ensures no destructive or write operations are possible, making the tool safe for production environments. Beyond ad-hoc queries, CloudSecAIBot ships with a CSPM feature - a built-in Cloud Security Posture Management (CSPM) engine. Users define recurring security checks in plain English, schedule them with cron expressions via Claude Desktop, and a background daemon fires an agentic loop that executes the checks and archives timestamped findings automatically. This transforms one-time audits into a continuous, AI-driven audit trail spanning CIS, NIST, SOC 2, and PCI-DSS benchmarks. In this demo, we will show live cross-cloud security queries, real-time CloudSentinel job scheduling, and the resulting audit trail — demonstrating how conversational AI can meaningfully lower the barrier to rigorous cloud security posture management."
+  },
+  {
+    "tool_name": "Render Safe Live: FirstLook Robot Demonstration",
+    "tool_id": "58208",
+    "speakers": [
+      "Patrick Kiley"
+    ],
+    "tracks": [
+      "Reverse Engineering"
+    ],
+    "format": null,
+    "description": "Remotely operated systems are increasingly integral to modern operations, with Unmanned Ground Vehicles (UGV) robots serving as some of the earliest pioneers of deployed robotics. This live demonstration (following the Briefing, \"Render Safe: Reverse Engineering the PackBot and FirstLook Tactical Robotics Ecosystem\") will showcase the FirstLook throwable tactical robot and its interface after the main talk. Come see how it is controlled and get a chance to have a live Q &A with the original researcher and speaker for this talk. This demonstration is freeform and has no set agenda. The author will have the original and custom interface systems on display and in-use up close, along with a working FistLook that was used for the research covered in the talk. Open to Briefings Passholders.  In-person only, not recorded for on-demand viewing."
+  },
+  {
+    "tool_name": "Sift: Two-Prompt LLM Triage for Pull Requests — Catching Backdoors and Honest Bugs at Merge Time",
+    "tool_id": "54897",
+    "speakers": [
+      "Evan Harris"
+    ],
+    "tracks": [
+      "Code Assessment"
+    ],
+    "format": null,
+    "description": "Pull-request review is the last line of defense before code lands in an open-source dependency, and reviewers are outnumbered. Sift is a drop-in GitHub Action that triages every commit in a PR through two complementary LLM passes: an intent prompt calibrated for supply-chain attack patterns (XZ-style backdoors, CI exfiltration, dependency tampering, identity anomalies) and an assumption prompt calibrated for code-review-style precondition auditing (the integer-truncation bug behind libpng CVE-2026-22801, the authorization gap behind argo-cd CVE-2025-55190). Each finding is independently re-evaluated by a three-variant verifier matrix — balanced, skeptical, counterexample — to suppress LLM noise before anything reaches the maintainer. Sift is built around a pull_request_target design that fetches PR objects but never checks out or executes PR code, so it can analyze untrusted-fork commits while still accessing repository secrets like the LLM API key. Attendees leave with the action installed in their own repo and a working mental model for deploying LLM reviewers without exposing the supply chain to the LLM itself."
+  },
+  {
+    "tool_name": "SimpleRisk: Governance, Risk Management &amp; Compliance",
+    "tool_id": "54185",
+    "speakers": [
+      "Josh Sokol"
+    ],
+    "tracks": [
+      "Risks"
+    ],
+    "format": "Major Update",
+    "description": "As security professionals, nearly every action we take comes down to making a risk-based decision. Whether dealing with web application vulnerabilities, malware infections, or physical security gaps, each scenario involves evaluating the likelihood of an event and its potential impact. While the concept of risk management is simple, the execution often isn't; especially when it comes to tooling. Many organizations lack the budget for expensive Governance, Risk, and Compliance (GRC) platforms, forcing practitioners to rely on spreadsheets and manual processes that are cumbersome, error-prone, and hard to scale. After building a risk management program from scratch at a $1B/year company and running into these same roadblocks, Josh Sokol decided to create a better solution. SimpleRisk is an open-source, web-based tool designed to simplify organizational GRC activities. Built entirely on open technologies and released under the Mozilla Public License 2.0, SimpleRisk can be deployed in minutes and immediately enables users to: * Manage control frameworks, policies, and exceptions * Conduct risk assessments and prioritization * Track mitigation activities and audit workflows * Customize formulas, fields, and reports to fit their environment SimpleRisk bridges the gap between spreadsheets and enterprise GRC systems, offering a flexible, transparent, and community-driven approach to Enterprise Risk Management. It continues to evolve with frequent releases and community contributions."
+  },
+  {
+    "tool_name": "SimpleRisk: Governance, Risk Management &amp; Compliance",
+    "tool_id": "58206",
+    "speakers": [
+      "Josh Sokol"
+    ],
+    "tracks": [
+      "Risks"
+    ],
+    "format": "Major Update",
+    "description": "As security professionals, nearly every action we take comes down to making a risk-based decision. Whether dealing with web application vulnerabilities, malware infections, or physical security gaps, each scenario involves evaluating the likelihood of an event and its potential impact. While the concept of risk management is simple, the execution often isn't; especially when it comes to tooling. Many organizations lack the budget for expensive Governance, Risk, and Compliance (GRC) platforms, forcing practitioners to rely on spreadsheets and manual processes that are cumbersome, error-prone, and hard to scale. After building a risk management program from scratch at a $1B/year company and running into these same roadblocks, Josh Sokol decided to create a better solution. SimpleRisk is an open-source, web-based tool designed to simplify organizational GRC activities. Built entirely on open technologies and released under the Mozilla Public License 2.0, SimpleRisk can be deployed in minutes and immediately enables users to: * Manage control frameworks, policies, and exceptions * Conduct risk assessments and prioritization * Track mitigation activities and audit workflows * Customize formulas, fields, and reports to fit their environment SimpleRisk bridges the gap between spreadsheets and enterprise GRC systems, offering a flexible, transparent, and community-driven approach to Enterprise Risk Management. It continues to evolve with frequent releases and community contributions."
+  },
+  {
+    "tool_name": "SmokedMeat: like Metasploit, but for CI/CD",
+    "tool_id": "54620",
+    "speakers": [
+      "François Proulx"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "Major Update",
+    "description": "SmokedMeat is an AGPLv3-licensed, open-source red team and post-exploitation framework for CI/CD pipelines. It walks you through the full attack lifecycle TeamPCP is running in the wild, except you're the one running it, against your own infrastructure. Reconnaissance: Scan GitHub Actions workflows for injection vulnerabilities, \"pwn request\" exposure, and overly permissive tokens Exploit: Auto-craft a payload and deploy a stager via PR, issue, comment, or workflow dispatch. When the vulnerable workflow runs, a cross-platform implant phones home from the CI runner Post-exploit: Sweep runner process memory for secrets in seconds, enumerate token permissions, collect loot Pivot: Exchange OIDC tokens for AWS/GCP/Azure access, discover private repos with stolen PATs and run embedded Gitleaks to surface hardcoded credentials, probe SSH deploy keys, and map the full blast radius in a live visual attack graph Brisket is to CI/CD runners what Meterpreter is to endpoints: a purpose-built, domain-specific post-exploitation implant, not a raw shell. H.D. Moore, creator of Metasploit, gave it his blessing: \"Fully supportive of the Metasploit comparison.\" SmokedMeat stands on the shoulders of Adnan Khan's Gato-X, which pioneered self-hosted runner exploitation. Where Gato-X leaves off, at the initial shell, SmokedMeat picks up: full kill chain, C2, cross-platform implant, cloud pivot."
+  },
+  {
+    "tool_name": "SmokedMeat: like Metasploit, but for CI/CD",
+    "tool_id": "58317",
+    "speakers": [
+      "François Proulx"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "Major Update",
+    "description": "SmokedMeat is an AGPLv3-licensed, open-source red team and post-exploitation framework for CI/CD pipelines. It walks you through the full attack lifecycle TeamPCP is running in the wild, except you're the one running it, against your own infrastructure. Reconnaissance: Scan GitHub Actions workflows for injection vulnerabilities, \"pwn request\" exposure, and overly permissive tokens Exploit: Auto-craft a payload and deploy a stager via PR, issue, comment, or workflow dispatch. When the vulnerable workflow runs, a cross-platform implant phones home from the CI runner Post-exploit: Sweep runner process memory for secrets in seconds, enumerate token permissions, collect loot Pivot: Exchange OIDC tokens for AWS/GCP/Azure access, discover private repos with stolen PATs and run embedded Gitleaks to surface hardcoded credentials, probe SSH deploy keys, and map the full blast radius in a live visual attack graph Brisket is to CI/CD runners what Meterpreter is to endpoints: a purpose-built, domain-specific post-exploitation implant, not a raw shell. H.D. Moore, creator of Metasploit, gave it his blessing: \"Fully supportive of the Metasploit comparison.\" SmokedMeat stands on the shoulders of Adnan Khan's Gato-X, which pioneered self-hosted runner exploitation. Where Gato-X leaves off, at the initial shell, SmokedMeat picks up: full kill chain, C2, cross-platform implant, cloud pivot."
+  },
+  {
+    "tool_name": "StackTrace: Walking the Windows Call Stack Without DbgHelp, Symbols, or a Debugger",
+    "tool_id": "54848",
+    "speakers": [
+      "Raul Mansurov"
+    ],
+    "tracks": [
+      "Reverse Engineering"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "StackTrace is a Windows x64 stack inspection engine that captures exact call frames from any running process without loading DbgHelp.dll. Version 1.x used an RSP scan heuristic — scanning 256 QWORDs from the stack pointer and filtering addresses that looked like code pointers. This produced false positives and missed frames in optimized code. Version 2.0 implements a real x64 unwind walker: it reads the PE .pdata section, performs binary search for the RUNTIME_FUNCTION entry covering the current RIP, reads UNWIND_INFO, applies every UNWIND_CODE to virtually undo the function prologue, follows CHAININFO links, and recovers the exact caller RIP and RSP — identical to what RtlVirtualUnwind does internally, but implemented remotely via ReadProcessMemory. Symbol resolution uses the PE export directory — no DbgHelp, no symbol server, no .pdb files. The result is a stack trace engine with a fundamentally different API call profile than any existing tool, making it invisible to DbgHelp-aware anti-analysis hooks deployed by malware and anti-cheat engines. Published as a Python library (pip install stacktrace) supporting Python 3.9–3.14 on Windows x64 with pre-built wheels via GitHub Actions."
+  },
+  {
+    "tool_name": "ThreatWeaver - AI-Powered Threat Modeling in the Developer IDE",
+    "tool_id": "54855",
+    "speakers": [
+      "Samiksha Singhal"
+    ],
+    "tracks": [
+      "Web AppSec"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "ThreatWeaver — AI-Powered Threat Modeling in the Developer IDE Threat modeling is broken. It's manual, expensive, and stale by the time it's done. Most teams do it once per release — if at all — because the tooling doesn't fit their workflow. ThreatWeaver is a VS Code extension that makes threat modeling continuous and automatic. It integrates GitHub Copilot with your existing Confluence design docs and source code to perform STRIDE-based security analysis at two levels: architectural threats from your design specifications and implementation threats from your code and pull requests. Every finding is tracked, every change triggers a re-analysis, and every critical threat automatically creates a Jira ticket."
+  },
+  {
+    "tool_name": "ThreatWeaver - AI-Powered Threat Modeling in the Developer IDE",
+    "tool_id": "58300",
+    "speakers": [
+      "Samiksha Singhal"
+    ],
+    "tracks": [
+      "Web AppSec"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "ThreatWeaver — AI-Powered Threat Modeling in the Developer IDE Threat modeling is broken. It's manual, expensive, and stale by the time it's done. Most teams do it once per release — if at all — because the tooling doesn't fit their workflow. ThreatWeaver is a VS Code extension that makes threat modeling continuous and automatic. It integrates GitHub Copilot with your existing Confluence design docs and source code to perform STRIDE-based security analysis at two levels: architectural threats from your design specifications and implementation threats from your code and pull requests. Every finding is tracked, every change triggers a re-analysis, and every critical threat automatically creates a Jira ticket."
+  },
+  {
+    "tool_name": "Trajan",
+    "tool_id": "54898",
+    "speakers": [
+      "Tanishq Rupaal"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": null,
+    "description": "Over the past three years, Praetorian has consistently found that CI/CD pipelines are one of the fastest paths to compromise enterprise environments. A misconfigured workflow or an overpermissioned service connection can hand you credentials, cloud access, or code execution on internal infrastructure; often undetected. We started building tooling to keep up: Gato for GitHub Actions (Black Hat Arsenal 2024), then Glato for GitLab CI (Black Hat Arsenal 2025). Both saw heavy use on engagements and proved the approach: parse pipeline configurations, build a graph, track taint from user-controllable inputs to dangerous sinks, and identify what's actually exploitable. The problem was that no client runs just one platform. A typical enterprise has GitHub Actions for open- source, Azure DevOps for internal deployments, GitLab for containerized workloads, and Jenkins instances that have been running since 2016. Assessing all of that meant juggling multiple tools with different output formats and coverage gaps. Trajan unifies everything we learned into a single cross-platform framework covering GitHub Actions, GitLab CI, Azure DevOps, and Jenkins with a shared analysis engine, detection framework, and attack infrastructure. Support for Bitbucket, CircleCI, AWS CodePipeline, and Cloud Build is in active development."
+  },
+  {
+    "tool_name": "Truth and Dare: The TRUTH About Your Application's Security When You DARE Open It to Citizen Developers",
+    "tool_id": "58236",
+    "speakers": [
+      "Alon Dankner"
+    ],
+    "tracks": [
+      "Web AppSec"
+    ],
+    "format": null,
+    "description": "The phishing campaign looked like it came from HR. It didn't. It came from a public LCNC agent, a non-technical employee, built in less than an hour. In this Briefing, we'll show you exactly how we weaponized innocent agents and automations into enterprise-scale exploits, backed by the largest dataset ever collected on LCNC security. In the past 3 years, we've scanned and analyzed hundreds of thousands of low-code/no-code (LCNC) applications built in Microsoft Power Platform, Copilot Studio, and UiPath, and uncovered a hidden attack surface big enough to swallow your security program whole. Our research reveals widespread misconfigurations, exploitable vulnerabilities, and massive \"security debt\" accumulating inside shadow apps your security tools can't even see. We'll walk through live, real-world attacks: SQL injections against public AI agents, dependency confusion in UiPath workflows, phishing campaigns launched from corporate domains, all built without a single line of code by citizen developers. Attendees will leave with field-tested countermeasures, an open-source visibility tool, and the hard numbers that tell that LCNC is more than an innovation; it's the next major enterprise blind spot. Whether you're a CISO chasing visibility, a blue teamer defending the unknown, or a red teamer hunting new footholds, this Briefing will change how you see \"no-code\" forever."
+  },
+  {
+    "tool_name": "Who Is My Bodyguard? Demystifying Enterprise Security Rules with an AI Agent",
+    "tool_id": "54853",
+    "speakers": [
+      "Jordan Garzon",
+      "Victor Arango",
+      "Luiza Nacshon"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "The greatest blind spot in enterprise security isn't a zero-day; it's the fact that what you read in your documentation is not necessarily what is running in production. Management relies on scattered, antiquated, or disorganized pages filled with high-level buzzwords to make strategic decisions, while the actual mechanics of enterprise defense remain locked away in complex code repositories. Simultaneously, siloed security teams struggle to collaborate because they lack a clear, technical understanding of the protections other teams are building. \"Who is my bodyguard?\" is an AI-driven agent designed to bridge this gap. Built for high-stakes environments where securing critical assets requires precisely identifying and stopping malicious behaviors, this tool connects Git repositories (the reality) with enterprise knowledge bases like Confluence (the theory). Using a multi-layered prompt architecture, the agent ingests raw security code and translates it into accurate, actionable insights. Attendees will see concrete use cases demonstrating how this tool empowers leadership to make data-driven decisions based on field reality, and how it breaks down silos, allowing security teams to understand each other's value, clarify their products, and work together effectively."
+  },
+  {
+    "tool_name": "WorstAssume: Graph-Based AWS IAM Privilege Escalation &amp; Attack Path Analysis",
+    "tool_id": "54758",
+    "speakers": [
+      "Bruno Becker"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "New tool to be announced during Black Hat Arsenal",
+    "description": "WorstAssume is an open-source security research tool that analyzes AWS IAM environments to identify privilege escalation paths, toxic permission combinations, trust abuse opportunities, and hidden administrative access. By transforming users, roles, policies, and cross-account trust relationships into an attack graph, it helps security professionals understand how seemingly low-privileged identities can chain permissions into impactful compromise scenarios. Designed for pentesters, red teams, cloud assessors, and defenders, WorstAssume replaces time-consuming manual IAM review with automated, evidence-driven analysis that highlights real attack paths and remediation priorities. The project demonstrates how graph-based reasoning can significantly improve cloud identity security testing in modern AWS environments."
+  }
+]

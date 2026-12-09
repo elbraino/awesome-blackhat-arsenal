@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Damn Vulnerable Model Context Protocol (DVMCP) v2",
+  "Description": "DVMCP (Damn Vulnerable MCP Server) is a deliberately insecure implementation of the Model Context Protocol built as an educational and research platform. Deployed with Docker, it offers 10 progressive challenges covering prompt injection, tool poisoning, excessive permissions, rug-pull attacks, and token theft. Version 2 adds identity-based attacks, MCP-specific supply chain attacks, and a web dashboard for challenge navigation, monitoring, and analytics, so researchers and developers can practise exploitation and defense safely.",
+  "Github URL": "https://github.com/harishsg993010/damn-vulnerable-MCP-server",
+  "Tracks": [
+    "Arsenal Lab"
+  ],
+  "Speakers": [
+    "Ankit Garg",
+    "Harish Santhanalakshmi"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

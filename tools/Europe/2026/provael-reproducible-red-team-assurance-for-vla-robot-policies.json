@@ -1,0 +1,14 @@
+{
+  "Tool Name": "provael: Reproducible Red-Team Assurance for VLA Robot Policies",
+  "Description": "provael is an open-source red-team and assurance tool for vision-language-action robot policies. It runs adversarial tests in simulation, including adversarial instructions, visual patches, and injected scene text with benign false-positive controls, and reports Attack Success Rate with a 95% Wilson confidence interval. It emits SARIF output, supports GitHub Actions CI gates, and maps results to frameworks such as ISO 10218:2025 and NIST AI 100-2, giving robotics teams repeatable evidence before deployment.",
+  "Github URL": "https://github.com/provael/provael",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Hardware/Embedded"
+  ],
+  "Speakers": [
+    "Sattyam Jain"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

@@ -1,0 +1,14 @@
+{
+  "Tool Name": "From Diagram to Defense: Automated Threat Modeling with AI",
+  "Description": "Blanc is an open-source threat modeling studio that identifies and manages security risks directly from design artifacts such as architecture diagrams, sequence diagrams, and product or business requirement documents. It guides teams through structured questions on data flows, trust boundaries, authentication, and exposure to generate context-specific threats, and exports assessments as Markdown for review, version control, or use by coding agents. It gives security and engineering teams a shared view of applications, features, and assessments.",
+  "Github URL": "https://github.com/PhonePe/blanc",
+  "Tracks": [
+    "Web AppSec",
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "saddam hussain"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

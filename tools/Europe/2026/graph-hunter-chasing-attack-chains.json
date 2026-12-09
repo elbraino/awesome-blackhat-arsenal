@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Graph Hunter: Chasing Attack Chains",
+  "Description": "Graph Hunter is an open-source desktop threat-hunting engine that ingests endpoint, network, and cloud telemetry such as Sysmon, Sentinel, PCAP, Zeek, and Suricata into a single temporal knowledge graph of typed entities and relations. Analysts express hypotheses as typed chains, and the engine returns every temporally valid matching path, ranked by an anomaly scorer. It includes an ATT&CK hypothesis catalog and an MCP server so an AI assistant can run hunts over the graph.",
+  "Github URL": "https://github.com/Base4Security/GraphHunter",
+  "Tracks": [
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Diego Staino",
+    "Lucas Sotomayor"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

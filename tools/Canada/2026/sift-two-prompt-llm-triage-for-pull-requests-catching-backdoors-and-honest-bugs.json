@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Sift: Two-Prompt LLM Triage for Pull Requests — Catching Backdoors and Honest Bugs at Merge Time",
+  "Description": "Sift is a GitHub Action that triages every commit in a pull request through two complementary LLM passes: an intent prompt tuned for supply chain attack patterns such as backdoors and CI exfiltration, and an assumption prompt tuned for precondition auditing. Each finding is re-evaluated by a three-variant verifier matrix to suppress noise before it reaches maintainers. Its pull_request_target design fetches PR objects without checking out or executing PR code.",
+  "Github URL": "",
+  "Tracks": [
+    "Code Assessment"
+  ],
+  "Speakers": [
+    "Evan Harris"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

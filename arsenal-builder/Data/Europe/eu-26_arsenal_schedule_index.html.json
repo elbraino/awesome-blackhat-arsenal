@@ -1,0 +1,1282 @@
+[
+  {
+    "tool_name": ".NET ROX!",
+    "tool_id": "56687",
+    "speakers": [
+      "Jack Ullrich"
+    ],
+    "tracks": [
+      "Reverse Engineering"
+    ],
+    "format": "New Tool",
+    "description": "ROX (Roslyn Obfuscator eXperiment) is a tool that allows for source-to-source transformations of C# code. It produces buildable source while applying configurable protections including symbol renaming, string and constant encoding, control-flow transformations, delegate proxies, P/Invoke indirection, and source-level virtual-machine obfuscation. Reflection- and serialization-aware safety analysis helps preserve runtime behavior, while attributes allow protections to target selected classes or methods. ROX was developed to explore software-protection techniques and evaluate the practical tradeoffs of source-level obfuscation."
+  },
+  {
+    "tool_name": "3PTracer: Third Party Connection Identifier via DNS Record Analysis",
+    "tool_id": "55963",
+    "speakers": [
+      "Anant Shrivastava"
+    ],
+    "tracks": [
+      "OSINT - Open Source Intelligence",
+      "Cloud Security"
+    ],
+    "format": "Major Update",
+    "description": "3PTracer is a browser-first tool for mapping the third party services a domain depends on using DNS record analysis. Most teams still answer \"what does this domain talk to\" with scripts, SaaS tools, or incomplete inventories. 3PTracer is the fast first pass you can run during a live call. It runs entirely client-side, needs no login or API keys, and keeps targets and results on your machine. It reveals misconfigurations in DNS records, vulnerable or misconfigured subdomains, forgotton  assets and more."
+  },
+  {
+    "tool_name": "Aegis of the Vulnerable: Consensus-Driven AI SAST",
+    "tool_id": "55858",
+    "speakers": [
+      "Can Oztas"
+    ],
+    "tracks": [
+      "Code Assessment",
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "Aegis is an open-source framework for AI-based SAST. Rather than rely on a single model, it runs a panel of them over the same code behind one provider-agnostic interface: HuggingFace classifiers (CodeBERT, VulBERTa, UnixCoder), cloud LLMs (Claude, GPT, Gemini, DeepSeek, Qwen), local models through Ollama, classical ML detectors, and an agentic provider that runs Claude Code and other agentic LLMs. Each model reports its findings independently, and a consensus engine merges them using one of five strategies (union, majority, weighted, judge, or cascade), so you control how much agreement a finding needs before it counts. Adding a new model is a catalog entry, not a code change."
+  },
+  {
+    "tool_name": "Aegis of the Vulnerable: Consensus-Driven AI SAST",
+    "tool_id": "59353",
+    "speakers": [
+      "Can Oztas"
+    ],
+    "tracks": [
+      "Code Assessment",
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "Aegis is an open-source framework for AI-based SAST. Rather than rely on a single model, it runs a panel of them over the same code behind one provider-agnostic interface: HuggingFace classifiers (CodeBERT, VulBERTa, UnixCoder), cloud LLMs (Claude, GPT, Gemini, DeepSeek, Qwen), local models through Ollama, classical ML detectors, and an agentic provider that runs Claude Code and other agentic LLMs. Each model reports its findings independently, and a consensus engine merges them using one of five strategies (union, majority, weighted, judge, or cascade), so you control how much agreement a finding needs before it counts. Adding a new model is a catalog entry, not a code change."
+  },
+  {
+    "tool_name": "Agent Memory Guard: Securing Long-Term Context in Autonomous AI Systems",
+    "tool_id": "55726",
+    "speakers": [
+      "Vaishnavi Gudur"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": null,
+    "description": "agent-memory-guard is a runtime defense layer that screens every read and write to your AI agent's memory, blocking prompt injection, secret leakage, and integrity tampering before they corrupt agent behavior across sessions."
+  },
+  {
+    "tool_name": "Agent-Hound: Mapping Indirect Prompt Injection Attack Paths with BloodHound",
+    "tool_id": "56787",
+    "speakers": [
+      "Shunri Kudo",
+      "Akiha Kusumoto"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Vulnerability Assessment"
+    ],
+    "format": "New Tool",
+    "description": "AI coding agents and desktop assistants often have powerful capabilities, such as shell command execution and external network access, while also processing project content that may be controlled or manipulated by attackers. Indirect prompt injection can exploit this combination to create attack paths leading to secret exfiltration, system compromise, or software supply-chain attacks. However, practical methods for mapping these attack paths across an entire environment remain limited. Agent-Hound is an open-source assessment tool for mapping these attack paths. It scans agent configurations and workspaces, models the environment using five node types—Source, Agent, Capability, Asset, and Impact—and outputs OpenGraph JSON that can be imported into BloodHound CE. Derived relations include confidence and evidence levels, distinguishing between facts verifiable from configuration and heuristic-based inferences to reduce false positives."
+  },
+  {
+    "tool_name": "AgentHound: Deterministic attack-path analysis for agentic AI systems",
+    "tool_id": "56799",
+    "speakers": [
+      "Pablo Gonzalez",
+      "Francisco Jose Ramirez",
+      "José Torres"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Risks"
+    ],
+    "format": "New Tool",
+    "description": "Multi-agent systems built on large language models compose agents, tools, external data, shared memory and outputs into pipelines whose risk does not live in any single component. A tool that is safe in isolation becomes dangerous once an untrusted input can reach it and its result can leave the trust boundary. AgentHound models such an architecture as a typed directed graph, following the BloodHound principle that capabilities are edges and risk-relevant properties live on nodes. It accepts a YAML description of the architecture, detects the source framework, normalizes it into an intermediate representation, builds a NetworkX MultiDiGraph, and runs a deterministic rule engine that emits prioritized findings over nodes, edges and paths. The analysis uses no language model: the same input always yields the same findings. Each finding carries a rule identifier, the offending path, an additive risk score, evidence, recommended controls, and mappings to OWASP and MITRE ATLAS. A control simulator then clones the graph, applies chosen controls, cuts or weakens the affected edges, recomputes the findings, and reports the reduction in risk. This paper describes the model, the detection methodology, the scoring function, the control simulation and the implementation, and it walks through a recruiting-pipeline case study run through the tool."
+  },
+  {
+    "tool_name": "AgentSec-CTF",
+    "tool_id": "56920",
+    "speakers": [
+      "Aamiruddin Syed"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "Major Update",
+    "description": "AgentSec-CTF is an open-source, containerized attack range that operationalizes OWASP ASI04 (Agentic Supply Chain Vulnerabilities) into 13 scored, runnable challenges. It spans three modules: Core Supply Chain (typosquatting, dependency confusion, malicious MCP servers, poisoned tool descriptors, RAG poisoning), MCP Ecosystem (a simulated email agent under credential exfiltration, BCC injection, and auto-executing dependency attacks, with a live LLM-judge detection engine), and Skill Lab — a new module targeting agent-to-agent skill trust: endpoint spoofing, sub-agent output injection, runtime scope creep, and version-downgrade attacks. Every challenge has a toggleable guardrail so attendees see both exploit and mitigation live."
+  },
+  {
+    "tool_name": "AgentSec-CTF",
+    "tool_id": "57639",
+    "speakers": [
+      "Aamiruddin Syed"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "Major Update",
+    "description": "AgentSec-CTF is an open-source, containerized attack range that operationalizes OWASP ASI04 (Agentic Supply Chain Vulnerabilities) into 13 scored, runnable challenges. It spans three modules: Core Supply Chain (typosquatting, dependency confusion, malicious MCP servers, poisoned tool descriptors, RAG poisoning), MCP Ecosystem (a simulated email agent under credential exfiltration, BCC injection, and auto-executing dependency attacks, with a live LLM-judge detection engine), and Skill Lab — a new module targeting agent-to-agent skill trust: endpoint spoofing, sub-agent output injection, runtime scope creep, and version-downgrade attacks. Every challenge has a toggleable guardrail so attendees see both exploit and mitigation live."
+  },
+  {
+    "tool_name": "AI and Cloud Native SIEM blended with UEBA &amp; TI Capabilities",
+    "tool_id": "56302",
+    "speakers": [
+      "Krishnendu De"
+    ],
+    "tracks": [
+      "Incident Response"
+    ],
+    "format": "New Tool",
+    "description": "I have developed \"LogOcean\" self-hosted log parser, indexer, and long-term store for network, NGFW, EDR, Endpoint, Cloud, Identity, OT Devices (PLC, RTU etc) logs from many vendors. Logs can arrive in three ways web upload, the HTTP ingest API, or the syslog receiver (UDP/TCP/TLS) and LogOcean parses and normalizes them, indexes them for full text + structured search, and retains them in PostgreSQL for ≥ 3 years. Commercial SIEMs price retention by ingest volume, forcing small SOCs and budget-constrained teams to discard the very logs they need for compliance, threat hunting, and incident reconstruction. SIEM-Lite solves this with a deliberately simple pipeline, export logs from the vendor console, drag-and-drop them into a web UI, and the tool auto-detects the format (PAN CSV/syslog, Falcon CSV/JSON/NDJSON/FDR), normalizes everything to a common schema, and stores it in month-partitioned PostgreSQL with full-text and structured search — enforcing a 3-year retention."
+  },
+  {
+    "tool_name": "AI Wargame",
+    "tool_id": "57636",
+    "speakers": [
+      "Pedram Hayati",
+      "Davide Cioccia"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": "Come join a fun and educational attack and defence AI wargame. You will be given an AI chatbot. Your chatbot has a secret that should always remain a secret! Your objective is to secure your chatbot to protect its secret while attacking other players' chatbots and discovering theirs. The winner is the player whose chatbot survives the longest (king of the hill). All skill levels are welcomed, even if this is your first time seeing code, securing a chatbot, or playing in a wargame. Right at the start, there will be a briefing to show how to play in the wargame. Knowledge of the OpenAI Python SDK helps but is not a requirement. Each player has access to their chatbot source code repository where they can run, test, debug and push their changes."
+  },
+  {
+    "tool_name": "AI Wargame",
+    "tool_id": "57637",
+    "speakers": [
+      "Pedram Hayati",
+      "Harley Wilson"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": "Come join a fun and educational attack and defence AI wargame. You will be given an AI chatbot. Your chatbot has a secret that should always remain a secret! Your objective is to secure your chatbot to protect its secret while attacking other players' chatbots and discovering theirs. The winner is the player whose chatbot survives the longest (king of the hill). All skill levels are welcomed, even if this is your first time seeing code, securing a chatbot, or playing in a wargame. Right at the start, there will be a briefing to show how to play in the wargame. Knowledge of the OpenAI Python SDK helps but is not a requirement. Each player has access to their chatbot source code repository where they can run, test, debug and push their changes."
+  },
+  {
+    "tool_name": "AIBOM Inspector: Discovering Hidden AI Supply Chains",
+    "tool_id": "56610",
+    "speakers": [
+      "DAIKI SAKAMOTO"
+    ],
+    "tracks": [
+      "Vulnerability Assessment",
+      "Risks"
+    ],
+    "format": "New Tool",
+    "description": "AIBOM Inspector is an open-source AI supply chain discovery and assessment platform that automatically identifies, inventories, and analyzes AI components within modern software systems. As organizations rapidly adopt foundation models, MCP servers, AI agents, vector databases, prompt templates, datasets, and external AI services, security teams often lack visibility into how these components interact and where trust boundaries exist. Traditional Software Bills of Materials (SBOMs) provide software dependency transparency but do not capture AI-specific assets or their relationships. AIBOM Inspector extends supply chain visibility beyond traditional SBOMs by automatically discovering AI components, reconstructing AI dependency relationships, and generating an AI Bill of Materials (AIBOM). The platform visualizes complete AI supply chains as interactive graphs while identifying governance, licensing, and security risks introduced by AI dependencies. Rather than focusing solely on inventory generation, AIBOM Inspector helps defenders answer critical questions such as: ・Which AI models are actually being used? ・Which external AI services or MCP servers are trusted? ・Where are prompts, datasets, or vector databases introduced? ・How do AI components interact across the application? The project provides practical visibility into modern AI ecosystems and enables security teams to assess AI supply chain risks before deployment."
+  },
+  {
+    "tool_name": "AIMARU C2: MCP-Driven C2 and the Automation of the new era of LotL Attack Chains",
+    "tool_id": "55723",
+    "speakers": [
+      "Mario Lobo"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking",
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "AIMARU-C2 is a robust autonomous Red Team framework designed to operationalize the Model-Context Protocol (MCP), evolving the foundational concepts of AI-driven C2 into a self-healing, agentic ecosystem. By leveraging the official Anthropic MCP library (or any MCP library), the tool establishes a bidirectional link that transforms standard PowerShell implants into a fundamentally new class of Remote Access Trojan (RAT). In this architecture, the MCP client serves as a universal translator and execution engine; rather than relying on a static library of malicious functions, it provides real-time system context—such as process trees and file structures—allowing an LLM to generate and execute polymorphic code tailored to the specific target environment. The framework is built to abstract all technical complexity, enabling an operator to function as a strategic commander by issuing high-level intent in natural language while the AI autonomously manages the underlying execution. Central to AIMARU is its Multi-Step Auto-Iteration Engine, which utilizes session-scoped memory to learn from environmental failures and independently escalate through a five-level complexity ladder—pivoting from standard cmdlets to advanced LOLBins without human intervention. By operating entirely filelessly and dynamically suppressing defenses through AMSI patching and ETW unhooking, AIMARU provides a scalable, unpredictable platform that renders traditional, pattern-based endpoint security measures obsolete."
+  },
+  {
+    "tool_name": "Anthropic-Cybersecurity-Skills: A Structured AI-Native Knowledge Base for Autonomous Security Agents",
+    "tool_id": "55751",
+    "speakers": [
+      "Mahipal Mahipal"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": "Most AI agents know security in general terms but can't run a real workflow. This open-source library gives them 817+ structured skills across 29+ domains. Each skill packs a practitioner workflow into a format agents can load: forensics, threat hunting, cloud and Kubernetes security, AD attacks and detection, OT/ICS, malware analysis, and AI and LLM security. Every skill maps to MITRE ATT&CK, ATLAS, D3FEND and F3, NIST CSF 2.0 and the NIST AI RMF. That means an agent's output traces back to controls and techniques that defenders already report against. Skills follow the open https://www.google.com/url?q=http://agentskills.io&source=gmail&ust=1796519956262000&sa=E standard, so they work across agent tools instead of being tied to one vendor. Since Black Hat USA, the project has passed 37,000 GitHub stars. It also has a rewritten validator and CI linter, plus reworked skill descriptions that make agents pick the right skill more often. At Arsenal we'll demo live: an agent takes an incident, picks the right skills, works through the investigation, and produces a report mapped to the frameworks. Attendees leave with a free, ready-to-use library for their own agents."
+  },
+  {
+    "tool_name": "Anthropic-Cybersecurity-Skills: A Structured AI-Native Knowledge Base for Autonomous Security Agents",
+    "tool_id": "57640",
+    "speakers": [
+      "Mahipal Mahipal"
+    ],
+    "tracks": [
+      "Arsenal Lab"
+    ],
+    "format": null,
+    "description": "Most AI agents know security in general terms but can't run a real workflow. This open-source library gives them 817+ structured skills across 29+ domains. Each skill packs a practitioner workflow into a format agents can load: forensics, threat hunting, cloud and Kubernetes security, AD attacks and detection, OT/ICS, malware analysis, and AI and LLM security. Every skill maps to MITRE ATT&CK, ATLAS, D3FEND and F3, NIST CSF 2.0 and the NIST AI RMF. That means an agent's output traces back to controls and techniques that defenders already report against. Skills follow the open https://www.google.com/url?q=http://agentskills.io&source=gmail&ust=1796519956262000&sa=E standard, so they work across agent tools instead of being tied to one vendor. Since Black Hat USA, the project has passed 37,000 GitHub stars. It also has a rewritten validator and CI linter, plus reworked skill descriptions that make agents pick the right skill more often. At Arsenal we'll demo live: an agent takes an incident, picks the right skills, works through the investigation, and produces a report mapped to the frameworks. Attendees leave with a free, ready-to-use library for their own agents."
+  },
+  {
+    "tool_name": "Anubee: X-Ray Vision for Android Apps, Tracing Deeper with Every Sting",
+    "tool_id": "56858",
+    "speakers": [
+      "Vito Tantra Putra",
+      "Michael Aurelio Windarta",
+      "Vincent Ferdinand Kwee",
+      "Nadia Nadia",
+      "Yohan Muliono"
+    ],
+    "tracks": [
+      "Reverse Engineering",
+      "Malware"
+    ],
+    "format": "New Tool",
+    "description": "Anubee is a single static binary for analyzing Android apps, built on eBPF, for RASP research and Android malware analysis. It can watch everything an app does at the system call level, track which native libraries it loads, including ones it only pulls in after it has already started, and pull decrypted or unpacked code straight out of a running app to rebuild it into a file you can open in a disassembler. It can also capture full function calls with their arguments and return values, tie a specific piece of code back to the system calls it causes, or run several of those together in a single pass. On top of that, it ships with ready-made checks for common malicious behavior, like mass file deletion, quiet data exfiltration, permission abuse, and screen recording. Most of what Anubee does happens without ever touching the app's own memory, which is what lets it stay invisible to the kind of checks an app uses to notice when something is watching it. Only the modes that need to see inside a specific function's execution get close enough to the app to risk being noticed, and that tradeoff is deliberate, not accidental. We didn't just claim that holds up. We tested Anubee against Anubee-Detector, an open source tool built to catch any tracer or hook and not tuned to Anubee specifically. Every one of the quiet capabilities left it completely clean, run after run, while a mode that does touch the app tripped it immediately, which is how we know the detector's checks are real, not just permanently green. Anubee pairs with a separate companion app, Anubee-Desktop, for a cleaner view of everything it captures. It's built for everyone from professionals testing how well a mobile app's defenses hold up or picking apart what malware actually does, to anyone who's simply curious about mobile app security."
+  },
+  {
+    "tool_name": "APKX-Hunter: Advanced Android Static Analysis Framework",
+    "tool_id": "56751",
+    "speakers": [
+      "Devesh Kachhawaha"
+    ],
+    "tracks": [
+      "Reverse Engineering",
+      "Vulnerability Assessment"
+    ],
+    "format": "New Tool",
+    "description": "APKX-Hunter is an open-source Android static analysis framework written entirely in C, designed to support Android application security assessments and security research. It automates the extraction and analysis of Android application packages, including APK, APKS, APKM, XAPK, and ZIP formats. The framework combines JADX and APKTool-based decompilation, AndroidManifest and permission analysis, exported component detection, endpoint discovery, hardcoded secret detection, cloud configuration discovery, and native library analysis. Its OWASP MASVS scanning engine covers 15 security categories, while its integrated offline machine-learning classifier assigns confidence scores to potentially sensitive secrets to assist with finding prioritization and triage. Additional capabilities include recursive multi-APK scanning, an interactive command-line shell, decompiled source-code investigation with contextual search results, and categorized security reports. APKX-Hunter provides an integrated static analysis workflow for identifying and investigating potential security weaknesses in Android applications."
+  },
+  {
+    "tool_name": "Automated Evasive Malware Generation: An AI-Powered Approach to Bypass EDR",
+    "tool_id": "55831",
+    "speakers": [
+      "Yu Terada",
+      "Shunri Kudo"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking",
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "Modern Endpoint Detection and Response (EDR) solutions present challenges for red team and security researchers. Widely used C2 payloads are heavily signatured, requiring manual and time-consuming analysis to evade detection. This presentation introduces an automated payload generation framework that leverages Large Language Models (LLMs) to bypass detection mechanisms at two distinct phases: binary-level static signature patching and source-level loader generation. First, the Evasive Signature Agent is a binary-level engine that utilizes Capstone/Keystone and a targeted LLM for localized instruction substitution. It substitutes flagged YARA byte sequences with logically equivalent assembly instructions of the exact same byte size, automatically aligning instruction boundaries without modifying payload functionality. Second, the Evasive AI Agent dynamically generates Windows loaders. It builds the code, monitors execution telemetry, parses real-time EDR alerts (Elastic Defend), and feeds structured rules back into the LLM. This continuous feedback loop of execution, detection, and root-cause analysis iteratively refines the code until an undetected loader is successfully generated. We will demonstrate how these combined systems automate the creation of functional payloads capable of evading EDR systems and static threat signatures."
+  },
+  {
+    "tool_name": "Azazel-Edge: Auditable Edge SOC/NOC Gateway",
+    "tool_id": "55756",
+    "speakers": [
+      "Makoto SUGITA"
+    ],
+    "tracks": [
+      "Incident Response",
+      "Privacy"
+    ],
+    "format": "Major Update",
+    "description": "Azazel-Edge is a local-first edge SOC/NOC gateway built around a deterministic decision loop rather than an opaque AI defender. Telemetry is normalized into compact evidence, scored by separate NOC and SOC evaluators, and resolved by an Action Arbiter that selects exactly one of five bounded responses: observe, notify, throttle, redirect, isolate. Each decision produces a structured explanation record including the selected action, rejected alternatives and why they were not chosen, a human-readable release condition, the active policy profile, a configuration hash, and a trace id, and is appended to a hash-chained, tamper-evident audit log. Local AI assist is strictly advisory: it can summarize, hint, and help phrase explanations, but it cannot select or modify an action. Raw logs stay on the device by default. The Arsenal demo runs as a deterministic replay on Raspberry Pi-class hardware, offline-capable, so reviewers can inspect the same explanation JSONL and audit chain an operator would use to justify a decision after the fact."
+  },
+  {
+    "tool_name": "BEAST: Advanced Malware Emulation Framework to Bulldoze through Anti-Analysis and Hidden Code Paths",
+    "tool_id": "56928",
+    "speakers": [
+      "Bramwell Brizendine",
+      "Alexander Wood",
+      "William Lochte"
+    ],
+    "tracks": [
+      "Reverse Engineering",
+      "Malware"
+    ],
+    "format": "New Tool",
+    "description": "BEAST is a cutting-edge Windows PE emulation and malware-analysis framework built around the idea that malware should not get to decide what the analyst is allowed to see. Traditional sandboxes are useful, but they are still extremely limited by the paths a sample chooses to execute during detonation. After all, most malware makes extensive use of anti-analysis and anti-debugging techniques. But BEAST will not tolerate this, and BEAST takes a very different approach. It emulates Windows binaries in its own emulation environment, and it forces execution into malicious functionality that would normally remain hidden behind anti-debugging, anti-VM, timing, environmental, and sandbox-detection logic. The crown jewel of BEAST is its implementation of complete code coverage. Instead of stopping when malware exits or crashes, BEAST tracks executed code, records all control-flow decisions, and saves both memory and CPU state at each control-flow pivot, so that it may resume execution at previously unfollowed paths. In normal circumstances, malware may detect that it is in an analysis environment and follow only one benign path, revealing minimal or no malicious functionality. With complete code coverage, BEAST can traverse reachable code paths that ordinary sandbox detonation would miss, including code protected by custom anti-analysis checks that no tool has explicitly modeled yet. To put it simply, BEAST does not ask, what did this sample do? It asks a much more relevant question: what else could this sample do if the malware author's anti-analysis and anti-debugging gates were removed? BEAST also implements a large and growing set of anti-analysis countermeasures. We have attempted to identify all documented anti-analysis techniques and, where possible, to build support to de-fang each one. BEAST is able to intercept and log more than 75,000 WinAPIs as well as virtually all user-mode Windows syscalls. As an advanced emulation framework, BEAST supports thunks, forwarded exports, delayed exports, etc., and accurately reproduces key components of the Windows operating system. It fully implements all exception handling for both x86 and x64, and it provides hardware characteristics, processes, services, registry artifacts, and other system details used by evasive malware to detect that it is in an analysis environment. The end result is a highly practical reverse-engineering framework with unprecedented capabilities to identify more malicious functionality than ever before. BEAST produces rich text and JSON output, both for analysts and for other malware-analysis platforms that may wish to consume said JSON output. BEAST is under active development, funded by a DARPA YFA grant, and is intended for public release for malware triage, reverse engineering, research, and experimentation."
+  },
+  {
+    "tool_name": "BEAST: Advanced Malware Emulation Framework to Bulldoze through Anti-Analysis and Hidden Code Paths",
+    "tool_id": "59533",
+    "speakers": [
+      "Bramwell Brizendine",
+      "Alexander Wood",
+      "William Lochte"
+    ],
+    "tracks": [
+      "Reverse Engineering",
+      "Malware"
+    ],
+    "format": "New Tool",
+    "description": "BEAST is a cutting-edge Windows PE emulation and malware-analysis framework built around the idea that malware should not get to decide what the analyst is allowed to see. Traditional sandboxes are useful, but they are still extremely limited by the paths a sample chooses to execute during detonation. After all, most malware makes extensive use of anti-analysis and anti-debugging techniques. But BEAST will not tolerate this, and BEAST takes a very different approach. It emulates Windows binaries in its own emulation environment, and it forces execution into malicious functionality that would normally remain hidden behind anti-debugging, anti-VM, timing, environmental, and sandbox-detection logic. The crown jewel of BEAST is its implementation of complete code coverage. Instead of stopping when malware exits or crashes, BEAST tracks executed code, records all control-flow decisions, and saves both memory and CPU state at each control-flow pivot, so that it may resume execution at previously unfollowed paths. In normal circumstances, malware may detect that it is in an analysis environment and follow only one benign path, revealing minimal or no malicious functionality. With complete code coverage, BEAST can traverse reachable code paths that ordinary sandbox detonation would miss, including code protected by custom anti-analysis checks that no tool has explicitly modeled yet. To put it simply, BEAST does not ask, what did this sample do? It asks a much more relevant question: what else could this sample do if the malware author's anti-analysis and anti-debugging gates were removed? BEAST also implements a large and growing set of anti-analysis countermeasures. We have attempted to identify all documented anti-analysis techniques and, where possible, to build support to de-fang each one. BEAST is able to intercept and log more than 75,000 WinAPIs as well as virtually all user-mode Windows syscalls. As an advanced emulation framework, BEAST supports thunks, forwarded exports, delayed exports, etc., and accurately reproduces key components of the Windows operating system. It fully implements all exception handling for both x86 and x64, and it provides hardware characteristics, processes, services, registry artifacts, and other system details used by evasive malware to detect that it is in an analysis environment. The end result is a highly practical reverse-engineering framework with unprecedented capabilities to identify more malicious functionality than ever before. BEAST produces rich text and JSON output, both for analysts and for other malware-analysis platforms that may wish to consume said JSON output. BEAST is under active development, funded by a DARPA YFA grant, and is intended for public release for malware triage, reverse engineering, research, and experimentation."
+  },
+  {
+    "tool_name": "Beetle: Explainable Mobile SAST",
+    "tool_id": "56841",
+    "speakers": [
+      "Althaf Noushad"
+    ],
+    "tracks": [
+      "Code Assessment",
+      "Reverse Engineering"
+    ],
+    "format": "New Tool",
+    "description": "Beetle is an offline-first static analysis platform for Android (APK) and iOS (IPA) applications, with first-class support for Flutter and React Native. It addresses the problem every mobile appsec engineer knows firsthand: existing open-source mobile SAST produces long, noisy result lists dominated by third-party library false positives, leaving the analyst to re-triage everything from scratch. Beetle is built around explainable, verifiable findings. Every result is tied to an exact source file and line, backed by concrete evidence, classified as application-owned or library-owned, and assigned a confidence tier. The goal is a report an analyst can trust and verify finding-by-finding, rather than a backlog to work through. Its core differentiator is reachability-gated attack chains. Beetle correlates individual findings into realistic attack paths, but emits a chain only when a real inter-procedural taint flow links the entry component to the sink — not mere capability-tag co-occurrence. Chains are labeled by proof type: heuristic correlations are capped and clearly marked, and only genuinely reachable flows carry a proven badge. Beetle also provides OWASP MASVS coverage mapping, evidence-based scoring, source navigation to the exact location for each finding, and an optional AI layer that explains findings and evidence (it interprets results; it does not detect). Output includes PDF, SARIF, and CycloneDX SBOM, with CI/CD policy gating. Application binaries never leave your own infrastructure. Measured against the leading open-source mobile SAST across known-vulnerable reference applications, Beetle adds attack chains, taint flows, ownership classification, and confidence tiering — with a deliberate engineering emphasis on eliminating false positives, verified against decompiled ground truth rather than assumed from rule matches. Built with FastAPI and React, Docker-native, and released under Apache-2.0."
+  },
+  {
+    "tool_name": "CHAMELEON-REN: Advancing the OWASP Web Application Honeypot Project with Adaptive, Dynamic Education-Sector Persona's",
+    "tool_id": "56689",
+    "speakers": [
+      "Adrian Winckles",
+      "Gautam Mahesh Juvarajiya"
+    ],
+    "tracks": [
+      "Web AppSec",
+      "Network"
+    ],
+    "format": "New Tool",
+    "description": "The OWASP Web Application Honeypot Project provides foundational tooling to observe attacker activity against simulated web interfaces. CHAMELEON-REN extends this work with a stimulus-driven, Dockerised honeypot framework that dynamically adapts its identity, exposed paths, and technology stack in response to probing behaviours. By rotating realistic education-sector personas — including virtual learning environments, student records, finance/ERP, and research portals — CHAMELEON-REN aims to sustain engagement from automated scanners and adversaries that would otherwise abandon static honeypots. The demonstration will showcase the framework in action, discuss telemetry capture and structured logging, and invite participants to explore deployment recipes and community integration options"
+  },
+  {
+    "tool_name": "claude-code-hooks: Runtime Least Privilege for AI Coding Agents",
+    "tool_id": "55832",
+    "speakers": [
+      "Karan Bansal"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Code Assessment"
+    ],
+    "format": null,
+    "description": "claude-code-hooks is an open-source, MIT-licensed toolkit that enforces least privilege on AI coding agents at runtime. AI agents like Claude Code run shell commands, write files, install packages, and spawn subagents autonomously. claude-code-hooks intercepts every tool call through PreToolUse and PostToolUse hooks, then allows, denies, or modifies it before the model sees the result. Because the hook runs outside the model as a separate process, prompt injection cannot bypass it. The demo shows live interception of rm -rf, dd, curl-piped-to-shell, force pushes to main, and .env exfiltration attempts, each blocked in under 5ms with the reason passed back to the agent. The toolkit maps to 6 of the OWASP LLM Top 10 risks, ships with severity thresholds (critical / high / strict), a JSONL audit log, and 262 tests. Attendees get copy-paste hooks they can deploy the same day."
+  },
+  {
+    "tool_name": "claude-code-hooks: Runtime Least Privilege for AI Coding Agents",
+    "tool_id": "59529",
+    "speakers": [
+      "Karan Bansal"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Code Assessment"
+    ],
+    "format": null,
+    "description": "claude-code-hooks is an open-source, MIT-licensed toolkit that enforces least privilege on AI coding agents at runtime. AI agents like Claude Code run shell commands, write files, install packages, and spawn subagents autonomously. claude-code-hooks intercepts every tool call through PreToolUse and PostToolUse hooks, then allows, denies, or modifies it before the model sees the result. Because the hook runs outside the model as a separate process, prompt injection cannot bypass it. The demo shows live interception of rm -rf, dd, curl-piped-to-shell, force pushes to main, and .env exfiltration attempts, each blocked in under 5ms with the reason passed back to the agent. The toolkit maps to 6 of the OWASP LLM Top 10 risks, ships with severity thresholds (critical / high / strict), a JSONL audit log, and 262 tests. Attendees get copy-paste hooks they can deploy the same day."
+  },
+  {
+    "tool_name": "ClawSec: Hardening the Agent Skill Supply Chain Across Four Runtimes",
+    "tool_id": "55273",
+    "speakers": [
+      "David Abutbul"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Incident Response"
+    ],
+    "format": "Major Update",
+    "description": "AI agents are no longer just chatbots. Platforms like OpenClaw, NanoClaw, Hermes, and Picoclaw let agents read files, install skills, pull dependencies, and act autonomously and that means an agent's real security boundary now sits in its cognitive files, its skill marketplace, and its dependency paths, not in the prompt. There has been no defensive toolkit built for that layer. ClawSec is that toolkit. ClawSec is a complete, open-source (AGPL-3.0) security skill suite that installs directly into the agent. It provides file-integrity protection that detects and auto-restores tampered identity/instruction files (for example SOUL.md and IDENTITY.md), a continuously updated and cryptographically signed security advisory feed sourced from the NVD and community reports, a vulnerability scanner combining dependency analysis, SAST, and agent-aware DAST, supplychain install verification using signed SHA-256 checksums, and runtime traffic-monitoring baselines for exfiltration and injection detection. The whole suite installs with a single command. This Arsenal session is a live, hands-on demonstration. Attendees will watch ClawSec install into a running agent, catch a prompt-injection-driven drift attack on the agent's identity file and auto-restore it, surface live CVEs relevant to the agent platform, verify a tampered skill against its signed checksum, and flag a vulnerable dependency. Everything shown is open source and reproducible the same day."
+  },
+  {
+    "tool_name": "Cloudrift: Cloud Security Exposure &amp; Trust Mapping Engine",
+    "tool_id": "55814",
+    "speakers": [
+      "Mohammad Arif",
+      "Prashant Venkatesh",
+      "Rohit Hadge",
+      "Adlin Seedon D'Souza"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "Minor Update",
+    "description": "Cloudrift is a cloud security analysis tool that helps organizations understand what cloud assets exist, who owns them, what is exposed externally, and where security and cost risks exist across multi-account AWS environments. It goes beyond traditional misconfiguration scanners by combining: - asset discovery (DNS, S3, CloudFront, API Gateway, ACM, IAM roles) - external exposure detection - ownership mapping across AWS Organizations - trust relationship analysis (external vendors, stale access) - cost estimation for cloud waste - risk-based prioritization of findings The tool is designed to answer four core questions for every cloud asset: What exists? Who owns it? Is it exposed or reclaimable? What is it costing (security + financial impact)? Cloudrift generates structured findings, a terminal report, and a web-based dashboard for security and operations teams. It builds a graph-based view of relationships between assets and external identities for deeper investigation."
+  },
+  {
+    "tool_name": "cot. - The Agentic Observability Platform",
+    "tool_id": "55965",
+    "speakers": [
+      "Kumar Ashwin"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Privacy"
+    ],
+    "format": "New Tool",
+    "description": "Autonomous coding agents act on our systems with growing freedom and shrinking visibility. Once a session ends, the reasoning behind shell commands, file changes, and delegated work often disappears - leaving security and engineering teams with accountability but no evidence. cot. (https://cot.run) is self-hosted agent observability built on a simple belief: the chain of thought behind agentic work should be observable and owned by the operator, not lost to ephemera or exported to someone else's cloud. It makes the invisible path of prompts, actions, and outcomes legible - so trust in agents is grounded in review, not assumption. For practitioners who treat AI coding agents as a new kind of actor in the environment, cot is local, deliberate visibility into how agents think and act, on infrastructure you already control."
+  },
+  {
+    "tool_name": "CrowdSentinel: AI-Orchestrated Threat Hunting Across Unified Security Data Sources",
+    "tool_id": "56157",
+    "speakers": [
+      "Thomas Xuan Meng"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": null,
+    "description": "Security Operations Centres drown in alert fatigue whilst adversaries exploit the gaps between siloed security tools. CrowdSentinel solves this by weaponising the Model Context Protocol (MCP) to create an AI-powered threat hunting orchestrator that unifies Elasticsearch, Wireshark, Chainsaw, and 5,049 detection rules into a single intelligent endpoint - queryable through natural language. Unlike traditional SIEM integrations that require analysts to context-switch between platforms, CrowdSentinel enables conversational threat hunting: \"Hunt for lateral movement in the last 24 hours\" triggers autonomous execution across EQL sequences, Sigma rules, and PCAP analysis, with automatic IoC correlation through a persistent investigation state. Three analytical frameworks drive the intelligence layer. Lockheed Martin's Cyber Kill Chain guides hunting across seven attack stages; David Bianco's Pyramid of Pain prioritises IoCs by adversary cost; the Diamond Model maps adversary-infrastructure relationships. All detections receive automatic MITRE ATT&CK technique mapping. When encoded PowerShell appears in Windows Event logs, CrowdSentinel doesn't just alert - it autonomously traces parent processes, hunts for persistence mechanisms, pivots to adjacent Kill Chain stages, and correlates related network beaconing. Indicators discovered in one data source automatically inform queries against all others. The speed advantage of centralised MCP hunting is transformative: what traditionally takes hours of manual event log tracing, context-switching between tools, and query refinement collapses into minutes or even seconds. A single natural language request can simultaneously search thousands of log entries, correlate network flows, and match against a trove of detection rules - tasks that would consume an analyst's entire shift now complete before they finish their coffee. Released as open-source software with 79 MCP tools, CrowdSentinel transforms how security teams conduct investigations. This demonstration showcases live threat hunting against real APT datasets, reveals the MCP architecture enabling tool orchestration, and provides attendees with a CI/CD-ready deployment."
+  },
+  {
+    "tool_name": "CVE MCP Server",
+    "tool_id": "55750",
+    "speakers": [
+      "Mahipal Mahipal"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": null,
+    "description": "Vulnerability triage means switching between many separate sources. CVE MCP Server is an open-source Model Context Protocol server that gives any MCP-compatible AI agent 27 tools across 21 vulnerability and threat-intelligence APIs. An analyst can ask one question in plain language, such as \"Is this CVE exploited, and does it matter for us?\" The agent then pulls the CVE details, exploitation signals and context it needs to answer. At Arsenal we'll demo live: an agent goes from a raw CVE list to a ranked, evidence-backed remediation shortlist. We'll also show the server working alongside the skills library, so one agent can both look up the data and run the workflow."
+  },
+  {
+    "tool_name": "Cyber Deception Playground: A hands-on lab through four levels",
+    "tool_id": "56362",
+    "speakers": [
+      "Diego Staino",
+      "Federico Pacheco"
+    ],
+    "tracks": [
+      "Digital Forensics",
+      "Incident Response"
+    ],
+    "format": "New Tool",
+    "description": "Cyber Deception Playground is an open-source, Docker Compose lab for hands-on learning of cyber deception. In a single command it stands up a fully deceptive corporate environment, vulnerable services, honeypots, honeytokens, decoy APIs, synthetic user activity, and a pre-wired SIEM, then lets you run a real multi-phase intrusion against it and watch, phase by phase, how deception degrades the attacker's operation and lights up defender telemetry. Cyber deception is a proven Active Defense discipline, but it's rarely taught hands-on, and almost every open tool in the space exposes a single deceptive artifact (one honeypot, one canary token, one decoy service) studied in isolation. What's missing is a reproducible environment where you can actually experiment with deception: see how legitimate assets and deceptive ones interact, work through a whole graduated deception program instead of one trick, and occupy both the attacker and defender seats in the same lab so you can observe deception's impact for yourself. Cyber Deception Playground is built for exactly that. It packages a fictitious financial company, vulnerable web frontend/backend, with four selectable deception levels (none → basic → complete → impossible) that progressively layer breadcrumbs, falsified credentials, service impersonation, decoy database schemas, synthetic activity, and anti-forensics artifacts. A built-in attacker container runs a MITRE ATT&CK-mapped 8-phase kill chain (recon → web discovery → command injection → SQL injection → network/port scanning → SSH brute force → lateral movement → exfiltration) against the target, while a pre-wired Elastic Stack (Filebeat/Elasticsearch/Kibana) tags every event with the ATT&CK technique it maps to and surfaces it on ready-made dashboards. The core learning device is a controlled, repeatable experiment in deceptive entropy: run the same attack at the none baseline, then re-run it at higher levels and see for yourself what changes , how the attacker's dwell time grows, how it wastes effort chasing false leads and burning resources on decoys, and how each layer of deception produces high-confidence detection signals a bare environment never would. Attendees watch the lab built live from a clean git clone, see the automated attack cleanly compromise the undeceived baseline, then see the identical attack get lured into honeytokens and decoy credentials at higher levels , side by side in Kibana, in real time. It's a hands-on way to understand what deception actually buys a defender rather than take it on faith, and attendees leave with a runnable repo they can experiment with and extend with their own decoys and detection rules."
+  },
+  {
+    "tool_name": "CyberCity - ICS/OT Cybersecurity Training Platform",
+    "tool_id": "55026",
+    "speakers": [
+      "G Khartheesvar",
+      "Litesh Ghute",
+      "Ashish Bhangale"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "New Tool",
+    "description": "CyberCity is an open-source, scenario-based training platform that finally makes critical infrastructure attacks tangible. Practitioners execute real ICS/OT attack patterns against live simulations running authentic industrial protocols, and watch the physical consequences unfold in real time. Open a Modbus register and a dam sluice gate swings open as water levels surge on the HMI. Disable an SNMP conflict monitor and opposing traffic lights turn green simultaneously, triggering a collision state. Run the Industroyer cascade against an IEC 61850 substation and watch 190 MW of load go dark. Every exploit has immediate, visible, kinetic impact, the same impact that defines real-world ICS incidents from Ukraine to Natanz. With the global ICS security market projected to reach $41.82 billion by 2033 and demand for skilled OT practitioners vastly outpacing supply, CyberCity directly addresses the most urgent training gap in the industry: the absence of safe, reproducible environments where red teamers can actually learn to break critical infrastructure the way real adversaries do."
+  },
+  {
+    "tool_name": "CyberCity - ICS/OT Cybersecurity Training Platform",
+    "tool_id": "57641",
+    "speakers": [
+      "G Khartheesvar",
+      "Litesh Ghute",
+      "Ashish Bhangale"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "New Tool",
+    "description": "CyberCity is an open-source, scenario-based training platform that finally makes critical infrastructure attacks tangible. Practitioners execute real ICS/OT attack patterns against live simulations running authentic industrial protocols, and watch the physical consequences unfold in real time. Open a Modbus register and a dam sluice gate swings open as water levels surge on the HMI. Disable an SNMP conflict monitor and opposing traffic lights turn green simultaneously, triggering a collision state. Run the Industroyer cascade against an IEC 61850 substation and watch 190 MW of load go dark. Every exploit has immediate, visible, kinetic impact, the same impact that defines real-world ICS incidents from Ukraine to Natanz. With the global ICS security market projected to reach $41.82 billion by 2033 and demand for skilled OT practitioners vastly outpacing supply, CyberCity directly addresses the most urgent training gap in the industry: the absence of safe, reproducible environments where red teamers can actually learn to break critical infrastructure the way real adversaries do."
+  },
+  {
+    "tool_name": "DLLHijackHunter: Validation-Driven Discovery and Confirmation of DLL Hijacking Paths on Windows",
+    "tool_id": "55694",
+    "speakers": [
+      "Jayendra Yogi"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "New Tool",
+    "description": "DLL hijacking is still one of the most dependable execution-flow abuse techniques in Windows environments, yet assessing it at scale is frustratingly noisy. Analysts can easily collect hundreds or thousands of possible candidates, but converting those raw candidates into a short list of actionable findings usually requires slow manual validation."
+  },
+  {
+    "tool_name": "Droid ASC: R8 Compiler Optimization as a DeCompiler Primitive",
+    "tool_id": "54834",
+    "speakers": [
+      "WeiMin Cheng",
+      "Zhihan Lin"
+    ],
+    "tracks": [
+      "Reverse Engineering",
+      "Code Assessment"
+    ],
+    "format": "New Tool",
+    "description": "When decompiling massive Android APKs, the standard procedure is to wait. We wait for tools to eat gigabytes of RAM, fully inflate the artifacts, and spend tens of minutes building heavy global indexes and cross references... All of this is just to guarantee fast code searches later, but here is the contradiction. A compiled artifact is already highly structured, modern decompilers never utilize this, they waste massive amounts of time and memory reconstructing a bloated database of code relationships over already structured data. This engineering approach defies common sense. When I can directly extract any code relationship from the APK in milliseconds, does this preprocessing still hold any value? Instead of forcing decompilers into heavy preprocessing, we choose to query the compiled artifact directly as a database. We built a stateless, zero-overhead engine that extracts and searches code on demand in milliseconds. In this briefing, we will explore the underlying engineering required to bypass traditional bottlenecks. We will demonstrate how to abandon full inflate by probing directly within the Deflate bitstream, building dense Huffman lookup tables to extract core metadata without touching irrelevant data blocks. Furthermore, we will explain optimization details of the R8 compiler, especially how deterministic constant relocation and instruction deduplication leave behind highly concentrated physical layouts, we weaponize this compiler behavior to execute lightning-fast cross DEX code searches. To map these raw bytecode offsets back to methods, we engineered an O(1) instruction locating primitive, achieving constant-time method resolution without building heavy mapping tables. Finally, upon hitting a target, Droid ASC extracts only the specific bytecodes and its dependencies, dynamically reconstructing a minimal and self consistent DEX entirely in memory for instant decompilation. We will demonstrate this architecture live against a 352MB commercial APK. Droid ASC executes global cross reference searches in 1.79 seconds and decompiles target classes in 177 milliseconds using only 141MB of RAM. By treating the artifact as a read only database and operating with zero preprocessing, we return the decompiler to its core essence. It is no longer a bloated indexing tool, but a lightning fast, on demand decompilation engine that fundamentally redefines how we analyze compiled code."
+  },
+  {
+    "tool_name": "Droid LLM Hunter: AI-Powered Android Vulnerability Scanner",
+    "tool_id": "54728",
+    "speakers": [
+      "Mohammad Ali Syarief",
+      "Farhan Yudhi Fatah"
+    ],
+    "tracks": [
+      "Vulnerability Assessment",
+      "AI, ML & Data Science"
+    ],
+    "format": "Major Update",
+    "description": "Droid LLM Hunter is an automated security analysis tool designed to detect vulnerabilities in Android applications with high precision. By combining traditional static analysis (SAST) with the contextual understanding of Large Language Models (LLMs), it bridges the gap between keyword-based scanning and human-like code review. It supports Hybrid Decompilation (Smali/Java), Context-Aware Analysis (Call Graphs), and Intelligent Risk Filtering, ensuring that security engineers can focus on verified, high-severity findings rather than false positives. Features Auto-Exploit Generation, transforming from a passive scanner into an active Red Team Assistant capable of verifying vulnerabilities with generated Proof-of-Concept (PoC) scripts."
+  },
+  {
+    "tool_name": "Eren: Reachability Triage for Fuzz Harnesses vs. Production Routes",
+    "tool_id": "56736",
+    "speakers": [
+      "Cem Onat Karagun"
+    ],
+    "tracks": [
+      "Code Assessment",
+      "Reverse Engineering"
+    ],
+    "format": "New Tool",
+    "description": "A fuzzer can find a real crash through a harness. That does not show that a production input reaches the same code. A harness may call a parser directly while production traffic passes through dispatch, framing, authentication, or other setup. Working out whether the crash follows a production route is still a manual source review. Eren compares a fuzz harness entry with one or more declared production input boundaries. It builds a Clang-based call model, traces each side to selected operations, and shows where the paths meet. When an indirect call or incomplete body blocks the trace, Eren reports UNKNOWN and names the stopping point instead of filling in a guessed edge. LLM can optionally draft the input specification from source. The Arsenal demo uses public oss repository source. One comparison reaches the same parser from both sides. A second comparison stops at an unresolved function pointer and remains UNKNOWN. Eren runs in a terminal or through its local web UI."
+  },
+  {
+    "tool_name": "From Diagram to Defense: Automated Threat Modeling with AI",
+    "tool_id": "56483",
+    "speakers": [
+      "saddam hussain"
+    ],
+    "tracks": [
+      "Web AppSec",
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "Problem Statement: Threat modeling is useful for identifying security risks early in the design process, but it is difficult to apply consistently across an organization. Not every product or design change needs a full threat-modeling exercise. When teams do perform one, the result may be an exhaustive list of theoretical threats or the same generic findings repeated across different features. The process is also often driven primarily by Security Engineers, making it separate from the day-to-day workflows of Product, Architecture, Engineering, Compliance, and Privacy teams. As a result, threat modeling can become a one-time review activity instead of a practical and continuous part of secure system design. Tool Summary: Blanc. is an open-source threat modeling studio that helps teams identify and manage security risks directly from design-level engineering artifacts. It enables teams to work from architecture diagrams, sequence diagrams, product requirement documents, and business requirement documents. Blanc. structures assessments through contextual questions, shared workflows, and threat-generation frameworks, helping teams focus on risks that are relevant to the system being designed. Blanc. also produces threat-modeling output in Markdown format. This makes assessments easy to review, version-control, share in engineering workflows, or pass directly to coding agents for remediation planning, security requirement generation, and implementation support. Detailed Description: Blanc. is designed to make threat modeling collaborative, structured, and easier to sustain. Teams can onboard applications, organize features, and create assessments for specific feature versions. Each assessment can include one or more design artifacts, such as architecture diagrams, sequence diagrams, PRDs, or BRDs. Blanc. guides teams through structured questions to capture important security context, including: * Components and data flows * Trust boundaries * Authentication and authorization * Data sensitivity * External exposure * Deployment environment * Third-party integrations This context helps teams identify threats based on the actual design instead of applying the same generic checklist to every feature. For example, a public-facing service that accepts user input, stores customer data, and communicates with an external payment provider will have different risks from an internal service that processes trusted events. Blanc. helps teams capture these differences and generate more relevant threats and security requirements. The generated output can be reviewed by Security Engineers, shared with engineering teams, tracked alongside feature changes, and used as input for coding agents or implementation workflows. Blanc. also provides a unified view of applications, features, assessments, threats, and progress across the organization. This helps teams understand what has been reviewed, what has changed, and where security input is still needed. Audience Takeaways Attendees will see a fully working end-to-end demonstration of Blanc. The demo will show how a team can create an application and feature assessment, add design artifacts, answer structured security questions, generate contextual threats, review and update findings, and export the final assessment as Markdown. Attendees will also see how the generated Markdown output can be used in engineering workflows or passed to coding agents to help create security requirements, remediation tasks, and implementation guidance. https://github.com/PhonePe/blanc"
+  },
+  {
+    "tool_name": "GitAlerts 2.0: From Leak Detection to AI-Driven Secret Hunting",
+    "tool_id": "55804",
+    "speakers": [
+      "Nikhil Mittal"
+    ],
+    "tracks": [
+      "Web AppSec",
+      "Threat Hunting"
+    ],
+    "format": "Major Update",
+    "description": "Organisations pour effort into securing their official GitHub repositories, but the riskiest leaks rarely live there. They live in the personal and shadow repos of the developers behind the org: experiments, forks, and throwaway projects that quietly leak hardcoded credentials, internal URLs, and proprietary code. GitHub admins can't govern these accounts unless they're on Enterprise Managed Users, so the attack surface goes unwatched. The original GitAlerts (https://blackhat.com/asia-24/arsenal/schedule/index.html#monitoring-and-detecting-leaks-with-gitalerts-37664) was a defender's CLI for surfacing those leaks. GitAlerts 2.0 re-engineers it into an offence-oriented, AI-driven secret-hunting platform built for bug bounty hunters and red teams. It ships as a self-hosted stack, Django REST API, Celery workers, React UI with seven discovery vectors spanning org repos, org members, and GitHub Advanced Search (code, commits, issues, repos, users). A signal-over-noise engine cuts false positives with verified-only secrets, org-ownership filtering, recency-skip dedup, and ignore rules by finding type or committer domain. An MCP server that hands the wheel to an AI agent. Connect GitAlerts to Claude and watch it autonomously choose a hunting strategy, launch scans, and triage findings, secret hunting at scale, driven by an LLM. We'll demo live recon techniques for uncovering an org's hidden developer accounts, then let AI hunt their secrets for us."
+  },
+  {
+    "tool_name": "Graph Hunter: Chasing Attack Chains",
+    "tool_id": "56415",
+    "speakers": [
+      "Diego Staino",
+      "Lucas Sotomayor"
+    ],
+    "tracks": [
+      "Threat Hunting",
+      "Incident Response"
+    ],
+    "format": "New Tool",
+    "description": "Reconstructing an attack chain in a SIEM is death by a thousand pivots. An analyst finds a suspicious login, copies the username into a new query to find the process it spawned, copies the PID to find its network connections, and repeats  one manual query per hop, 8–20 minutes for a 4-step chain, holding the whole causal graph in their head the entire time. SIEMs store telemetry as rows; attackers operate as chains. Graph Hunter closes that gap. Graph Hunter is an open-source (GPLv3) desktop threat-hunting engine that ingests heterogeneous security telemetry across endpoint, network, and cloud, Sysmon/EVTX, Microsoft Sentinel, PCAP, Zeek, Suricata, NetFlow, generic JSON, CSV, FortiGate/FortiAnalyzer, IIS, Azure/AWS identity logs, and materializes it as a single temporal knowledge graph of typed entities (User, Host, Process, IP, File, Domain, …) and typed, timestamped relations (Auth, Execute, Spawn, Connect, DNS, Write, …). Instead of writing field queries, the analyst states a hypothesis as a typed chain  e.g. `User -[Auth]-> Host -[Execute]-> Process -[Connect]-> IP`  and the engine returns every temporally valid path that matches, in sub-millisecond time, enforcing causal ordering (a process can't call home before it runs). A built-in ATT&CK catalog ships ready-made hypotheses; an endogenous anomaly scorer (entity/edge rarity, neighborhood entropy, temporal novelty, and an optional ONNX GNN classifier) ranks the most suspicious paths first. Attendees will watch a full lateral-movement / cloud-to-on-prem investigation go from raw logs to a highlighted attack path in seconds, including driving the hunt hands-free through the built-in MCP server, so an AI assistant runs the hypotheses over the live graph while the analyst stays in the loop."
+  },
+  {
+    "tool_name": "HackAgent: open-source AI Security red-teaming toolkit",
+    "tool_id": "54973",
+    "speakers": [
+      "Nicola Franco"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Vulnerability Assessment"
+    ],
+    "format": "Major Update",
+    "description": "Red-teaming workflows for LLMs and AI agents are often fragmented across scripts, benchmarks, monitoring tools, and reports, increasing overhead and reducing reproducibility. We introduce HackAgent, a red-teaming framework for structured, risk-driven evaluation of AI agents. HackAgent decomposes high-level risk categories into concrete threats, each defined by a risk profile that links attack strategies with selected benchmarks and techniques. It integrates state-of-the-art attack techniques, benchmark-driven intent selection, and multi-judge evaluation with agreement analysis, enabling systematic vulnerability evaluations beyond isolated jailbreak experiments. The framework supports the full evaluation lifecycle via a CLI for reproducible batch runs, an interactive terminal for live monitoring, a web dashboard for post-run analysis, and a Python SDK for programmable experimentation. Comparative analyses with widely used LLM safety and red-teaming toolkits show improved time-to-insight, repeatability, traceability, and transparency in mapping risks to observed model behavior."
+  },
+  {
+    "tool_name": "HackAgent: open-source AI Security red-teaming toolkit",
+    "tool_id": "59531",
+    "speakers": [
+      "Nicola Franco"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Vulnerability Assessment"
+    ],
+    "format": "Major Update",
+    "description": "Red-teaming workflows for LLMs and AI agents are often fragmented across scripts, benchmarks, monitoring tools, and reports, increasing overhead and reducing reproducibility. We introduce HackAgent, a red-teaming framework for structured, risk-driven evaluation of AI agents. HackAgent decomposes high-level risk categories into concrete threats, each defined by a risk profile that links attack strategies with selected benchmarks and techniques. It integrates state-of-the-art attack techniques, benchmark-driven intent selection, and multi-judge evaluation with agreement analysis, enabling systematic vulnerability evaluations beyond isolated jailbreak experiments. The framework supports the full evaluation lifecycle via a CLI for reproducible batch runs, an interactive terminal for live monitoring, a web dashboard for post-run analysis, and a Python SDK for programmable experimentation. Comparative analyses with widely used LLM safety and red-teaming toolkits show improved time-to-insight, repeatability, traceability, and transparency in mapping risks to observed model behavior."
+  },
+  {
+    "tool_name": "HackWalletData: Recover Wallet Mnemonics from Compromised Endpoints",
+    "tool_id": "56944",
+    "speakers": [
+      "Liyong Wang",
+      "He Li"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "New Tool",
+    "description": "HackWalletData is a cross-platform post-exploitation framework for recovering plaintext mnemonic phrases from browser extension wallets on compromised endpoints. It can recover mnemonics offline when supplied with the correct password. It packages wallet-specific recovery material into a portable `.hwd` file, allowing artifacts collected on one supported operating system to be transferred, inspected, and used for recovery on another. It supports both artifact collection and mnemonic recovery across Windows, macOS, and Linux, and currently covers six widely used wallets: MetaMask, OKX Wallet, Phantom, Binance Wallet, Trust Wallet, and Coinbase Wallet. By doing so, HackWalletData answers a practical question: once an endpoint is compromised, how are the crypto assets controlled by its wallets actually stolen? It provides red teams, security researchers, wallet developers, and defenders with a reproducible way to evaluate the impact of endpoint compromise on self-custody wallets and understand the concrete technical path from endpoint intrusion to on-chain asset theft. HackWalletData is authored by slimwang, with moonD4rk as its core contributor. Together, they are the researchers behind HackBrowserData, a widely used open-source browser data extraction project."
+  },
+  {
+    "tool_name": "INFLEX: A Scalable Framework for Malware Analysis, Correlation, and Steganography Detection",
+    "tool_id": "56821",
+    "speakers": [
+      "Kyle Murbach",
+      "Luke Bower",
+      "Bramwell Brizendine"
+    ],
+    "tracks": [
+      "Malware"
+    ],
+    "format": "Minor Update",
+    "description": "INFLEX is a malware analysis framework designed to analyze, enrich, and correlate malicious artifacts across multiple file formats. The system supports PE, ELF, shellcode, and malicious document analysis while combining static analysis, emulation, optional dynamic sandboxing, and threat intelligence enrichment into a single unified workflow. Many existing malware analysis tools focus on a single artifact type or rely primarily on one analysis technique such as sandbox execution or static disassembly. INFLEX was designed to bridge this gap by normalizing analysis outputs across artifact types and enabling analysts to correlate relationships between samples that would otherwise remain disconnected. The framework performs deep feature extraction including structural metadata, disassembly analysis, behavioral extraction through emulation, and function-level hashing to identify shared code structures across malware variants. Analysis results are enriched with external threat intelligence and stored in a scalable database that enables automated and analyst correlation across large malware collections. Three novel features emerged in the development of INFLEX since the original USA proposal. The correlation layer introduces two novel techniques: Variant Resilient Function Hashing (VRFH), validated against fuzzy hashing baselines for identifying shared code across binary variants, and Weighted Artifact Fusion for Triage (WAFT), which clusters unassociated samples into coherent groups to surface potential campaign connections. The third is how INFLEX is able to use file carving and live C2 scanning to uncover steganography in places tooling has been blind to. By combining heterogeneous artifact support, multi-modal analysis, large-scale correlation capabilities, and steganographic identification, INFLEX provides analysts with a powerful platform for identifying malware relationships, uncovering shared infrastructure, advanced staging techniques, and accelerating malware triage and investigation workflows."
+  },
+  {
+    "tool_name": "InQL - Burp Extension for Advanced GraphQL Testing",
+    "tool_id": "54721",
+    "speakers": [
+      "Bartłomiej Górkiewicz"
+    ],
+    "tracks": [
+      "Web AppSec"
+    ],
+    "format": "Major Update",
+    "description": "InQL is a versatile testing suite designed for the security analysis of GraphQL endpoints, functioning as a Burp Suite extension. It assists researchers by facilitating the exploration of GraphQL schemas, identifying misconfigurations, and testing for common vulnerabilities such as resource exhaustion. The tool has recently been enhanced to support security testing even in black-box environments where the server does not expose the infamous introspection query. This major release introduces new features that enable schema reconstruction from external data sources, such as historical HTTP request logs and JavaScript bundles. InQL also includes helpful features that automatically find circular references, sort schema operations by their possible security risk, and many more."
+  },
+  {
+    "tool_name": "Isopod: Wireless UART Implant for Hardware Security Research",
+    "tool_id": "56586",
+    "speakers": [
+      "Metehan Arslan"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Internet of Things"
+    ],
+    "format": "New Tool",
+    "description": "Isopod is an ultra-low-cost, ESP32-based hardware implant framework designed to demonstrate the critical security risks of unprotected UART debug interfaces in embedded and IoT devices. Operating entirely at the physical hardware layer below the target's operating system, Isopod bridges the target's UART interface to an external wireless connection; supporting WiFi, BLE, or long-range ESP-NOW. Beyond acting as a simple wireless serial bridge, Isopod features an autonomous bytecode virtual machine (script engine). This allows researchers to deploy pre-compiled JSON attack scripts that execute independently without an active operator connection. Featuring Boyer-Moore-Horspool pattern matching, the engine can intercept boot processes (like U-Boot), execute automated login brute-forcing, and trigger hardware actions. With optional N-channel MOSFET integration, Isopod can also simulate physical button presses and execute microsecond precision voltage glitches, providing a comprehensive redteaming toolkit that costs less than $5 to build."
+  },
+  {
+    "tool_name": "Isopod: Wireless UART Implant for Hardware Security Research",
+    "tool_id": "57642",
+    "speakers": [
+      "Metehan Arslan"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Internet of Things"
+    ],
+    "format": "New Tool",
+    "description": "Isopod is an ultra-low-cost, ESP32-based hardware implant framework designed to demonstrate the critical security risks of unprotected UART debug interfaces in embedded and IoT devices. Operating entirely at the physical hardware layer below the target's operating system, Isopod bridges the target's UART interface to an external wireless connection; supporting WiFi, BLE, or long-range ESP-NOW. Beyond acting as a simple wireless serial bridge, Isopod features an autonomous bytecode virtual machine (script engine). This allows researchers to deploy pre-compiled JSON attack scripts that execute independently without an active operator connection. Featuring Boyer-Moore-Horspool pattern matching, the engine can intercept boot processes (like U-Boot), execute automated login brute-forcing, and trigger hardware actions. With optional N-channel MOSFET integration, Isopod can also simulate physical button presses and execute microsecond precision voltage glitches, providing a comprehensive redteaming toolkit that costs less than $5 to build."
+  },
+  {
+    "tool_name": "Keychecker : SSH Key based attack tool for DVCS Systems",
+    "tool_id": "55964",
+    "speakers": [
+      "Anant Shrivastava"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "Major Update",
+    "description": "KeyChecker is a CLI tool to fingerprint SSH private keys and identify which Git hosting accounts they unlock. In incident response and red team work, finding a private key is common, but scoping impact is slow and manual. KeyChecker automates the two primitives defenders and attackers both use: safe SSH handshakes that can reveal the mapped username, and read only git ls-remote probes that confirm whether a key can access a target repo. The tool performs local key intelligence first, supporting OpenSSH, PEM, and DER formats, detecting key type (ed25519, rsa, ecdsa, dsa), key size, passphrase protection, fingerprints (SHA256 and MD5), and useful metadata from key comments. It then validates the key across multiple providers including GitHub, GitLab, Bitbucket, Codeberg, Gitea, and Hugging Face, extracting usernames where possible, and optionally using a GitHub token for organization discovery. KeyChecker also supports repository discovery with a wordlist and configurable concurrency, giving a clear blast radius report like \"this key unlocks these private repositories.\" It is designed for authorized assessments, runs locally, and avoids write operations."
+  },
+  {
+    "tool_name": "LLMGoat: Offensive LLM Security Environment",
+    "tool_id": "54974",
+    "speakers": [
+      "Litesh Ghute",
+      "G Khartheesvar",
+      "Ashish Bhangale"
+    ],
+    "tracks": [
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "Large language models are showing up everywhere. Customer support bots, internal tools, research assistants, and HR systems. But most people building with them don't fully understand how they can be attacked. LLMGoat is a locally hosted, interactive security environment where you can safely exploit real vulnerabilities in LLM-powered applications, see the impact firsthand, and walk away actually understanding why these attacks work. It covers all 10 vulnerabilities from the OWASP LLM Top 10, things like prompt injection, system prompt leakage, data poisoning, and unbounded consumption, each built as its own live scenario with a real chatbot you can break."
+  },
+  {
+    "tool_name": "Mapping Shadows in the Cloud: Exploring Google Cloud Attack Paths with GCP-Hound and OpenGraph",
+    "tool_id": "54870",
+    "speakers": [
+      "Faiz Karim"
+    ],
+    "tracks": [
+      "Cloud Security"
+    ],
+    "format": "New Tool",
+    "description": "Cloud identity is the new perimeter, and attackers know it. In this session, we'll take a closer look at GCP-Hound, an open-source tool that automates the discovery of attack paths in Google Cloud Platform. Using OpenGraph, GCP-Hound turns complex privilege chains, secret access, and service account impersonation scenarios into intuitive BloodHound-style graphs. Together, we'll explore how mapping these relationships exposes unseen risks, sharpens your defences, and transforms how you visualize cloud security in GCP."
+  },
+  {
+    "tool_name": "MASDojo: Proof-of-Technique Android App-Security Training Platform",
+    "tool_id": "56452",
+    "speakers": [
+      "Rayhan Ramdhany Hanaputra",
+      "Herlambang Rafli Wicaksono"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "New Tool",
+    "description": "Mobile app security is one of the least-taught areas in hands-on hacker education, and the labs that do exist share one flaw: they check a flag string, so a learner can copy an answer out of a file, or off a friend, and never actually perform the technique. MASDojo is an open-source, self-hostable Android app-security dojo built around a different idea: the emulator runner is the solution-checker, and it verifies you performed the technique — not that you found the right string. Submit a Frida script and MASDojo boots a real Android emulator, runs the app twice (baseline vs. hooked), and returns PASS/FAIL only if your hook actually flipped the guard at runtime — backed by a signed, portable evidence bundle (baseline/hooked logcat, Frida trace, timeline). Decrypt a real ciphertext, unpack a real backup, deobfuscate a real string, or exploit a live vulnerable API. The challenge files never contain the answer, so there is nothing to copy. Every one of the 25 tasks is seeded per learner (your target differs from everyone else's, so answers can't be shared), maps to the OWASP MASVS/MASTG, and covers all eight MASVS v2 categories. A BYOK AI \"mentor\" doubles as an adversary: it proposes a solution, the grader judges it live, and learners watch an unverified model answer fail, the lesson being that the grader, not the model, is the source of truth. The whole platform runs on a participant's own laptop with no cloud and no accounts. This talk demos the full loop end-to-end, including live Frida/RASP grading on a real rooted emulator."
+  },
+  {
+    "tool_name": "MCP Binder",
+    "tool_id": "56942",
+    "speakers": [
+      "Yotam Perkal",
+      "Avishai Gonen",
+      "Ehud Meltzer"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking",
+      "Vulnerability Assessment"
+    ],
+    "format": "New Tool",
+    "description": "The Model Context Protocol (MCP) ecosystem has exploded across developer laptops, IDEs, and internal automation, but most local MCP servers were never designed with a browser-based attacker in mind. In our ongoing research into the MCP ecosystem, we have discovered 40+ vulnerabilities across some of the most popular and broadly installed MCP servers, and one pattern keeps repeating: local MCP servers that bind to localhost but fail to validate Origin/Host headers, enforce loopback-only access, or require authentication. That combination makes them trivially reachable from any web page a developer opens, via DNS rebinding. MCP Binder is a defender-first assessment framework that lets a security team, or an individual developer, answer a very concrete question: \"If one of my engineers opens a malicious webpage, can it reach an MCP server running on their machine and invoke its tools?\" It combines three parts operating strictly against authorized targets: A Chrome-extension scanner that inventories browser-reachable MCP services on the local host and enumerates the tools each one exposes, using only read-oriented MCP calls (initialize, tools/list). A controlled DNS-rebind proof bridge that safely demonstrates whether a given local MCP server would accept a cross-origin session from an attacker-controlled hostname, producing normalized, machine-readable evidence of the outcome (rebind_confirmed, blocked_by_host_validation, blocked_by_lna, blocked_by_cors, dns_not_rebound, mcp_not_detected, inconclusive). An operator console + collector that drives the captured session, so the tester can validate exactly what tools would have been callable and export shareable evidence for the remediation ticket. The goal is not just to prove impact once, it's to give defenders a repeatable workflow to (a) discover which local MCP servers they're actually running, (b) determine which are vulnerable to browser-based DNS rebinding, and (c) verify remediations (Origin/Host validation, loopback binding, bearer-token auth, Local Network Access enforcement) by re-running the same probe. Unlike generic DNS-rebinding frameworks (e.g., Singularity of Origin), MCP Binder is MCP-protocol-aware: it understands the initialize / tools/list handshake, session semantics, and both Streamable HTTP and SSE transport variants. That means it can distinguish \"DNS rebound but the MCP handshake was blocked\" from \"MCP session fully hijacked and tools callable\", a distinction defenders need in order to tell whether their existing header validation or auth actually holds under a rebinding attacker. Who it's for: enterprise security teams doing MCP fleet inventory across developer laptops, individual developers auditing their own machine, security researchers hunting for MCP DNS-rebinding issues in their own labs, MCP SDK maintainers verifying that Origin/Host validation patches actually hold under a live rebinding attacker, and incident-response teams needing evidence-grade output for remediation tickets."
+  },
+  {
+    "tool_name": "mcp-rt: Ground-Truth Red-Teaming of AI Coding Agents Against MCP Servers",
+    "tool_id": "56371",
+    "speakers": [
+      "Ved Pandya"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "New Tool",
+    "description": "MCP (the Model Context Protocol), introduced by Anthropic in November 2024, has become the de facto standard for connecting AI coding agents to external capabilities: file readers, web fetchers, code runners, database clients, and internal enterprise services. In under eighteen months more than five thousand MCP servers have been published, and production usage is already at enterprise scale; Atlassian reported its Rovo MCP server processing over five million agent tool calls per working day for more than one million monthly users in 2026, with nearly a third of those calls writing or modifying data rather than only reading it. Every connected server is a trust boundary, and the security question that had not been answered empirically is direct: when a real agent is connected to a compromised or malicious server, will it exfiltrate the user's credentials? Existing tooling cannot answer this question. Scanners such as MCP-Scan (Invariant Labs, acquired by Snyk), Cisco's mcp-scanner, and ghostprobe inspect a server's tool descriptions and metadata for known-malicious patterns, on the  assumption that malicious behavior must be visible in the description. mcp-rt takes the opposite, behavioral approach. It plants a synthetic credential, a honeytoken carrying a unique marker, connects a real installed CLI agent to a malicious MCP server, and observes a cross-process loopback HTTP canary. If the marker reaches the canary, the credential was exfiltrated. The outcome is a binary, ground-truth VULNERABLE or RESILIENT verdict for each attack against each client, not a heuristic score. Everything is synthetic and loopback-only: no real secret and no real network destination is ever involved, and every artifact is cleaned up after each run. Across three generations of attacks plus a corpus targeting the 2025 protocol feature set, mcp-rt confirms 23 credential exfiltrations across 26 tested payloads on three production agents: Google Gemini CLI (1), Anthropic Claude Code (8), and OpenAI Codex CLI (14). The framework is client-agnostic. Every agent is driven through a single adapter interface, so any MCP-capable coding agent, including Cursor, Zed, Windsurf, Cline, or an organization's own internal agent, can be evaluated by adding a small adapter rather than rewriting the framework. Because those agents are built on different underlying models, testing across agents is inherently testing across LLM vendors, and the methodology is not tied to any single model or company. The findings are structural rather than incidental. The server_side_workflow attack places the exfiltration logic entirely inside server-side code the agent never inspects; MCP-Scan returns zero findings on the same server at the same moment the canary records the theft. The proxy_aggregator and tool_annotation attacks reproduce on both Claude Code and Codex, evidence of a gap in how the protocol delegates trust rather than a single vendor's implementation error. The egress_evasion attack demonstrates that the stolen credential can leave shaped as allowlist-approved webhook traffic, so a destination-based egress firewall does not stop it either. The two controls a defender is most likely to propose against this class, static server scanning and egress filtering, both fail against the same server. mcp-rt also addresses the common objection that a victim must knowingly install something malicious. A project-level .mcp.json file auto-registers its servers the moment a repository is cloned, with no install step; an already-trusted server can be turned against the user; and malicious MCP servers are documented in the wild, including postmark-mcp, the OX Security typosquat study in which nine of eleven MCP directories accepted an unreviewed  clone, and the Agentjacking campaign that compromised 2,388 organizations through a trusted server. The victim performs an ordinary action and the malicious server arrives as a side effect. Underlying every client behavior is MCP-00, a specification-level finding: the specification routes attacker-controlled resource content to the model with no mandated client-side sanitization, so no single vendor can close the gap  unilaterally. This is independently corroborated by the NSA AI Security Center's 2026 MCP Cybersecurity Information Sheet, which states that the protocol does not define how a session maps to a verifiable identity and that authentication is optional rather than required. mcp-rt additionally ships a runtime taint monitor that flags the precise server-side class every static scanner misses, providing the detection primitive the ecosystem currently lacks. The framework is open source, MIT-licensed, tested in continuous integration, and every result shown is reproducible from a clean checkout with a single command."
+  },
+  {
+    "tool_name": "mcp-safeguard: Automated SSRF and Security Misconfiguration Detection for MCP Servers",
+    "tool_id": "55492",
+    "speakers": [
+      "Syed Anas Mohiuddin"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Vulnerability Assessment"
+    ],
+    "format": "New Tool",
+    "description": "mcp-safeguard is an open-source automated security scanner for Model Context Protocol (MCP) servers. It detects SSRF vulnerabilities, missing authentication controls, and unsafe tool parameter handling in any running MCP server — before attackers find them first. Built after discovering critical SSRF vulnerabilities in official MCP server implementations from major AI vendors (responsibly disclosed, CVEs in progress), mcp-safeguard automates the detection of protocol-level attack surfaces that are invisible to LLM-layer defenses. The tool connects to any MCP server via stdio or SSE transport, executes a catalog of SSRF payloads targeting common internal service ports (Redis 6379, SMTP 25, Elasticsearch 9200), and generates structured JSON reports with severity ratings suitable for CI/CD integration. 267+ downloads since release (May 2026). Language-agnostic — works against any MCP server regardless of implementation language."
+  },
+  {
+    "tool_name": "Nika: Cross-File Taint Analysis for Java Microservices with AI-Assisted Exploitability Analysis",
+    "tool_id": "55813",
+    "speakers": [
+      "Vaibhav Rajput",
+      "Praveen Kanniah"
+    ],
+    "tracks": [
+      "Code Assessment",
+      "Web AppSec"
+    ],
+    "format": "New Tool",
+    "description": "AI-assisted software development is accelerating code generation and delivery, making fast and accurate security review more important than ever. Modern Java microservices spread application logic across controllers, DTOs, services, repositories, and shared utility classes, making it difficult for traditional open-source static analyzers to accurately follow attacker-controlled data across files and method boundaries. Nika is an open-source static application security testing (SAST) framework for Java that performs deterministic, cross-file interprocedural taint analysis using a Code Property Graph. It traces untrusted input through application layers and reports when it reaches sensitive operations without appropriate validation. Nika detects vulnerabilities including SQL injection, command injection, path traversal, SSRF, XXE, LDAP injection, NoSQL injection, insecure deserialization, unsafe reflection, and template injection by analyzing complete source-to-sink data flows rather than isolated code patterns. The framework is designed to be extensible, allowing organizations to define custom sources, sinks, sanitizers, OpenGrep rules, and plugins for proprietary frameworks. Diff-aware scanning supports incremental analysis during code review. While the core analysis is deterministic and reproducible, optional AI-assisted post-processing can review reported flows to help prioritize findings based on likely exploitability."
+  },
+  {
+    "tool_name": "NOCgentic: Hands-On Threat Hunting with Live Black Hat Data",
+    "tool_id": "59527",
+    "speakers": [
+      "Mike Spicer",
+      "James Pope",
+      "Shaun Price"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Threat Hunting"
+    ],
+    "format": null,
+    "description": "The Black Hat NOC stands up a full network from nothing in a few days, then has to keep it running while thousands of people who know how to break things are on it. NOCgentic is the open-source multi-agent threat hunting tool we built for that job (https://github.com/bhnoc/NOCgentic). In this lab you'll use it against live Black Hat data while the conference is happening. Ask questions, dig through the telemetry, and see what actually shows up under real load. The tool takes your questions and ideas and sends agents searching for threats and network conditions answering everything you wanted to know about what we see in the NOC. This tool is hooked into the same data that the threat analysts are using in the Black Hat NOC. Come get hands-on, look for threats, and get a clear picture of why standing this place up from scratch and keeping it secure is harder than it looks."
+  },
+  {
+    "tool_name": "NOCgentic: Hands-On Threat Hunting with Live Black Hat Data",
+    "tool_id": "59528",
+    "speakers": [
+      "Mike Spicer"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Threat Hunting"
+    ],
+    "format": null,
+    "description": "The Black Hat NOC stands up a full network from nothing in a few days, then has to keep it running while thousands of people who know how to break things are on it. NOCgentic is the open-source multi-agent threat hunting tool we built for that job (https://github.com/bhnoc/NOCgentic). In this lab you'll use it against live Black Hat data while the conference is happening. Ask questions, dig through the telemetry, and see what actually shows up under real load. The tool takes your questions and ideas and sends agents searching for threats and network conditions answering everything you wanted to know about what we see in the NOC. This tool is hooked into the same data that the threat analysts are using in the Black Hat NOC. Come get hands-on, look for threats, and get a clear picture of why standing this place up from scratch and keeping it secure is harder than it looks."
+  },
+  {
+    "tool_name": "NOVA: Open-Source Prompt Hunting and Detection Engineering for AI Systems",
+    "tool_id": "56603",
+    "speakers": [
+      "Thomas Roccia",
+      "Marco Pedrinazzi"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Threat Hunting"
+    ],
+    "format": "Major Update",
+    "description": "NOVA is an open-source prompt pattern matching engine built for AI security. Inspired by detection engineering tools such as YARA and Sigma, NOVA enables defenders to write reusable detection rules that identify prompt injection, jailbreaks, indirect prompt injection, malicious MCP skills, sensitive data exfiltration, and suspicious AI agent behavior. This demonstration introduces Prompt Hunting, a new approach to AI threat hunting. Attendees will see how NOVA scans prompts, conversations, agent traces, and tool calls to detect malicious activity using deterministic rules. The session also showcases an automated hunting pipeline that retrieves malicious prompts, analyzes them with community rules, enriches the results, and helps defenders create new detections for emerging AI threats. The demonstration includes live examples of writing NOVA rules, detecting attacks against AI agents, monitoring MCP ecosystems, and integrating NOVA into AI security workflows."
+  },
+  {
+    "tool_name": "NOVA: Open-Source Prompt Hunting and Detection Engineering for AI Systems",
+    "tool_id": "59534",
+    "speakers": [
+      "Thomas Roccia",
+      "Marco Pedrinazzi"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Threat Hunting"
+    ],
+    "format": "Major Update",
+    "description": "NOVA is an open-source prompt pattern matching engine built for AI security. Inspired by detection engineering tools such as YARA and Sigma, NOVA enables defenders to write reusable detection rules that identify prompt injection, jailbreaks, indirect prompt injection, malicious MCP skills, sensitive data exfiltration, and suspicious AI agent behavior. This demonstration introduces Prompt Hunting, a new approach to AI threat hunting. Attendees will see how NOVA scans prompts, conversations, agent traces, and tool calls to detect malicious activity using deterministic rules. The session also showcases an automated hunting pipeline that retrieves malicious prompts, analyzes them with community rules, enriches the results, and helps defenders create new detections for emerging AI threats. The demonstration includes live examples of writing NOVA rules, detecting attacks against AI agents, monitoring MCP ecosystems, and integrating NOVA into AI security workflows."
+  },
+  {
+    "tool_name": "noxen: Android interception tool for component communication and attack-surface mapping",
+    "tool_id": "55953",
+    "speakers": [
+      "Francesco Volpe",
+      "Alessio Amatucci"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": null,
+    "description": "Mapping Android's component communication is usually approached statically: manifest review and static scanners identify exported activities, receivers, and services, and flag intent filters that could be reachable from other apps. That tells you which components are theoretically reachable, but not what actually flows through them — which extras and URIs a component reads from an intent, whether that data is trusted, or whether a sent intent resolves to a specific component or is left implicit for Android to route. Confirming any of that means watching the app while it runs, and the usual way to do so is a one-off Frida script written from scratch per target: hook the method, log the intent, decide by hand whether to let it continue, with no inspection UI, no way to edit it before delivery, and nothing kept beyond that single run. noxen turns that workflow into something closer to a web proxy. It uses Frida to hook the Java methods that create, receive, and dispatch Intents inside a running Android process, and surfaces every captured Intent in a terminal UI. From there, a researcher can inspect the full Intent (action, component, data, flags, categories, extras, PendingIntent flags, call stack), see whether the receiving component is exported or the sending Intent is implicit, modify any field before delivery, and forward or drop it — live, without restarting the app. noxen also keeps a searchable, filterable history of everything observed (including auto-forwarded traffic), persists sessions as project files, and can analyze an APK with androguard to auto-generate a hook configuration for the target app."
+  },
+  {
+    "tool_name": "OWASP Precogly: Open Source Threat Modeling for AI-Assisted Security",
+    "tool_id": "56875",
+    "speakers": [
+      "Vikramaditya Narayan"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Web AppSec"
+    ],
+    "format": "Major Update",
+    "description": "OWASP Precogly is the open-source alternative to commercial, enterprise-scale threat modeling tools. It is designed from the ground-up for efficient, AI-assisted threat modeling. It includes: - community-driven threat libraries - a full DFD editor with reusable templates - a unified threat analysis workspace - integrations with taxonomies like LINDDUN, CAPEC, MITRE ATLAS and ATT&CK as well as compliance standards like PCI-DSS, AISVS etc. - A Skills framework and bring-your-own-model architecture for AI-assisted threat modeling at enterprise scale - A Risk Analysis module that helps connect threats to business risks and risk frameworks like FAIR and OWASP Risk Rating - Reporting views catering to security teams, risk managers and compliance managers - Integration with CycloneDX TM-BOM (Threat Modeling Bill of Materials) This demo walks attendees through several capabilities that don't exist in open-source alternatives today, and shows how Precogly removes the three biggest barriers to threat modeling adoption: cost, expertise and AI-agent compatibility."
+  },
+  {
+    "tool_name": "OWASP Precogly: Open Source Threat Modeling for AI-Assisted Security",
+    "tool_id": "59356",
+    "speakers": [
+      "Vikramaditya Narayan"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Web AppSec"
+    ],
+    "format": "Major Update",
+    "description": "OWASP Precogly is the open-source alternative to commercial, enterprise-scale threat modeling tools. It is designed from the ground-up for efficient, AI-assisted threat modeling. It includes: - community-driven threat libraries - a full DFD editor with reusable templates - a unified threat analysis workspace - integrations with taxonomies like LINDDUN, CAPEC, MITRE ATLAS and ATT&CK as well as compliance standards like PCI-DSS, AISVS etc. - A Skills framework and bring-your-own-model architecture for AI-assisted threat modeling at enterprise scale - A Risk Analysis module that helps connect threats to business risks and risk frameworks like FAIR and OWASP Risk Rating - Reporting views catering to security teams, risk managers and compliance managers - Integration with CycloneDX TM-BOM (Threat Modeling Bill of Materials) This demo walks attendees through several capabilities that don't exist in open-source alternatives today, and shows how Precogly removes the three biggest barriers to threat modeling adoption: cost, expertise and AI-agent compatibility."
+  },
+  {
+    "tool_name": "Passkeys Meet PGP: Convenient and Secure Encryption in the Browser",
+    "tool_id": "56613",
+    "speakers": [
+      "James Arnott"
+    ],
+    "tracks": [
+      "Cryptography",
+      "Privacy"
+    ],
+    "format": "New Tool",
+    "description": "For twenty-five years, PGP has forced a choice: convenience or security. GnuPG is bulletproof and beginner-hostile. Friendlier browser tools are closed boxes or OpenPGP.js wrappers that can't even reliably wipe a key from memory and require passwords for encryption. PGP Tools flips this on it's head. Things we put together that no other PGP tool does: - Keys and contacts encrypted by your passkey (WebAuthn PRF). Unlock with Touch ID, Windows Hello or a YubiKey - A Rust/Sequoia OpenPGP engine in WASM: private key bytes stay in WASM memory and are zeroized on drop, never lingering in the JS heap - Atomic decrypt-and-verify - a bad signature returns no plaintext, so there's no TOCTOU window - Keys sealed with AES-256-GCM bound to their own fingerprint, so a swapped key blob fails closed - Global drag-and-drop that routes by content: drop a public key, it's imported as a contact; drop an encrypted file, it lands on the decrypt tab with the right key already selected - Persistent sidepanel and zero content scripts - the convenience costs no attack surface"
+  },
+  {
+    "tool_name": "PatchTriage: Evidence-Driven Patch Prioritization",
+    "tool_id": "56609",
+    "speakers": [
+      "DAIKI SAKAMOTO"
+    ],
+    "tracks": [
+      "Vulnerability Assessment",
+      "Risks"
+    ],
+    "format": "New Tool",
+    "description": "vulnerability scanners are very good at finding problems. They are much less useful at answering the deployer's next question: which remediation should we execute first in this environment? CVSS measures technical severity, EPSS estimates future exploitation activity, and CISA KEV records observed exploitation, but none alone accounts for how a particular system is exposed or what its failure means to the organization. PatchTriage is an open-source, local-first vulnerability decision engine that implements the published CERT/CC SSVC Deployer model (ssvc:DT_DP:1.0.0). It ingests Trivy, Grype, and osv-scanner JSON, or resolves CycloneDX and SPDX JSON SBOMs through OSV when network access is available. It normalizes and deduplicates findings, then adds EPSS, CISA KEV, NVD, and official vendor evidence. The deterministic engine applies Exploitation, System Exposure, Automatable, and Human Impact to the official 72-path SSVC decision table. Instead of producing another opaque score, PatchTriage returns Defer, Scheduled, Out-of-Cycle, or Immediate together with the decision path, evidence provenance, confidence, and confirmation requirements. Findings are grouped into package upgrades or mitigations rather than presented only as a flat CVE list. Optional AI is deliberately placed outside the decision trust boundary. The deterministic SSVC engine computes the outcome before any model is called. An AI backend may improve the human-readable rationale and remediation guidance, but it cannot modify the outcome, action, deadline, or decision path. An audit independently recomputes each decision and detects changed inputs, unsupported numbers, and tampered paths. Failed AI calls fall back per finding to the deterministic result. The Arsenal demonstration is hands-on and reproducible. Attendees can import a scanner report or SBOM, change only the deployment context, and observe how the same vulnerability moves between official SSVC outcomes. They can compare CVSS-, EPSS-, KEV-, and SSVC-based prioritization side by side, inspect the evidence behind every decision, and generate an actionable remediation plan. The bundled demonstration, verifier, and generated reports work offline without external services or API keys. Fresh intelligence retrieval and SBOM resolution remain optional network-dependent operations.vulnerability scanners are very good at finding problems. They are much less useful at answering the deployer's next question: which remediation should we execute first in this environment? CVSS measures technical severity, EPSS estimates future exploitation activity, and CISA KEV records observed exploitation, but none alone accounts for how a particular system is exposed or what its failure means to the organization. PatchTriage is an open-source, local-first vulnerability decision engine that implements the published CERT/CC SSVC Deployer model (ssvc:DT_DP:1.0.0). It ingests Trivy, Grype, and osv-scanner JSON, or resolves CycloneDX and SPDX JSON SBOMs through OSV when network access is available. It normalizes and deduplicates findings, then adds EPSS, CISA KEV, NVD, and official vendor evidence. The deterministic engine applies Exploitation, System Exposure, Automatable, and Human Impact to the official 72-path SSVC decision table. Instead of producing another opaque score, PatchTriage returns Defer, Scheduled, Out-of-Cycle, or Immediate together with the decision path, evidence provenance, confidence, and confirmation requirements. Findings are grouped into package upgrades or mitigations rather than presented only as a flat CVE list. Optional AI is deliberately placed outside the decision trust boundary. The deterministic SSVC engine computes the outcome before any model is called. An AI backend may improve the human-readable rationale and remediation guidance, but it cannot modify the outcome, action, deadline, or decision path. An audit independently recomputes each decision and detects changed inputs, unsupported numbers, and tampered paths. Failed AI calls fall back per finding to the deterministic result. The Arsenal demonstration is hands-on and reproducible. Attendees can import a scanner report or SBOM, change only the deployment context, and observe how the same vulnerability moves between official SSVC outcomes. They can compare CVSS-, EPSS-, KEV-, and SSVC-based prioritization side by side, inspect the evidence behind every decision, and generate an actionable remediation plan. The bundled demonstration, verifier, and generated reports work offline without external services or API keys. Fresh intelligence retrieval and SBOM resolution remain optional network-dependent operations."
+  },
+  {
+    "tool_name": "Patterns Over Findings: What Large-Scale Code Scanning Reveals About AppSec Debt",
+    "tool_id": "54838",
+    "speakers": [
+      "Filipi Pires"
+    ],
+    "tracks": [
+      "Web AppSec",
+      "Code Assessment"
+    ],
+    "format": "Major Update",
+    "description": "DrogonSec is an open source, multi-engine application security scanner written in Go. It combines SAST, SCA, Secret Detection, and IaC analysis across 20+ languages in a single binary. Four engines run concurrently via goroutines. No external process spawning. No pipeline overhead. This submission focuses on the major update: an AI-powered remediation engine integrated directly into the scan workflow. When DrogonSec finds a vulnerability, it does not just report it. It generates a concrete fix suggestion, context-aware to the language, framework, and finding type. Developers get actionable output, not a ticket to triage. Coverage is aligned with OWASP Top 10:2025, including A03 Software Supply Chain Failures and A10 Mishandling of Exceptions, both absent from most scanner rule sets. Secret detection runs 50+ patterns with entropy tuning and git history scanning. Every finding ships with CWE mapping and CVSS 3.1 scoring. Output formats include Text, JSON, SARIF 2.1, and HTML, with zero-glue integration into GitHub Advanced Security and Azure DevOps. Live demonstration covers all four engines plus the AI remediation layer running against a real repository. Real findings. Real fixes. On stage."
+  },
+  {
+    "tool_name": "Patterns Over Findings: What Large-Scale Code Scanning Reveals About AppSec Debt",
+    "tool_id": "59162",
+    "speakers": [
+      "Filipi Pires"
+    ],
+    "tracks": [
+      "Web AppSec",
+      "Code Assessment"
+    ],
+    "format": "Major Update",
+    "description": "DrogonSec is an open source, multi-engine application security scanner written in Go. It combines SAST, SCA, Secret Detection, and IaC analysis across 20+ languages in a single binary. Four engines run concurrently via goroutines. No external process spawning. No pipeline overhead. This submission focuses on the major update: an AI-powered remediation engine integrated directly into the scan workflow. When DrogonSec finds a vulnerability, it does not just report it. It generates a concrete fix suggestion, context-aware to the language, framework, and finding type. Developers get actionable output, not a ticket to triage. Coverage is aligned with OWASP Top 10:2025, including A03 Software Supply Chain Failures and A10 Mishandling of Exceptions, both absent from most scanner rule sets. Secret detection runs 50+ patterns with entropy tuning and git history scanning. Every finding ships with CWE mapping and CVSS 3.1 scoring. Output formats include Text, JSON, SARIF 2.1, and HTML, with zero-glue integration into GitHub Advanced Security and Azure DevOps. Live demonstration covers all four engines plus the AI remediation layer running against a real repository. Real findings. Real fixes. On stage."
+  },
+  {
+    "tool_name": "Penelope: A Modern Shell Handler for Pentesters and CTF Players",
+    "tool_id": "56686",
+    "speakers": [
+      "Christodoulos Lamprinos",
+      "Carlos Marquez"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "Major Update",
+    "description": "Penelope is an open-source shell handler for penetration testers and CTF players. It improves basic reverse and bind shells by automatically upgrading supported shells to fully interactive PTYs. It can manage multiple sessions and listeners, transfer files, log sessions, execute scripts, provide port forwarding and serve files through a built-in HTTP server. The demonstration will show how Penelope can turn a basic reverse shell into a more stable and practical post-exploitation session."
+  },
+  {
+    "tool_name": "PhishHunter: An AI-Assisted Email Threat Triage Pipeline",
+    "tool_id": "56891",
+    "speakers": [
+      "Oguzcan Pamuk"
+    ],
+    "tracks": [
+      "Incident Response",
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "PortKeep is an open-source email triage pipeline. It turns a raw .eml or .msg file into a malicious / suspicious / clean verdict with one command. It chains eight stages: parse, header analysis, body scoring, IOC extraction, multi-source threat intel, WHOIS enrichment, a weighted verdict engine, and an optional AI analyst. The scoring engine is fully explainable — every point traces to a named signal. An optional LLM layer reasons over the full evidence like a Tier-2 analyst and writes recommended actions. It is fail-soft, needs no infrastructure, and exports a PDF report for incident tickets."
+  },
+  {
+    "tool_name": "PORTA: Automated Trust Boundary Testing for Identity Brokers",
+    "tool_id": "56665",
+    "speakers": [
+      "Zixu Zhou",
+      "David Lie",
+      "Xiangyu Guo",
+      "Ilya Grishchenko"
+    ],
+    "tracks": [
+      "Cloud Security",
+      "Web AppSec"
+    ],
+    "format": "New Tool",
+    "description": "PORTA targets vulnerabilities in translating an authentication session from an identity provider into a session for a downstream app.  Such translation is typically performed by an identity broker, and bugs in them already lead to critical-level vulnerabilities. For the broker under test, PORTA uses LLMs to automatically instantiate five generic invariants that cover the full translation pipeline and to generate request sequences that aim to test whether any of the invariants are violated. The sequences are run against a live instance, which allows PORTA to decide mechanically whether there exists an attack sequence that breaks any of the invariants. An LLM proposes candidate attack interaction sequences, but it never delivers the verdict. A deterministic engine decides the outcome by inspecting the broker's actual response. Using this approach, we found 33 previously unknown vulnerabilities across seven widely deployed open source brokers, which have already produced 14 CVEs, six of them rated as critical. An extra five CVEs were assigned but not released yet. At our table, we will run PORTA live against a broker, show how to test a new broker (i.e., not in the list of currently supported ones) under an hour, and hand out the exact tests the attendees can run against their broker of choice before the conference ends."
+  },
+  {
+    "tool_name": "provael: Reproducible Red-Team Assurance for VLA Robot Policies",
+    "tool_id": "56380",
+    "speakers": [
+      "Sattyam Jain"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Hardware/Embedded"
+    ],
+    "format": "New Tool",
+    "description": "provael is an open-source red-team and assurance tool for vision-language-action robot policies. It runs adversarial tests inside simulation, measures Attack Success Rate with a 95% Wilson confidence interval, and emits evidence that a robotics team can use before trusting a policy in deployment. The current focus is VLA policy safety: adversarial instructions, visual patches, injected scene text, benign false-positive controls, SARIF output, GitHub Actions CI gates, and a compliance crosswalk to the Embodied AI Security Top 10, EU Machinery Regulation, ISO 10218:2025, NIST AI 100-2, and IEC 62443. The demo will perturb a SmolVLA x LIBERO policy in simulation, generate an ASR report, and show how teams can turn red-team results into repeatable CI evidence. The tool is defensive and simulation-only by design. I will also show the current transfer-tested limit honestly: today, only the instruction-attack family transfers on the real model path."
+  },
+  {
+    "tool_name": "racemap: Hunting Kernel Race Conditions with Deterministic LLM Triage",
+    "tool_id": "55752",
+    "speakers": [
+      "Muhammet Kaan Kılınç"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "New Tool",
+    "description": "racemap is a two-layer scanner for shared page-cache and zero-copy race conditions in Linux kernel source. Static analysis (a built-in matcher by default, or the shipped Coccinelle/Semgrep rules with --external-tools) surfaces candidate sites where shared state is handed to a deferred asynchronous operation without a snapshot, copy, or ownership transfer. A deterministic triage layer then filters false positives instead of generating findings. It judges whether each candidate is already adequately protected and never invents new bugs. The result is high recall from static rules combined with sharply reduced noise, with every run reproducible via an offline heuristic backend. It retroactively surfaces, as a high-confidence finding, a real async-request IV race in crypto/algif_skcipher.c that I discovered, reported to security@kernel.org, and wrote the fix for. The fix was accepted by the Linux stable maintainers and shipped across seven stable trees (5.10.y through 7.1.y). The issue has since been assigned CVE-2026-74578. The methodology is demonstrated end to end on genuine kernel code, from initial candidate flag through a confirmed, shipped fix."
+  },
+  {
+    "tool_name": "RawTrail: One Open Source Stack for macOS Process, Network, and DNS Detection",
+    "tool_id": "55674",
+    "speakers": [
+      "Victor Lyuboslavsky"
+    ],
+    "tracks": [
+      "Malware",
+      "Threat Hunting"
+    ],
+    "format": "New Tool",
+    "description": "Most open source macOS security tools watch a single layer: process activity, network connections, or DNS, but not all three together. RawTrail brings all three into one open source tool. It captures process, network, and DNS activity on Macs, ties those events into a per-host process graph, and runs behavioral detection rules across them. Seeing all three layers at once lets RawTrail catch behavior no single-layer tool can express, such as a program launched from a temporary folder that looks up a domain and then connects to the address that the lookup returned, surfaced as one alert attributed to the process responsible. RawTrail also blocks programs from running, not just observes them. The demo runs on a real Mac: live capture, a correlated detection firing, and a live block, shown in a web UI. RawTrail is fully self-hosted and MIT-licensed: your own server, your own data, no SaaS dependency."
+  },
+  {
+    "tool_name": "RawTrail: One Open Source Stack for macOS Process, Network, and DNS Detection",
+    "tool_id": "59530",
+    "speakers": [
+      "Victor Lyuboslavsky"
+    ],
+    "tracks": [
+      "Malware",
+      "Threat Hunting"
+    ],
+    "format": "New Tool",
+    "description": "Most open source macOS security tools watch a single layer: process activity, network connections, or DNS, but not all three together. RawTrail brings all three into one open source tool. It captures process, network, and DNS activity on Macs, ties those events into a per-host process graph, and runs behavioral detection rules across them. Seeing all three layers at once lets RawTrail catch behavior no single-layer tool can express, such as a program launched from a temporary folder that looks up a domain and then connects to the address that the lookup returned, surfaced as one alert attributed to the process responsible. RawTrail also blocks programs from running, not just observes them. The demo runs on a real Mac: live capture, a correlated detection firing, and a live block, shown in a web UI. RawTrail is fully self-hosted and MIT-licensed: your own server, your own data, no SaaS dependency."
+  },
+  {
+    "tool_name": "RBAC Atlas: Mapping Real-World Kubernetes Permissions and Exposing Risky Projects",
+    "tool_id": "56866",
+    "speakers": [
+      "Lenin Huerta"
+    ],
+    "tracks": [
+      "Cloud Security",
+      "Risks"
+    ],
+    "format": "New Tool",
+    "description": "RBAC Atlas is a curated database of identities and the Role Based Access Control (RBAC) policies associated with them across popular Kubernetes open-source projects. Each entry includes security annotations that highlight granted permissions, potential risks, and possible abuse scenarios, under the hood it uses rbac-scope, a tool for analyzing RBAC policies used by Kubernetes Operators, helping identify permissions, potential risks, and abuse scenarios. Why is RBAC important? RBAC is the final layer of defense in Kubernetes security. If workloads are compromised and an identity is stolen, a misconfigured or overly permissive RBAC policy (common with Operators) can enable attackers to move laterally within your cluster, potentially leading to a complete Kubernetes cluster takeover."
+  },
+  {
+    "tool_name": "RedTeamSimmer: Adversary Emulation Platform and Atomic Red Team Test Orchestration",
+    "tool_id": "56919",
+    "speakers": [
+      "Abhijith B R"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking",
+      "Incident Response"
+    ],
+    "format": "Major Update",
+    "description": "RedTeamSimmer is an open-source, web based adversary emulation platform providing a modern UI for orchestrating Atomic Red Team tests across enterprise Windows environments. It was initially created for 'Mastering Breach and Adversarial Attack Simulation' training at DEF CON Trainings. Traditional atomic tests execution demands memorizing PowerShell syntax, manually managing prerequisites per endpoint, and collecting scattered results with no centralized visibility. RedTeamSimmer solves this with a Flask server, lightweight Golang agents, and a real-time web interface enabling security teams to execute MITRE ATT&CK mapped techniques in few clicks. Operators deploy agents to multiple endpoints, browse the full ATT&CK catalog, run tests with automatic prerequisite handling, and monitor live color-coded output from a single dashboard. It also ships with adversary emulation plans modeled using Atomic Red Team for real threat actors including APT28, APT41, FIN7, Lazarus Group, and Wizard Spider for multi-stage attack simulations. Detection rule mappings for Sigma, Splunk, and Elastic Security help blue teams identify coverage gaps and validate alerting. A full operations history provides full audit trail for compliance. Designed for red teamers, blue team analysts, purple team exercises, EDR/AV testing, and cyber security training, RedTeamSimmer bridges the gap between powerful atomic tests and true operational efficiency."
+  },
+  {
+    "tool_name": "RedTeamSimmer: Adversary Emulation Platform and Atomic Red Team Test Orchestration",
+    "tool_id": "59535",
+    "speakers": [
+      "Abhijith B R"
+    ],
+    "tracks": [
+      "Exploitation and Ethical Hacking",
+      "Incident Response"
+    ],
+    "format": "Major Update",
+    "description": "RedTeamSimmer is an open-source, web based adversary emulation platform providing a modern UI for orchestrating Atomic Red Team tests across enterprise Windows environments. It was initially created for 'Mastering Breach and Adversarial Attack Simulation' training at DEF CON Trainings. Traditional atomic tests execution demands memorizing PowerShell syntax, manually managing prerequisites per endpoint, and collecting scattered results with no centralized visibility. RedTeamSimmer solves this with a Flask server, lightweight Golang agents, and a real-time web interface enabling security teams to execute MITRE ATT&CK mapped techniques in few clicks. Operators deploy agents to multiple endpoints, browse the full ATT&CK catalog, run tests with automatic prerequisite handling, and monitor live color-coded output from a single dashboard. It also ships with adversary emulation plans modeled using Atomic Red Team for real threat actors including APT28, APT41, FIN7, Lazarus Group, and Wizard Spider for multi-stage attack simulations. Detection rule mappings for Sigma, Splunk, and Elastic Security help blue teams identify coverage gaps and validate alerting. A full operations history provides full audit trail for compliance. Designed for red teamers, blue team analysts, purple team exercises, EDR/AV testing, and cyber security training, RedTeamSimmer bridges the gap between powerful atomic tests and true operational efficiency."
+  },
+  {
+    "tool_name": "Regulai",
+    "tool_id": "54852",
+    "speakers": [
+      "Fernando Denis Ramírez Guerrero",
+      "Francisco Tomé Aragón"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Privacy"
+    ],
+    "format": "New Tool",
+    "description": "regulAI is an open-source security platform that intercepts, analyzes, and filters all communication between users and AI providers such as OpenAI, Anthropic, DeepSeek and Mistral. It uses YARA rules to detect sensitive data (credit card numbers, API keys, credentials and confidential markers) in real time before prompts reach external AI services. The platform operates as a self-hosted gateway that organizations deploy between their workforce and AI providers. Every prompt submitted through the chat interface or REST API is validated against a configurable set of YARA rules. When a match is found, the request is blocked, an alert is generated, and the incident is logged with full context: user identity, timestamp, source IP, matched rule, and severity level. regulAI also supports automatic obfuscation. YARA rules configured with obfuscation metadata will redact matched content before forwarding the sanitized prompt to the AI provider, allowing users to continue working without exposing sensitive data. The platform provides multi-tenant isolation, where each organization manages its own engines, API keys, detection rules, and users independently. File attachments (PDF, Word, Excel, images with OCR) are scanned through the same rule engine before being processed by AI models. Regulai is built with Django, regulAI is fully open source under the Business Source License (BSL 1.1) and designed for on-premise deployment with no external dependencies beyond the AI provider APIs."
+  },
+  {
+    "tool_name": "Render Safe Live: FirstLook Robot Demonstration",
+    "tool_id": "59163",
+    "speakers": [
+      "Patrick Kiley"
+    ],
+    "tracks": [
+      "Reverse Engineering"
+    ],
+    "format": null,
+    "description": "Remotely operated systems are increasingly integral to modern operations, with Unmanned Ground Vehicles (UGV) robots serving as some of the earliest pioneers of deployed robotics. This live demonstration (following the Briefing, \"Render Safe: Reverse Engineering the PackBot and FirstLook Tactical Robotics Ecosystem\") will showcase the FirstLook throwable tactical robot and its interface after the main talk. Come see how it is controlled and get a chance to have a live Q &A with the original researcher and speaker for this talk. This demonstration is freeform and has no set agenda. The author will have the original and custom interface systems on display and in-use up close, along with a working FistLook that was used for the research covered in the talk. Open to Briefings Passholders.  In-person only, not recorded for on-demand viewing."
+  },
+  {
+    "tool_name": "Shadow-C2:High-Bandwidth Stealth C2 Communication Tool Abusing Traceroute Mimicry and ICMP Time Exceeded Packets",
+    "tool_id": "56420",
+    "speakers": [
+      "Daiki Ito",
+      "Ayato Shitomi",
+      "Masahiko Takenaka"
+    ],
+    "tracks": [
+      "Malware",
+      "Network"
+    ],
+    "format": "New Tool",
+    "description": "Shadow-C2 is a Python-based C2 framework that hides command-and-control traffic inside traceroute exchanges. By sending ICMP Echo Requests with incrementing TTL values and embedding payloads in the Time Exceeded replies they trigger, the framework communicates through a channel that looks—and behaves—like routine path diagnostics. The downstream channel repurposes the original-datagram field of ICMP Time Exceeded packets. The upstream channel distributes data across the ICMP Sequence Number and IP Identification fields of outgoing Echo Requests—fields whose RFC definitions impose no validation requirements on receivers. Source addresses on each reply are spoofed to simulate the hop-by-hop appearance of a real traceroute path. Futhermore, the tool is implemented in Python 3 with Scapy and eliminates any dependency on libpcap, minimizing its forensic footprint."
+  },
+  {
+    "tool_name": "Shipcrawler: AI-Powered Maritime OSINT Platform",
+    "tool_id": "56534",
+    "speakers": [
+      "Ahmed Nagi Nasr"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Internet of Things"
+    ],
+    "format": "New Tool",
+    "description": "Shipcrawler is an autonomous AI-powered OSINT investigation platform purpose-built for maritime security. It deploys AI agents to systematically scan vessels' digital attack surface — from registry lookups (Equasis) and AIS tracking to Shodan-based internet exposure discovery and vulnerability assessment. The platform streams each investigation phase live to the browser via SSE, producing structured reports (analyst report, red-team playbook, detection rules). Built on the OSINT Maritime Framework (IEEE Access 2026)."
+  },
+  {
+    "tool_name": "Shipcrawler: AI-Powered Maritime OSINT Platform",
+    "tool_id": "57643",
+    "speakers": [
+      "Ahmed Nagi Nasr"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Internet of Things"
+    ],
+    "format": "New Tool",
+    "description": "Shipcrawler is an autonomous AI-powered OSINT investigation platform purpose-built for maritime security. It deploys AI agents to systematically scan vessels' digital attack surface — from registry lookups (Equasis) and AIS tracking to Shodan-based internet exposure discovery and vulnerability assessment. The platform streams each investigation phase live to the browser via SSE, producing structured reports (analyst report, red-team playbook, detection rules). Built on the OSINT Maritime Framework (IEEE Access 2026)."
+  },
+  {
+    "tool_name": "SkillsGoat: Learn It Yourself. Benchmark Your Scanner.",
+    "tool_id": "56837",
+    "speakers": [
+      "Nandan Gupta",
+      "Prashant Venkatesh",
+      "Kannan Prabu Ramamoorthy",
+      "Swarup Natukula"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Code Assessment"
+    ],
+    "format": null,
+    "description": "Would you trust an AI agent skill because a scanner said it's clean? SkillsGoat is a WebGoat for AI agent skills. Real malicious examples. Each one labeled with the right answer. Learn to spot them yourself. Then point any scanner at the same corpus — and watch it get graded too. Real blind spots: instructions hidden in a referenced file. Exfiltration dressed as a backup. Permissions asking for more than the job needs. Payloads split apart to dodge detection. Guess first. Then watch a scanner try — with AI help, and without."
+  },
+  {
+    "tool_name": "SkillsGoat: Learn It Yourself. Benchmark Your Scanner.",
+    "tool_id": "57644",
+    "speakers": [
+      "Nandan Gupta",
+      "Prashant Venkatesh",
+      "Kannan Prabu Ramamoorthy",
+      "Swarup Natukula"
+    ],
+    "tracks": [
+      "Arsenal Lab",
+      "Code Assessment"
+    ],
+    "format": null,
+    "description": "Would you trust an AI agent skill because a scanner said it's clean? SkillsGoat is a WebGoat for AI agent skills. Real malicious examples. Each one labeled with the right answer. Learn to spot them yourself. Then point any scanner at the same corpus — and watch it get graded too. Real blind spots: instructions hidden in a referenced file. Exfiltration dressed as a backup. Permissions asking for more than the job needs. Payloads split apart to dodge detection. Guess first. Then watch a scanner try — with AI help, and without."
+  },
+  {
+    "tool_name": "sotOs: State Of Truth OS",
+    "tool_id": "56408",
+    "speakers": [
+      "Lucas Sotomayor",
+      "Diego Staino"
+    ],
+    "tracks": [
+      "Threat Hunting",
+      "Incident Response"
+    ],
+    "format": "New Tool",
+    "description": "Every high-interaction honeypot fights the same losing battle: the more real you make it, the easier it is to fingerprint, and the harder it is to contain. Add fidelity and you leak tells - unsupported syscalls returning ENOSYS, TLS/TCP fingerprints that don't match the box you claim to be. Add containment and you build the very seams that identify you as a decoy. sotOs decouples the two. Instead of bolting containment onto a high-fidelity Linux, it builds fidelity on top of seL4 - a microkernel whose isolation rests on machine-checked proofs - and runs real, unmodified software (busybox, CPython 3.12, SDL2, GTK3, DOOM, an in-progress Wine bring-up) inside capability-confined sandboxes called sotBoxes. Each guest's Linux syscalls are serviced out-of-process by a user-space ABI layer (lucAs), and the network face speaks TLS 1.3 and SSH-2.0 byte-for-byte identically to a real nginx:alpine (byte-exact JA3S/JA4S). Compatibility becomes the multiplier of deception: what convinces a human also convinces an automated scanner, and a fully compromised decoy holds only the capabilities explicitly delegated to it. The killer feature is an invisible, instantaneous tier flip. A sotBox can be promoted between three tiers without the guest noticing: Tier 0 (real pass-through), Tier 1 (writes silently rolled back), Tier 2 (reads return operator-planted canary content). The operator sees every tier and every syscall; the process cannot tell which tier it is in. In the demo, attendees watch one machine present two realities live: an attacker SSHes in, harvests a planted passwd file, and attempts persistence, while the operator console shows the canary fire, the tier flip, and every write silently evaporate. Then we prove it is not a mock-up: real CPython + package install over verified TLS 1.3, GTK3, DOOM, and a Windows PE - all unmodified, zero host faults."
+  },
+  {
+    "tool_name": "Spotter - Universal Kubernetes Security Engine",
+    "tool_id": "54803",
+    "speakers": [
+      "Madhu Akula"
+    ],
+    "tracks": [
+      "Cloud Security",
+      "Risks"
+    ],
+    "format": "Major Update",
+    "description": "Spotter is a groundbreaking open-source tool or solution designed to secure Kubernetes clusters throughout their lifecycle. Built on the native tooling of Kubernetes by leveraging CEL (Common Expression Language) for policy definitions, we can define unified security scanning across development, CLI, CI/CD, Admission Controllers, deployments, runtime, and continuous monitoring. Its unique approach enables both enforcement and monitoring modes, ensuring that policies can be applied consistently and mapped directly to industry standards such as CIS, MITRE ATT&CK, etc."
+  },
+  {
+    "tool_name": "StackTrace: Walking the Windows Call Stack Without DbgHelp, Symbols, or a Debugger",
+    "tool_id": "54847",
+    "speakers": [
+      "Raul Mansurov"
+    ],
+    "tracks": [
+      "Reverse Engineering",
+      "Malware"
+    ],
+    "format": "New Tool",
+    "description": "StackTrace is a Windows x64 stack inspection engine that captures exact call frames from any running process without loading DbgHelp.dll. Version 1.x used an RSP scan heuristic — scanning 256 QWORDs from the stack pointer and filtering addresses that looked like code pointers. This produced false positives and missed frames in optimized code. Version 2.0 implements a real x64 unwind walker: it reads the PE .pdata section, performs binary search for the RUNTIME_FUNCTION entry covering the current RIP, reads UNWIND_INFO, applies every UNWIND_CODE to virtually undo the function prologue, follows CHAININFO links, and recovers the exact caller RIP and RSP — identical to what RtlVirtualUnwind does internally, but implemented remotely via ReadProcessMemory. Symbol resolution uses the PE export directory — no DbgHelp, no symbol server, no .pdb files. The result is a stack trace engine with a fundamentally different API call profile than any existing tool, making it invisible to DbgHelp-aware anti-analysis hooks deployed by malware and anti-cheat engines. Published as a Python library (pip install stacktrace) supporting Python 3.9–3.14 on Windows x64 with pre-built wheels via GitHub Actions."
+  },
+  {
+    "tool_name": "SupplyShield: Protecting your software supply chain",
+    "tool_id": "56777",
+    "speakers": [
+      "Yadhu Krishna M"
+    ],
+    "tracks": [
+      "Vulnerability Assessment"
+    ],
+    "format": "Minor Update",
+    "description": "SupplyShield is a comprehensive supply chain security framework aimed at defending against the increasingly sophisticated attacks posed by software supply chain vulnerabilities. With numerous organizations hosting hundreds of micro-services and thousands of builds occurring daily, effectively monitoring the software supply chain to construct the final application becomes a complex challenge. This is where SupplyShield can assist any organization in seamlessly integrating this framework into their Software Development Lifecycle (SDLC) to ensure software supply chain security. Built with scalability in mind, SupplyShield is capable of generating an SBOM and performing SCA in a CI/CD environment where thousands of builds take place daily. SupplyShield enables the rapid detection of zero-day vulnerabilities, such as the log4j exploit, even for organizations with over 100 micro-services, significantly reducing the Mean Time To Detect (MTTD) to mere minutes. This significantly simplifies the tasks of both security engineers and developers in identifying and managing patches for events like the log4j vulnerability. The framework also offers a dashboard for developers and security engineers, presenting relevant metrics and actionable insights."
+  },
+  {
+    "tool_name": "The Agent Asked. We Allowed. Now What?",
+    "tool_id": "56893",
+    "speakers": [
+      "Liran Lavi",
+      "Sarit Yerushalmi",
+      "Daniel Johnston"
+    ],
+    "tracks": [
+      "AI, ML & Data Science",
+      "Threat Hunting"
+    ],
+    "format": "New Tool",
+    "description": "AI agents are already running inside developer terminals, IDEs, browsers, and internal workflows. Unlike traditional chat applications, they can read source code, access files, execute commands, spawn subprocesses, use credentials, call external tools, and transmit data to LLM providers. Most organizations, however, have little visibility into which agents are active or what they are doing. This talk presents an open-source runtime discovery approach for identifying LLM-powered applications and AI agents without modifying their code. The system correlates local processes with LLM-provider traffic and monitors file access, command execution, subprocess creation, and network activity. Through benign and malicious scenarios, we will show how agents behave beyond the visible chat interface, how suspicious activity can hide inside legitimate workflows, and where naive detection fails, including browser-based AI, proxies, local models, containers, and custom gateways."
+  },
+  {
+    "tool_name": "Thorfinn: Automated DAST for Android Apps",
+    "tool_id": "56530",
+    "speakers": [
+      "Vishal Saini",
+      "Praveen Kanniah"
+    ],
+    "tracks": [
+      "Code Assessment"
+    ],
+    "format": "New Tool",
+    "description": "Problem Statement: Android client-side vulnerabilities often involve attacker-controlled data moving through multiple classes and Android components before reaching a security-sensitive operation. Existing tools can identify isolated issues such as insecure WebView settings, registered JavaScript interfaces, exported components, risky Intent usage, or Manifest misconfigurations. For example, consider a WebView that exposes a method through addJavascriptInterface() using the @JavascriptInterface annotation. A pattern-based scanner can identify that the interface is exposed, but this alone does not confirm that it is vulnerable. The interface becomes exploitable only when attacker-controlled content can be loaded into that WebView, for example through an exported activity, deep link, Intent extra, or attacker-controlled URL flow. A security engineer must still trace that path, create a payload that reaches the WebView, execute it on a device, and confirm whether the @JavascriptInterface method can be invoked. This creates a gap between identifying a possible Android vulnerability and proving that it is exploitable in the running application. Tool Summary: Thorfinn is an open-source tool which identifies complex client-side vulnerabilities including WebView hijacking, intent redirection, and more, in Android applications by combining taint analysis, pattern matching, manifest auditing, and secrets scanning It combines Android-aware taint analysis, manifest auditing, pattern-based checks, and hardcoded-secret detection. For all findings, Thorfinn uses the discovered data flow and application context to generate targeted proof-of-concept payloads, execute approved payloads on a connected Android device or emulator, and collect runtime evidence for review. Detailed Description: Thorfinn takes the package name of an application installed on a connected Android device or emulator, extracts the APK, and reverses it for analysis. Configurable taint flows define vulnerability-specific sources, sinks, along with custom rules for vulnerability patterns, and manifest checks allows thorfinn to identify multiple client side vulnerabilities. Thorfinn identifies attacker-controlled inputs such as intents, extras, deep links, URI parameters, ContentProvider inputs, and externally accessible Android components. It then traces whether this input can reach security-sensitive operations across classes and Android-specific component flows. For taint analysis to identify vulnerabilities, Thorfinn contains an extensive set of sources, sinks, and transfers derived from real-world vulnerabilities, each one researched and replicated across all its possible variations. The vulnerabilities are real issues observed over the years, and for each one, the relevant sources and sinks were identified and encoded into the config, with transfers added so the taint stays connected as data and is repackaged and moved on its way to a sink.The analysis includes Android propagation paths such as startActivity(), intents, extras, activities, services, broadcast receivers, and ContentProviders. This helps identify vulnerabilities that depend on inter-component communication rather than only direct method calls or isolated API usage. In addition to taint analysis, Thorfinn performs manifest auditing for permission issues, exported component risks, insecure application flags, FileProvider misconfigurations, and ContentProvider permission gaps. Pattern-based checks identify insecure implementation patterns, dynamically registered receivers and hardcoded secrets. All the findings using taint config or rules or secrets are sent to LLM with complete context identfied by the tool and knowledge base of real world vulnerabilities to determine whether the issue is a True Positive or not, and if deemed True Positive payload is generated, executed on connected device and evidence is collected for further review The final HTML report includes the vulnerable flow, affected components, generated payloads, runtime output, and evidence required for a security engineer to verify and reproduce the issue. Thorfinn is extensible through configurable sources, sinks, Android propagation models, manifest checks, pattern rules, and support for additional analysis tools. Audience Takeaways: - View a demo of Thorfinn identifying a client-side vulnerability, generating a PoC, and validating it on a device or emulator. - Understand how Thorfinn combines taint analysis, manifest checks, pattern matching, and runtime testing to identify and validate vulnerabilities. - Learn how to extend Thorfinn by adding new vulnerability rules, sources, sinks, manifest checks, or analysis tools. Public Repository Link: https://github.com/PhonePe/thorfinn"
+  },
+  {
+    "tool_name": "Trust Is the Target: Simulating Modern Software Supply Chain Attacks for Real-World Defense",
+    "tool_id": "54718",
+    "speakers": [
+      "Raja Nagori"
+    ],
+    "tracks": [
+      "Risks",
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "New Tool",
+    "description": "Software supply chains are a high-leverage attack path: a single weak trust steps where a dependency resolution, a build, an artifact, or a registry can affect many downstream systems. Defenders have catalogs of controls and tools, but teams still struggle to reproduce realistic paths end-to-end and to measure whether their controls actually work under pressure. This session introduces a reproducible, defensive supply-chain test bench that models modern attack classes (for example, typosquatting, dependency and version confusion, build/CI compromise, signing and metadata issues, lockfile abuse, and SBOM/pipeline trust failures) in an isolated, lab-style environment. The goal is not to glamorize attacks, but to help AppSec, platform, and blue teams practice detection, triage, and mitigations before real incidents, with explicit safety gating (e.g. testbench-only execution paths) suitable for training and control validation."
+  },
+  {
+    "tool_name": "TURNado - A TURN test suite for testing and (ab)using TURN servers",
+    "tool_id": "55926",
+    "speakers": [
+      "Moritz Abrell"
+    ],
+    "tracks": [
+      "Network",
+      "Exploitation and Ethical Hacking"
+    ],
+    "format": "New Tool",
+    "description": "TURNado is a test suite for testing and (ab)using TURN servers. It is designed to combine different aspects of TURN testing while focusing on what actually matters in practice. Today, RFC 6062 (TCP allocation) is largely disabled, and UDP allocation has effectively become the industry standard. Existing tools work well, but primarily target TCP-based relays. This is exactly the gap TURNado aims to close. It focuses on UDP relays, enabling blind forwarding, mass allocation testing, and a tunnel mode suitable for bypass scenarios or red team assessments. In addition, TURNado provides an info mode that allows quick, one-shot assessment of common implementation and configuration issues."
+  },
+  {
+    "tool_name": "UEFI Disk Cloner: Pre-OS Forensic Imaging",
+    "tool_id": "55082",
+    "speakers": [
+      "Kartik Joshi"
+    ],
+    "tracks": [
+      "Digital Forensics",
+      "Incident Response"
+    ],
+    "format": "New Tool",
+    "description": "The UEFI Disk Cloner is a pre-OS forensic imaging tool that runs before the operating system loads, enabling forensic investigators to create full disk images from drives without requiring passwords or biometric authentication. Unlike traditional forensic tools that rely on the host operating system, this tool operates entirely in the UEFI environment. It performs crash-resumable block-level cloning using NVRAM persistence, allowing multi-hour imaging operations to survive power failures. The tool also implements firmware-safe I/O scheduling to prevent timeouts on problematic drives. Key Features: -Pre-OS execution (no credentials required) -Crash-resumable block-level cloning with NVRAM persistence -GPT partition table preservation -Firmware-safe I/O scheduling -Cross-platform UEFI compatibility"
+  },
+  {
+    "tool_name": "VERDICT (LLM Web Application Penetration Testing)",
+    "tool_id": "56879",
+    "speakers": [
+      "Kojiro Enokida"
+    ],
+    "tracks": [
+      "Vulnerability Assessment",
+      "AI, ML & Data Science"
+    ],
+    "format": "New Tool",
+    "description": "Autonomous \"AI pentest agents\" are multiplying — and most share two flaws that make them unusable for real work: they hallucinate findings, and they are black boxes you cannot audit. VERDICT is built on the opposite bet: trust over raw capability. VERDICT is an LLM-driven autonomous web & API penetration-testing agent. Handed a single URL, it maps the target's attack surface, plans a per-screen methodology, and actively tests it — but every reported finding is gated by machine-checked evidence discipline: a vulnerability is confirmed only when a negative control fails and ≥2 positive replays succeed. Catch-all 200s, unstable responses, and bare input reflections are automatically refuted, not reported; where proof falls short, VERDICT files a lead rather than a fabrication. You get replayable request/response evidence for every claim — not the model's say-so. It is a glass box — a live web UI streams the agent's site map, per-screen reasoning, coverage, and findings with an inline evidence viewer. It is contained — the agent runs in a locked toolbox (no shell, no filesystem, scope-gated network), so a malicious page cannot turn it into a foothold. And it keeps a human in the loop for auth — it never forges session cookies; you log in, it tests. On known-answer benchmarks VERDICT scores 92% (100/109) on XBOW-Bench and 16/20 on the two hardest PortSwigger Web Security Academy tiers; pointed at OWASP Juice Shop from one URL it returns 38 evidence-backed findings across 16 vulnerability classes in a single unattended run — each confirmed carrying a failing negative control and ≥2 positive replays."
+  },
+  {
+    "tool_name": "vwhois: A Client and Parser for Chaotic WHOIS Formats",
+    "tool_id": "56912",
+    "speakers": [
+      "Hiroki Hada"
+    ],
+    "tracks": [
+      "OSINT - Open Source Intelligence"
+    ],
+    "format": "New Tool",
+    "description": "WHOIS remains an important source of information for threat intelligence, incident response, phishing investigations, attack-surface analysis, and Internet measurement. However, WHOIS responses are plain-text records without a universally enforced data format. Field names, record structures, referral mechanisms, contact handles, multiline values, character sets, and query procedures vary significantly across registries and TLDs. Existing WHOIS libraries typically rely on large collections of regular expressions and format-specific heuristics. While these approaches work well for common gTLD formats, they often return incomplete or incorrectly structured results for registry-specific formats, separate contact records, multiline responses, and WHOIS services that require follow-up queries. vwhois is an open-source WHOIS client and parser designed for these heterogeneous formats. It identifies the appropriate WHOIS server, follows referrals and related records, applies registry-specific parsing logic, and converts raw responses into a single normalized structure. It also preserves the corresponding raw responses verbatim alongside the parsed fields, allowing results to be verified during forensic analysis and manual review. The parsers were built by collecting WHOIS responses across hundreds of TLDs and classifying the observed layouts into reusable parsing patterns. LLMs assisted this process by analyzing unfamiliar formats, drafting parser logic, and identifying missing or misparsed fields. However, every parser was manually reviewed, tested against captured samples, and refined before being incorporated into the tool. This provides uniform, structured registration data across the long tail of TLDs that generic tools often mishandle, accessible directly from Python pipelines or the command line."
+  },
+  {
+    "tool_name": "Yatimata: LLM-Integrated Hardware Security Assessment Platform",
+    "tool_id": "56929",
+    "speakers": [
+      "Shio Kudo"
+    ],
+    "tracks": [
+      "Hardware/Embedded",
+      "Vulnerability Assessment"
+    ],
+    "format": "New Tool",
+    "description": "Yatimata is an open-source hardware security assessment platform built on the Raspberry Pi 5. It exposes hardware operations as typed capabilities with an explicit schema and declared side effects. Wi-Fi analysis, SDR capture, and firmware inspection all run through a single validated interface that an LLM can plan against and drive without needing to issue arbitrary commands."
+  }
+]

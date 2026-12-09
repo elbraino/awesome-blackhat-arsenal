@@ -1,0 +1,15 @@
+{
+  "Tool Name": "AgentHound: Deterministic attack-path analysis for agentic AI systems",
+  "Description": "AgentHound is an open-source tool for deterministic attack-path analysis of multi-agent LLM systems. It takes a YAML description of an architecture, normalizes it into a typed directed graph in the BloodHound style, and runs a rule engine that emits prioritized findings with risk scores, evidence, recommended controls, and OWASP and MITRE ATLAS mappings, without using a language model. A control simulator applies chosen controls and reports the resulting reduction in risk.",
+  "Github URL": "https://github.com/Telefonica/AgentHound",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Pablo Gonzalez",
+    "Francisco Jose Ramirez",
+    "José Torres"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

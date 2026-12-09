@@ -1,0 +1,13 @@
+{
+  "Tool Name": "AI Provenance Kit",
+  "Description": "AI Provenance Kit, published as Model Provenance Kit, is an open-source Python toolkit and CLI for detecting model provenance. It determines whether a machine learning model derives from a known base model family by comparing multi-signal fingerprints extracted from weights, tokenizers, and architecture metadata. It supports pairwise comparison of two models and scanning a model against a reference database of known base-model fingerprints, with terminal, JSON, or plain text output.",
+  "Github URL": "https://github.com/cisco-ai-defense/model-provenance-kit",
+  "Tracks": [
+    "Arsenal Lab"
+  ],
+  "Speakers": [
+    "Ankit Garg"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

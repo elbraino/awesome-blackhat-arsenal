@@ -1,0 +1,14 @@
+{
+  "Tool Name": "mcp-safeguard: Automated SSRF and Security Misconfiguration Detection for MCP Servers",
+  "Description": "mcp-safeguard is an open-source automated security scanner for Model Context Protocol servers. It connects to a running server over stdio or SSE transport, runs a catalog of SSRF payloads against common internal service ports, and checks for missing authentication controls and unsafe tool parameter handling. It produces structured JSON reports with severity ratings suitable for CI/CD pipelines and works regardless of the server's implementation language.",
+  "Github URL": "https://github.com/SyedAnas01/mcp-safeguard",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Syed Anas Mohiuddin"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

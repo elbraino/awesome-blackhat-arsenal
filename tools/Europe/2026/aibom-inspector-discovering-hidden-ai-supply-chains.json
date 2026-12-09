@@ -1,0 +1,13 @@
+{
+  "Tool Name": "AIBOM Inspector: Discovering Hidden AI Supply Chains",
+  "Description": "AIBOM Inspector is an open-source AI supply chain discovery and assessment platform that identifies, inventories, and analyzes AI components in software systems, including models, MCP servers, agents, vector databases, prompt templates, datasets, and external AI services. It reconstructs dependency relationships, generates an AI Bill of Materials, and visualizes the supply chain as interactive graphs. It helps security teams identify governance, licensing, and security risks from AI dependencies before deployment.",
+  "Github URL": "https://github.com/d01ki/AIBOM-Inspector",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "DAIKI SAKAMOTO"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

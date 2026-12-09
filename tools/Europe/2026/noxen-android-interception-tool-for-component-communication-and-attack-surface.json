@@ -1,0 +1,14 @@
+{
+  "Tool Name": "noxen: Android interception tool for component communication and attack-surface mapping",
+  "Description": "noxen is an Android interception tool that uses Frida to hook the Java methods that create, receive, and dispatch Intents inside a running process, working much like a web proxy for component communication. A terminal UI lets researchers inspect each captured Intent, see whether components are exported or Intents implicit, and modify, forward, or drop it live. It keeps a searchable history, saves sessions as project files, and can generate hook configurations from an APK with androguard.",
+  "Github URL": "https://github.com/frankheat/noxen",
+  "Tracks": [
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "Francesco Volpe",
+    "Alessio Amatucci"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

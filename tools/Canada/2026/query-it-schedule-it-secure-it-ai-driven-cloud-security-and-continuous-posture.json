@@ -1,0 +1,16 @@
+{
+  "Tool Name": "Query It. Schedule It. Secure It.: AI-Driven Cloud Security and Continuous Posture Monitoring",
+  "Description": "CloudSecAIBot is a conversational cloud security platform that translates plain-English questions into cloud API calls across AWS, Azure, and GCP and returns structured findings. It is built on the Model Context Protocol, with read-only MCP servers for each provider and the Prowler compliance engine, so no write operations are possible. A built-in CSPM engine lets users define recurring checks in plain English, schedule them with cron expressions, and archive timestamped findings as an audit trail.",
+  "Github URL": "https://github.com/nandangupta-security/CloudSecAIBot",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Swarup Natukula",
+    "Prashant Venkatesh",
+    "Kannan Prabu Ramamoorthy",
+    "Nandan Gupta"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

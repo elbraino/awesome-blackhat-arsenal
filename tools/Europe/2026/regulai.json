@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Regulai",
+  "Description": "regulAI is an open-source, self-hosted gateway that intercepts and filters communication between users and AI providers such as OpenAI, Anthropic, DeepSeek, and Mistral. It validates every prompt and file attachment against configurable YARA rules to detect sensitive data such as credit card numbers, API keys, and credentials, then blocks the request or redacts the matched content and logs the incident. Built with Django, it supports multi-tenant isolation for organizations.",
+  "Github URL": "https://github.com/Regulai/platform",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Fernando Denis Ramírez Guerrero",
+    "Francisco Tomé Aragón"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

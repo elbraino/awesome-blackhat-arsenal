@@ -1,0 +1,15 @@
+{
+  "Tool Name": "Agent-Hound: Mapping Indirect Prompt Injection Attack Paths with BloodHound",
+  "Description": "Agent-Hound is an open-source assessment tool that maps indirect prompt injection attack paths in AI coding agent and desktop assistant environments. It scans agent configurations and workspaces, models them with five node types (Source, Agent, Capability, Asset, and Impact), and outputs OpenGraph JSON for import into BloodHound CE. Derived relations carry confidence and evidence levels that separate configuration-verifiable facts from heuristic inferences to reduce false positives.",
+  "Github URL": "https://github.com/akhkusu/Agent-Hound",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Shunri Kudo",
+    "Akiha Kusumoto"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

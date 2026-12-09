@@ -1,0 +1,13 @@
+{
+  "Tool Name": "CrowdSentinel: AI-Orchestrated Threat Hunting Across Unified Security Data Sources",
+  "Description": "CrowdSentinel is an open-source Model Context Protocol server that orchestrates AI-driven threat hunting across Elasticsearch, Wireshark, Chainsaw, and thousands of detection rules through natural language queries. It executes EQL sequences, Sigma rules, and PCAP analysis, correlates indicators across data sources using a persistent investigation state, and maps detections to MITRE ATT&CK. Its analysis is guided by the Cyber Kill Chain, the Pyramid of Pain, and the Diamond Model.",
+  "Github URL": "https://github.com/thomasxm/CrowdSentinels-AI-MCP",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Thomas Xuan Meng"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

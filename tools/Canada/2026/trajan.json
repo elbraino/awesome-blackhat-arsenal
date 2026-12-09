@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Trajan",
+  "Description": "Trajan is a cross-platform CI/CD security framework from Praetorian that unifies the approach of its earlier Gato and Glato tools. It parses pipeline configurations, builds a graph, and tracks taint from user-controllable inputs to dangerous sinks to identify exploitable weaknesses. It covers GitHub Actions, GitLab CI, Azure DevOps, and Jenkins with a shared analysis engine, detection framework, and attack infrastructure, with further platforms such as Bitbucket and CircleCI in development.",
+  "Github URL": "https://github.com/praetorian-inc/trajan",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Tanishq Rupaal"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

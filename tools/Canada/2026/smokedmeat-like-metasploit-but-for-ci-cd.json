@@ -1,0 +1,13 @@
+{
+  "Tool Name": "SmokedMeat: like Metasploit, but for CI/CD",
+  "Description": "SmokedMeat is an AGPLv3-licensed, open-source red team and post-exploitation framework for CI/CD pipelines. It scans GitHub Actions workflows for injection flaws and over-permissive tokens, crafts payloads delivered through pull requests, issues, comments, or workflow dispatch, and deploys a cross-platform implant named Brisket on the CI runner. From there it sweeps runner memory for secrets, enumerates token permissions, exchanges OIDC tokens for cloud access, and maps the blast radius in a live attack graph.",
+  "Github URL": "https://github.com/boostsecurityio/smokedmeat",
+  "Tracks": [
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "François Proulx"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

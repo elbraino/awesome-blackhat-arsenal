@@ -1,0 +1,14 @@
+{
+  "Tool Name": "TURNado - A TURN test suite for testing and (ab)using TURN servers",
+  "Description": "TURNado is a test suite for testing and abusing TURN servers. It focuses on UDP relays, which have become the standard now that RFC 6062 TCP allocation is largely disabled, and it supports blind forwarding, mass allocation testing, and a tunnel mode suited to bypass scenarios or red team assessments. An info mode provides a quick, one-shot assessment of common implementation and configuration issues for security testers.",
+  "Github URL": "https://github.com/SySS-Research/TURNado",
+  "Tracks": [
+    "Network Defense",
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "Moritz Abrell"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

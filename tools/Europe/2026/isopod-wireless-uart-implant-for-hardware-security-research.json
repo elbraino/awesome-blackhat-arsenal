@@ -1,0 +1,14 @@
+{
+  "Tool Name": "Isopod: Wireless UART Implant for Hardware Security Research",
+  "Description": "Isopod is a low-cost, ESP32-based hardware implant framework that demonstrates the risks of unprotected UART debug interfaces in embedded and IoT devices. It bridges a target's UART to WiFi, BLE, or ESP-NOW and includes a bytecode virtual machine that runs pre-compiled JSON attack scripts autonomously, using pattern matching to intercept boot processes and brute-force logins. With an optional MOSFET it can simulate button presses and perform voltage glitching for hardware security researchers.",
+  "Github URL": "",
+  "Tracks": [
+    "Arsenal Lab",
+    "Internet Of Things"
+  ],
+  "Speakers": [
+    "Metehan Arslan"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

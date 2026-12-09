@@ -1,0 +1,15 @@
+{
+  "Tool Name": "NOVA: Open-Source Prompt Hunting and Detection Engineering for AI Systems",
+  "Description": "NOVA is an open-source prompt pattern matching engine for AI security, inspired by detection engineering tools such as YARA and Sigma. Defenders write reusable, deterministic rules that scan prompts, conversations, agent traces, and tool calls to detect prompt injection, jailbreaks, malicious MCP skills, data exfiltration, and suspicious agent behaviour. An automated hunting pipeline retrieves malicious prompts, analyses them with community rules, and enriches the results to support new detections.",
+  "Github URL": "https://github.com/Nova-Hunting/nova-framework",
+  "Tracks": [
+    "AI, ML & Data Science",
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Thomas Roccia",
+    "Marco Pedrinazzi"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

@@ -1,0 +1,13 @@
+{
+  "Tool Name": "AI and Cloud Native SIEM blended with UEBA &amp; TI Capabilities",
+  "Description": "LogOcean is a self-hosted log parser, indexer, and long-term store for network, NGFW, EDR, endpoint, cloud, identity, and OT device logs from many vendors. Logs arrive through web upload, an HTTP ingest API, or a syslog receiver, and are auto-detected, normalized to a common schema, and kept in month-partitioned PostgreSQL with full-text and structured search. It gives small SOCs and budget-constrained teams at least three years of retention.",
+  "Github URL": "",
+  "Tracks": [
+    "Data Forensics/Incident Response"
+  ],
+  "Speakers": [
+    "Krishnendu De"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

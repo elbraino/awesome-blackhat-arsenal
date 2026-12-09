@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Spotter - Universal Kubernetes Security Engine",
+  "Description": "Spotter is an open-source tool for securing Kubernetes clusters throughout their lifecycle. It uses CEL (Common Expression Language), which is native to Kubernetes, for policy definitions, giving unified security scanning across development, the CLI, CI/CD, admission controllers, deployments, runtime, and continuous monitoring. It supports both enforcement and monitoring modes, and its policies can be mapped to industry standards such as CIS and MITRE ATT&CK.",
+  "Github URL": "https://github.com/madhuakula/spotter",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Madhu Akula"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

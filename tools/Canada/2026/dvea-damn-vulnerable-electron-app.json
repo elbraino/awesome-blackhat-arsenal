@@ -1,0 +1,13 @@
+{
+  "Tool Name": "DVEA (Damn Vulnerable Electron App)",
+  "Description": "DVEA (Damn Vulnerable Electron App) is an open-source, vulnerable-by-design training platform for learning how Electron applications are attacked and secured. It covers vulnerability classes including deep-link abuse, contextBridge misuse, IPC abuse, arbitrary file operations, openExternal exploitation, and renderer-to-main process escalation. Each issue comes with intentionally vulnerable code, exploitation techniques, and secure implementation guidance, supporting self-paced learning, internal security training, workshops, and research.",
+  "Github URL": "https://github.com/Exfiltra/DVEA",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Najam Ul Saqib"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

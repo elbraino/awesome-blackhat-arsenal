@@ -1,0 +1,13 @@
+{
+  "Tool Name": "racemap: Hunting Kernel Race Conditions with Deterministic LLM Triage",
+  "Description": "racemap is a two-layer scanner for shared page-cache and zero-copy race conditions in Linux kernel source. Static analysis, using a built-in matcher or the shipped Coccinelle and Semgrep rules, surfaces candidate sites where shared state is handed to a deferred asynchronous operation without a snapshot, copy, or ownership transfer. A deterministic triage layer then filters false positives by judging whether each candidate is already protected, and an offline heuristic backend keeps runs reproducible.",
+  "Github URL": "https://github.com/TexasTomriks/racemap",
+  "Tracks": [
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Muhammet Kaan Kılınç"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

@@ -1,0 +1,14 @@
+{
+  "Tool Name": "DissPair",
+  "Description": "DissPair is a native Android toolkit for Bluetooth Classic and BLE protocol penetration testing in the field. It uses the native Bluetooth stack of standard mobile devices, removing the need for software defined radios and tethered lab setups. A context-aware engine runs an automated pipeline that maps device services and performs sequential packet mutation, helping researchers uncover state-dependent logic flaws in cyber-physical systems such as automotive and industrial devices.",
+  "Github URL": "https://github.com/threadpoolx/DissPair",
+  "Tracks": [
+    "Internet Of Things"
+  ],
+  "Speakers": [
+    "Aseem Pandya",
+    "Tapadyuti Baral"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

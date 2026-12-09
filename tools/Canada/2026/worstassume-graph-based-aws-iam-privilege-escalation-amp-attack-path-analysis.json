@@ -1,0 +1,13 @@
+{
+  "Tool Name": "WorstAssume: Graph-Based AWS IAM Privilege Escalation &amp; Attack Path Analysis",
+  "Description": "WorstAssume is an open-source security research tool that analyzes AWS IAM environments to identify privilege escalation paths, toxic permission combinations, trust abuse opportunities, and hidden administrative access. It transforms users, roles, policies, and cross-account trust relationships into an attack graph showing how low-privileged identities can chain permissions into compromise. It gives pentesters, red teams, cloud assessors, and defenders automated, evidence-driven analysis of attack paths and remediation priorities in place of manual IAM review.",
+  "Github URL": "https://github.com/BrunoSBecker/WorstAssume",
+  "Tracks": [
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Bruno Becker"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

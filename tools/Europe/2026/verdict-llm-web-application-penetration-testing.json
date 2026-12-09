@@ -1,0 +1,14 @@
+{
+  "Tool Name": "VERDICT (LLM Web Application Penetration Testing)",
+  "Description": "VERDICT is an LLM-driven autonomous web and API penetration testing agent. Given a single URL, it maps the attack surface, plans a methodology per screen, and actively tests the target, confirming a vulnerability only when a negative control fails and at least two positive replays succeed. A live web UI streams its site map, reasoning, coverage, and replayable evidence, and the agent runs in a restricted toolbox with scope-gated network access while a human handles authentication.",
+  "Github URL": "",
+  "Tracks": [
+    "Vulnerability Assessment",
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Kojiro Enokida"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

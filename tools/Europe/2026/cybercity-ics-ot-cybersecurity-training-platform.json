@@ -1,0 +1,16 @@
+{
+  "Tool Name": "CyberCity - ICS/OT Cybersecurity Training Platform",
+  "Description": "CyberCity is an open-source, scenario-based ICS/OT cybersecurity training platform in which practitioners execute real attack patterns against live simulations running industrial protocols. Scenarios include manipulating Modbus registers to open a dam sluice gate, disabling an SNMP conflict monitor on traffic lights, and running an Industroyer-style cascade against an IEC 61850 substation, with the physical consequences shown in real time. It provides a safe, reproducible environment for learning critical infrastructure attacks.",
+  "Github URL": "https://github.com/ine-labs/cybercity",
+  "Tracks": [
+    "Arsenal Lab",
+    "Exploitation and Ethical Hacking"
+  ],
+  "Speakers": [
+    "G Khartheesvar",
+    "Litesh Ghute",
+    "Ashish Bhangale"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

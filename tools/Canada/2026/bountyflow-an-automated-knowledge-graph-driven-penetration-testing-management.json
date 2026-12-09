@@ -1,0 +1,14 @@
+{
+  "Tool Name": "BountyFlow: An Automated Knowledge Graph-Driven Penetration Testing Management Platform",
+  "Description": "BountyFlow is a knowledge graph-driven penetration testing management platform that turns isolated tool findings into a continuously evolving attack graph. It models targets, services, identities, and vulnerabilities as nodes in a real-time graph, infers relationships automatically, and constructs multi-step attack paths during an engagement. Context-aware AI reasoning over the live graph suggests next steps, helping testers identify lateral movement paths, privilege escalation chains, and multi-stage attack scenarios.",
+  "Github URL": "https://github.com/Trinity-SYT-SECURITY/BountyFlow",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "YI TING SHEN",
+    "Ariz Soriano"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

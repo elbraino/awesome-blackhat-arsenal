@@ -1,0 +1,14 @@
+{
+  "Tool Name": "OWASP AIBOM Generator",
+  "Description": "OWASP AIBOM Generator is an open-source tool that generates AI Bills of Materials for AI models and model artifacts, including models hosted on Hugging Face. It produces structured, machine-readable AIBOM output from model metadata to support transparency, documentation, security review, governance, and downstream risk analysis. It is intended for security practitioners, AI engineers, governance teams, and researchers who need a practical way to make AI systems more inspectable and better documented.",
+  "Github URL": "https://github.com/GenAI-Security-Project/aibom-generator",
+  "Tracks": [
+    "AI, ML & Data Science"
+  ],
+  "Speakers": [
+    "Helen Oakley",
+    "Dmitry Raidman"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}

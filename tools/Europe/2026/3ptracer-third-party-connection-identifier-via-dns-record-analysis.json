@@ -1,0 +1,14 @@
+{
+  "Tool Name": "3PTracer: Third Party Connection Identifier via DNS Record Analysis",
+  "Description": "3PTracer is a browser-based tool that maps the third-party services a domain depends on through DNS record analysis. It runs entirely client-side, requires no login or API keys, and keeps targets and results on the user's machine. It reveals DNS misconfigurations, vulnerable or misconfigured subdomains, and forgotten assets, giving security teams a fast first-pass view of an organisation's external dependencies.",
+  "Github URL": "https://github.com/cyfinoid/3ptracer",
+  "Tracks": [
+    "OSINT - Open Source Intelligence",
+    "Cloud Security"
+  ],
+  "Speakers": [
+    "Anant Shrivastava"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

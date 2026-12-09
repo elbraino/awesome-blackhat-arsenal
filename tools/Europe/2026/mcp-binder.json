@@ -1,0 +1,16 @@
+{
+  "Tool Name": "MCP Binder",
+  "Description": "MCP Binder is an assessment framework for testing whether a malicious web page can reach local Model Context Protocol servers through DNS rebinding. It combines a Chrome extension scanner that inventories browser-reachable MCP services and their tools, a controlled DNS-rebind proof bridge that produces machine-readable evidence, and an operator console that drives the captured session. Security teams, developers, and MCP maintainers can use it to find vulnerable servers and verify remediations.",
+  "Github URL": "https://github.com/plutosecurity/mcp_binder",
+  "Tracks": [
+    "Exploitation and Ethical Hacking",
+    "Vulnerability Assessment"
+  ],
+  "Speakers": [
+    "Yotam Perkal",
+    "Avishai Gonen",
+    "Ehud Meltzer"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

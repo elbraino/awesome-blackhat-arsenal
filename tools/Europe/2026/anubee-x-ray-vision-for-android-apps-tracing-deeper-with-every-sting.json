@@ -1,0 +1,18 @@
+{
+  "Tool Name": "Anubee: X-Ray Vision for Android Apps, Tracing Deeper with Every Sting",
+  "Description": "Anubee is an eBPF-based single static binary for dynamic analysis of Android apps, aimed at RASP research and malware analysis. It observes system calls, tracks native libraries loaded at any point, dumps decrypted or unpacked code from a running app for disassembly, and captures function calls with arguments and return values. It includes ready-made checks for malicious behaviours such as mass file deletion and data exfiltration, and pairs with the Anubee-Desktop companion app.",
+  "Github URL": "https://github.com/michaelaurelio/Anubee",
+  "Tracks": [
+    "Reverse Engineering",
+    "Malware Defense"
+  ],
+  "Speakers": [
+    "Vito Tantra Putra",
+    "Michael Aurelio Windarta",
+    "Vincent Ferdinand Kwee",
+    "Nadia Nadia",
+    "Yohan Muliono"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

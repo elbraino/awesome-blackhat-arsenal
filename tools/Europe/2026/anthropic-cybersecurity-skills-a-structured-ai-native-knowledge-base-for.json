@@ -1,0 +1,13 @@
+{
+  "Tool Name": "Anthropic-Cybersecurity-Skills: A Structured AI-Native Knowledge Base for Autonomous Security Agents",
+  "Description": "Anthropic-Cybersecurity-Skills is an open-source library of more than 817 structured cybersecurity skills across 29 domains for AI agents, covering areas such as forensics, threat hunting, cloud and Kubernetes security, Active Directory, OT/ICS, malware analysis, and LLM security. Each skill packages a practitioner workflow in the agentskills.io format and maps to MITRE ATT&CK, ATLAS, D3FEND and F3, NIST CSF 2.0, and the NIST AI RMF. It includes a validator and CI linter.",
+  "Github URL": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+  "Tracks": [
+    "Arsenal Lab"
+  ],
+  "Speakers": [
+    "Mahipal Mahipal"
+  ],
+  "Year": "2026",
+  "Location": "Europe"
+}

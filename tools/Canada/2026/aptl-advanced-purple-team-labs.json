@@ -1,0 +1,13 @@
+{
+  "Tool Name": "APTL: Advanced Purple Team Labs",
+  "Description": "APTL (Advanced Purple Team Labs, since renamed LilRAE) is an open-source, MIT-licensed, Docker-based purple team lab with an open-source SOC stack, MCP servers, and a scenario system. It lets users pit AI agents against each other, research red and blue team agent behaviour, and test enhancement strategies. The lab runs on commodity hardware with consumer-grade AI services and captures all telemetry to support research and review.",
+  "Github URL": "https://github.com/OpenRAE/lilrae",
+  "Tracks": [
+    "Arsenal Lab"
+  ],
+  "Speakers": [
+    "Brad Edwards"
+  ],
+  "Year": "2026",
+  "Location": "Canada"
+}
