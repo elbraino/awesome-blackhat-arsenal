@@ -324,7 +324,7 @@ See also: [all tools by track](../../BY_CATEGORY.md) · [all tools A–Z](../../
 <details><summary><strong>Who Is My Bodyguard? Demystifying Enterprise Security Rules with an AI Agent</strong> — Jordan Garzon, Victor Arango, Luiza Nacshon</summary>
 
 **Track:** AI, ML & Data Science · **Event:** Canada 2026  
-🔗 **Link:** Not Available  
+🔗 **Link:** [https://github.com/intuit/bodyguard](https://github.com/intuit/bodyguard)  
 📝 **Description:** Who Is My Bodyguard? is an AI-driven agent that explains what enterprise security rules actually do in production. It connects Git repositories containing security code with knowledge bases such as Confluence and uses a multi-layered prompt architecture to translate raw security code into accurate, actionable insights. It helps leadership base decisions on what is really deployed and helps siloed security teams understand the protections other teams are building.
 
 </details>

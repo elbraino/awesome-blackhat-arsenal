@@ -2038,7 +2038,7 @@
 - **White Phoenix - Beating Intermittent Encryption** — [Asia 2023](Asia/2023/README.md) · [repo](https://github.com/cyberark/White-Phoenix)
 - **White Phoenix: recovering files from ransomware attacks** — [Asia 2024](Asia/2024/README.md) · [repo](https://github.com/cyberark/white-phoenix)
 - **WhiteRabbit: Combining Threat Intelligence, Public Blockchain Data, and Machine Learning to go Down the "Dirty Money" Rabbit Hole** — [USA 2018](USA/2018/README.md) · [repo](https://github.com/ohdsi/whiterabbit)
-- **Who Is My Bodyguard? Demystifying Enterprise Security Rules with an AI Agent** — [Canada 2026](Canada/2026/README.md)
+- **Who Is My Bodyguard? Demystifying Enterprise Security Rules with an AI Agent** — [Canada 2026](Canada/2026/README.md) · [repo](https://github.com/intuit/bodyguard)
 - **WhoC: Peeking Under the Hood of CaaS Offerings** — [Europe 2021](Europe/2021/README.md) · [repo](https://github.com/twistlock/whoc)
 - **Wi-Fi Access Point Rootkits** — [Asia 2020](Asia/2020/README.md)
 - **WiDy: WiFi 0wnage in Under $5** — [Asia 2017](Asia/2017/README.md)
