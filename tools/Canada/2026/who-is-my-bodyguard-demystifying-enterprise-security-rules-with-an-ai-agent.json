@@ -1,7 +1,7 @@
 {
   "Tool Name": "Who Is My Bodyguard? Demystifying Enterprise Security Rules with an AI Agent",
   "Description": "Who Is My Bodyguard? is an AI-driven agent that explains what enterprise security rules actually do in production. It connects Git repositories containing security code with knowledge bases such as Confluence and uses a multi-layered prompt architecture to translate raw security code into accurate, actionable insights. It helps leadership base decisions on what is really deployed and helps siloed security teams understand the protections other teams are building.",
-  "Github URL": "",
+  "Github URL": "https://github.com/intuit/bodyguard",
   "Tracks": [
     "AI, ML & Data Science"
   ],

@@ -2459,7 +2459,7 @@ Every tool from every Black Hat Arsenal event (2214 presentations), grouped by t
 - **Use opensource AI to map alerts & logs into techniques, clusters, and killchains** — [MEA 2024](MEA/2024/README.md)
 - **VERDICT (LLM Web Application Penetration Testing)** — [Europe 2026](Europe/2026/README.md)
 - **Wabhawk/Catch - AI Powered Detection** — [USA 2025](USA/2025/README.md) · [repo](https://github.com/slrbl/unsupervised-learning-attack-detection-webhawk-catch)
-- **Who Is My Bodyguard? Demystifying Enterprise Security Rules with an AI Agent** — [Canada 2026](Canada/2026/README.md)
+- **Who Is My Bodyguard? Demystifying Enterprise Security Rules with an AI Agent** — [Canada 2026](Canada/2026/README.md) · [repo](https://github.com/intuit/bodyguard)
 
 ## Hardware/Embedded
 
