@@ -411,7 +411,7 @@ See also: [all tools by track](../../BY_CATEGORY.md) · [all tools A–Z](../../
 <details><summary><strong>Passkeys Meet PGP: Convenient and Secure Encryption in the Browser</strong> — James Arnott</summary>
 
 **Track:** Cryptography · **Event:** Europe 2026  
-🔗 **Link:** Not Available  
+🔗 **Link:** [https://github.com/Am-I-Being-Pwned/PGP-Tools](https://github.com/Am-I-Being-Pwned/PGP-Tools)  
 📝 **Description:** PGP Tools is a browser-based PGP encryption tool that protects keys and contacts with a passkey through WebAuthn PRF, unlocking with Touch ID, Windows Hello, or a YubiKey. It runs a Rust Sequoia OpenPGP engine in WebAssembly so private key bytes stay in WASM memory and are zeroized, and it performs atomic decrypt-and-verify. Keys are sealed with AES-256-GCM bound to their fingerprint, and drag-and-drop routes keys and encrypted files by content.
 
 </details>
